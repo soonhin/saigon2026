@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "1.0",
+  "project": "Saigon Family Navigator",
+  "release": "V8.4",
+  "updated": "2026-12-13",
+  "photoPolicy": "Curated candidates only; no live search. Missing images are intentionally absent. Photography dates are capture dates, not confirmation of present-day condition.",
+  "delivery": "Fixed Wikimedia Commons thumbnail URLs, NOT downloaded/local image binaries. A future local mirror may replace src after license-compliant download.",
+  "stops": {
+    "0:0": [],
+    "1:0": [
+      {
+        "id": "p01",
+        "title": "Independence Palace entrance",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Independence_Palace%2C_Ho_Chi_Minh_%28LRM_20230823_093633%29.jpg/960px-Independence_Palace%2C_Ho_Chi_Minh_%28LRM_20230823_093633%29.jpg",
+        "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Independence_Palace%2C_Ho_Chi_Minh_%28LRM_20230823_093633%29.jpg/960px-Independence_Palace%2C_Ho_Chi_Minh_%28LRM_20230823_093633%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Independence_Palace,_Ho_Chi_Minh_(LRM_20230823_093633).jpg",
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0 (also other licences available on source)",
+        "captured": "2023-08-23",
+        "description": "Gate/entrance, not palace facade",
+        "delivery": "commons-thumbnail",
+        "review": "shortlisted-license-and-identity-reviewed"
+      },
+      {
+        "id": "p09",
+        "title": "Independence Palace First Lady reception room — Aug 2025",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mahjong_on_the_First_Lady%E2%80%99s_Reception_Room_of_Independence_Palace%2C_HCMC_20250825.jpg/960px-Mahjong_on_the_First_Lady%E2%80%99s_Reception_Room_of_Independence_Palace%2C_HCMC_20250825.jpg",
+        "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mahjong_on_the_First_Lady%E2%80%99s_Reception_Room_of_Independence_Palace%2C_HCMC_20250825.jpg/960px-Mahjong_on_the_First_Lady%E2%80%99s_Reception_Room_of_Independence_Palace%2C_HCMC_20250825.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Mahjong_on_the_First_Lady%E2%80%99s_Reception_Room_of_Independence_Palace,_HCMC_20250825.jpg",
+        "author": "Nat4Eben",
+        "license": "CC BY-SA 4.0",
+        "captured": "2025-08-25",
+        "description": "Interior historical detail/photo 2",
+        "delivery": "commons-thumbnail",
+        "review": "shortlisted-license-and-identity-reviewed"
+      }
+    ],
+    "1:1": [
+      {
+        "id": "p06",
+        "title": "Central Post Office exterior — 2025",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Saigon_Central_Post_Office_2025.jpg/960px-Saigon_Central_Post_Office_2025.jpg",
+        "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Saigon_Central_Post_Office_2025.jpg/960px-Saigon_Central_Post_Office_2025.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Saigon_Central_Post_Office_2025.jpg",
+        "author": "David Stanley",
+        "license": "CC BY 4.0",
+        "captured": "2025-01-25",
+        "description": "More recent exterior; first-choice alternative to p02",
+        "delivery": "commons-thumbnail",
+        "review": "shortlisted-license-and-identity-reviewed"
+      },
+      {
+        "id": "p02",
+        "title": "Central Post Office exterior",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2023-12-10_Saigon_Central_Post_Office_%28B%C6%B0u_%C4%91i%E1%BB%87n_trung_t%C3%A2m_S%C3%A0i_G%C3%B2n%29_01.jpg/960px-2023-12-10_Saigon_Central_Post_Office_%28B%C6%B0u_%C4%91i%E1%BB%87n_trung_t%C3%A2m_S%C3%A0i_G%C3%B2n%29_01.jpg",
+        "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2023-12-10_Saigon_Central_Post_Office_%28B%C6%B0u_%C4%91i%E1%BB%87n_trung_t%C3%A2m_S%C3%A0i_G%C3%B2n%29_01.jpg/960px-2023-12-10_Saigon_Central_Post_Office_%28B%C6%B0u_%C4%91i%E1%BB%87n_trung_t%C3%A2m_S%C3%A0i_G%C3%B2n%29_01.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:2023-12-10_Saigon_Central_Post_Office_(B%C6%B0u_%C4%91i%E1%BB%87n_trung_t%C3%A2m_S%C3%A0i_G%C3%B2n)_01.jpg",
+        "author": "源義信",
+        "license": "CC BY-SA 4.0",
+        "captured": "2023-12-10",
+        "description": "Building exterior, with temporary foreground work",
+        "delivery": "commons-thumbnail",
+        "review": "shortlisted-license-and-identity-reviewed"
+      }
+    ],
+    "1:2": [],
+    "1:3": [],
+    "1:4": [],
+    "1:5": [],
+    "2:0": [],
+    "2:1": [],
+    "2:2": [],
+    "2:3": [],
+    "2:4": [],
+    "3:0": [
+      {
+        "id": "p07",
+        "title": "War Remnants Museum exterior — Jan 2025",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/War_Remnants_Museum_2025.jpg/960px-War_Remnants_Museum_2025.jpg",
+        "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/War_Remnants_Museum_2025.jpg/960px-War_Remnants_Museum_2025.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:War_Remnants_Museum_2025.jpg",
+        "author": "David Stanley",
+        "license": "CC BY 4.0",
+        "captured": "2025-01-26",
+        "description": "Building exterior hero candidate",
+        "delivery": "commons-thumbnail",
+        "review": "shortlisted-license-and-identity-reviewed"
+      },
+      {
+        "id": "p08",
+        "title": "War Remnants Museum fighter exhibit — May 2025",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Vietnam_War_Remnants_Museum_-_May_1st_2025.jpg/960px-Vietnam_War_Remnants_Museum_-_May_1st_2025.jpg",
+        "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Vietnam_War_Remnants_Museum_-_May_1st_2025.jpg/960px-Vietnam_War_Remnants_Museum_-_May_1st_2025.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Vietnam_War_Remnants_Museum_-_May_1st_2025.jpg",
+        "author": "Jou 0180",
+        "license": "CC BY 4.0",
+        "captured": "2025-05-01",
+        "description": "Outdoor exhibit/photo 2",
+        "delivery": "commons-thumbnail",
+        "review": "shortlisted-license-and-identity-reviewed"
+      }
+    ],
+    "3:1": [],
+    "3:2": [],
+    "3:3": [
+      {
+        "id": "p03",
+        "title": "Nguyễn Huệ junction / City Hall corner",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2023-12-10_Junction_of_Nguy%E1%BB%85n_Hu%E1%BB%87_Boulevard_and_L%C3%AA_Th%C3%A1nh_T%C3%B4n_Street%2C_Ho_Chi_Minh_City.jpg/960px-2023-12-10_Junction_of_Nguy%E1%BB%85n_Hu%E1%BB%87_Boulevard_and_L%C3%AA_Th%C3%A1nh_T%C3%B4n_Street%2C_Ho_Chi_Minh_City.jpg",
+        "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2023-12-10_Junction_of_Nguy%E1%BB%85n_Hu%E1%BB%87_Boulevard_and_L%C3%AA_Th%C3%A1nh_T%C3%B4n_Street%2C_Ho_Chi_Minh_City.jpg/960px-2023-12-10_Junction_of_Nguy%E1%BB%85n_Hu%E1%BB%87_Boulevard_and_L%C3%AA_Th%C3%A1nh_T%C3%B4n_Street%2C_Ho_Chi_Minh_City.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:2023-12-10_Junction_of_Nguy%E1%BB%85n_Hu%E1%BB%87_Boulevard_and_L%C3%AA_Th%C3%A1nh_T%C3%B4n_Street,_Ho_Chi_Minh_City.jpg",
+        "author": "源義信",
+        "license": "CC BY-SA 4.0",
+        "captured": "2023-12-10",
+        "description": "Street sign and side of City Hall; supplementary detail, not hero image",
+        "delivery": "commons-thumbnail",
+        "review": "shortlisted-license-and-identity-reviewed"
+      }
+    ],
+    "3:4": [],
+    "3:5": [],
+    "4:0": [],
+    "4:1": [],
+    "5:0": [],
+    "5:1": [
+      {
+        "id": "p04",
+        "title": "Bình Tây Market interior",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Binh_Tay_market.jpg/960px-Binh_Tay_market.jpg",
+        "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Binh_Tay_market.jpg/960px-Binh_Tay_market.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Binh_Tay_market.jpg",
+        "author": "Syced",
+        "license": "CC0 1.0",
+        "captured": "2023-07-12",
+        "description": "Market interior, useful for visitor expectations",
+        "delivery": "commons-thumbnail",
+        "review": "shortlisted-license-and-identity-reviewed"
+      }
+    ],
+    "5:2": [],
+    "5:3": [
+      {
+        "id": "p05",
+        "title": "Thiên Hậu Temple entrance",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Thien_Hau_Temple.jpg/960px-Thien_Hau_Temple.jpg",
+        "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Thien_Hau_Temple.jpg/960px-Thien_Hau_Temple.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Thien_Hau_Temple.jpg",
+        "author": "Trung geo",
+        "license": "CC BY-SA 4.0",
+        "captured": "2022-05-24",
+        "description": "Temple facade; older but identifiable",
+        "delivery": "commons-thumbnail",
+        "review": "shortlisted-license-and-identity-reviewed"
+      }
+    ],
+    "6:0": [],
+    "6:1": [],
+    "6:2": [],
+    "6:3": [],
+    "6:4": [],
+    "7:0": [],
+    "7:1": []
+  }
+}
