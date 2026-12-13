@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "reviewed": "2026-12-13",
+  "stops": {
+    "1:0": [
+      {
+        "category": "History & architecture",
+        "title": "A palace built between 1962 and 1966",
+        "body": "Ngô Viết Thụ designed the present building, inaugurated on 31 October 1966. The palace's design blends modern architecture with Eastern traditions.",
+        "source": "Independence Palace official architectural records",
+        "url": "https://dinhdoclap.gov.vn/en/independence-palace-architecture/",
+        "interpretation": ""
+      },
+      {
+        "category": "History",
+        "title": "From Norodom Palace to Reunification Hall",
+        "body": "The earlier palace was renamed Independence Palace in 1955. Its replacement became Reunification Hall in 1976.",
+        "source": "Independence Palace national historic site",
+        "url": "https://dinhdoclap.gov.vn/en/the-independence-palace-national-historic-site/",
+        "interpretation": ""
+      }
+    ],
+    "1:1": [
+      {
+        "category": "History & mathematics",
+        "title": "Telecommunications before the internet",
+        "body": "Constructed between 1886 and 1891, the Post Office displays historic regional and telegraph maps.",
+        "source": "Ho Chi Minh City Tourism",
+        "url": "https://visithcmc.net/en/news/buu-dien-trung-tam-sai-gon-net-dep-hai-hoa-giua-long-sai-gon",
+        "interpretation": "Graph theory provides a way to interpret a telegraph map: towns are vertices, connections are edges. This is a mathematical interpretation, not a claim that the original network used modern graph algorithms."
+      }
+    ],
+    "1:2": [
+      {
+        "category": "History",
+        "title": "A nineteenth-century cathedral",
+        "body": "The cathedral dates to 1880 and belongs to a group of colonial-era buildings around the central square.",
+        "source": "Society of Architectural Historians",
+        "url": "https://sah.org/2017/01/27/architectural-layers-of-southeast-asia-vietnam-and-cambodia-field-seminar/",
+        "interpretation": ""
+      }
+    ],
+    "1:4": [
+      {
+        "category": "Urban history",
+        "title": "A street becomes public space",
+        "body": "The boulevard connects City Hall to the river. Its pedestrian redevelopment opened on 30 April 2015.",
+        "source": "Ho Chi Minh City visitor portal",
+        "url": "https://hello.hochiminhcity.gov.vn/en/discover/pho-di-bo-nguyen-hue",
+        "interpretation": ""
+      }
+    ],
+    "2:1": [
+      {
+        "category": "History & statistics",
+        "title": "A museum dedicated to phở",
+        "body": "Opened 15 January 2026. The city's visitor portal describes about 800 square metres spread over three floors, presenting roughly a century of phở heritage.",
+        "source": "Ho Chi Minh City visitor portal (Vietnamese)",
+        "url": "https://hello.hochiminhcity.gov.vn/vi/discover/bao-tang-pho",
+        "interpretation": ""
+      }
+    ],
+    "3:3": [
+      {
+        "category": "Architecture & history",
+        "title": "The former City Hall",
+        "body": "The former colonial town hall dates to 1909, one of the central city's significant architectural landmarks.",
+        "source": "Society of Architectural Historians",
+        "url": "https://sah.org/2017/01/27/architectural-layers-of-southeast-asia-vietnam-and-cambodia-field-seminar/",
+        "interpretation": ""
+      }
+    ],
+    "3:4": [
+      {
+        "category": "Urban history",
+        "title": "A street of architectural layers",
+        "body": "Historic Đồng Khởi is lined with early twentieth-century hotels and the Opera House, completed in 1900.",
+        "source": "Society of Architectural Historians",
+        "url": "https://sah.org/2017/01/27/architectural-layers-of-southeast-asia-vietnam-and-cambodia-field-seminar/",
+        "interpretation": ""
+      }
+    ],
+    "4:1": [
+      {
+        "category": "Mathematics & statistics",
+        "title": "Modelling a sinking delta",
+        "body": "A 2017 peer-reviewed study modelled groundwater extraction over 25 years. It estimated average extraction-related subsidence of about 18 cm over that period, with a modelled annual average of 1.1 cm at the end of the study period.",
+        "source": "Minderhoud et al., Environmental Research Letters (2017)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30344619/",
+        "interpretation": "The researchers coupled a three-dimensional groundwater model with a subsidence module. These are historical model estimates for the region, not 2026 measurements or predictions for our unconfirmed tour stop."
+      }
+    ],
+    "5:1": [
+      {
+        "category": "History & architecture",
+        "title": "Quách Đàm and the market of 1928",
+        "body": "Bình Tây Market opened in 1928 with funding from merchant Quách Đàm. It combines East Asian design and Western construction techniques and received city heritage recognition in 2015.",
+        "source": "Vietnam National Digital Culture Repository",
+        "url": "https://dt.gov.vn/data/cho-binh-tay",
+        "interpretation": ""
+      }
+    ],
+    "6:3": [
+      {
+        "category": "Engineering & mathematics",
+        "title": "A 461-metre tower on soft ground",
+        "body": "Arup describes a bamboo-inspired 461 m tower supported by a thick foundation raft and barrette piles.",
+        "source": "Arup project records",
+        "url": "https://www.arup.com/en-us/projects/landmark-81-tower/",
+        "interpretation": "A spherical-Earth model gives horizon distance d ≈ √(2Rh). Using R = 6,371 km and h = 0.461 km gives about 77 km from the full tower height. The observatory is lower; actual visibility depends on weather, obstructions and refraction."
+      },
+      {
+        "category": "Engineering & statistics",
+        "title": "28 metres of soft clay",
+        "body": "An engineering paper on this building reports a 28 m soft-clay layer with standard penetration test N-values between 0 and 2, a major foundation challenge.",
+        "source": "ASCE engineering proceedings",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784482780.001",
+        "interpretation": ""
+      }
+    ]
+  }
+}
