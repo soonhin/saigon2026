@@ -110,7 +110,22 @@
         "sourceLastChecked": "2026-12-13"
       }
     ],
-    "1:5": [],
+    "1:5": [
+      {
+        "id": "extra-1-5",
+        "title": "The Café Apartment facade (historic capture)",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Saigon%20cafe%20apartment.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Saigon%20cafe%20apartment.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Saigon_cafe_apartment.jpg",
+        "author": "Tranminhthong124",
+        "license": "CC BY-SA 4.0",
+        "captured": "2018-06-23",
+        "description": "Identifiable Café Apartment on Nguyễn Huệ; older appearance, not current condition.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      }
+    ],
     "2:0": [
       {
         "id": "c04",
@@ -159,7 +174,22 @@
         "review": "shortlisted-license-and-identity-reviewed"
       }
     ],
-    "3:1": [],
+    "3:1": [
+      {
+        "id": "extra-3-1",
+        "title": "Tân Định Church",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tan%20Dinh%20Church.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tan%20Dinh%20Church.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Tan_Dinh_Church.jpg",
+        "author": "Tungwuqing",
+        "license": "CC BY-SA 4.0",
+        "captured": "2019-02-09",
+        "description": "Recognisable church; older image.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      }
+    ],
     "3:2": [],
     "3:3": [
       {
@@ -365,8 +395,8 @@
       "Secret weapon bunker requires venue-specific photo",
       "Oasis Cafe branch unresolved",
       "Mekong Delta destination unresolved",
-      "Cafe Apartment/Book Street photo candidates need identity or license confirmation",
-      "Other unfilled stops remain intentionally empty"
+      "Other unfilled stops remain intentionally empty",
+      "Some approved pictures are older historic visual references; verify current facade/access during travel."
     ],
     "reviewScope": "Source pages and licenses reviewed. Browser image rendering and exact premises are not yet fully verified."
   }
