@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
   "project": "Saigon Family Navigator",
-  "release": "V8.5-photo-expansion",
+  "release": "V8.11",
   "updated": "2026-12-13",
-  "photoPolicy": "Curated Wikimedia Commons candidates matched to intended venues and their source-page licences; photos depict dates captured, not guaranteed current conditions. Do not substitute other locations. Unverified venues retain empty photo arrays.",
+  "photoPolicy": "Curated source-linked photography; photos from 2024 onward tagged Recent, older photos Archive. Experience photos must depict genuine interiors/exhibits. Age tags do not imply verified present-day appearance. Do not auto-crawl in browser.",
   "delivery": "Source-verified Commons image file redirects (non-local). Validate browser rendering; image binaries have not been mirrored to Cloudflare.",
   "stops": {
     "0:0": [],
@@ -19,7 +19,9 @@
         "captured": "2023-08-23",
         "description": "Gate/entrance, not palace facade",
         "delivery": "commons-thumbnail",
-        "review": "shortlisted-license-and-identity-reviewed"
+        "review": "shortlisted-license-and-identity-reviewed",
+        "category": "archive",
+        "ageLabel": "Earlier reference"
       },
       {
         "id": "p09",
@@ -32,7 +34,9 @@
         "captured": "2025-08-25",
         "description": "Interior historical detail/photo 2",
         "delivery": "commons-thumbnail",
-        "review": "shortlisted-license-and-identity-reviewed"
+        "review": "shortlisted-license-and-identity-reviewed",
+        "category": "recent",
+        "ageLabel": "Recent view"
       }
     ],
     "1:1": [
@@ -47,7 +51,9 @@
         "captured": "2025-01-25",
         "description": "More recent exterior; first-choice alternative to p02",
         "delivery": "commons-thumbnail",
-        "review": "shortlisted-license-and-identity-reviewed"
+        "review": "shortlisted-license-and-identity-reviewed",
+        "category": "recent",
+        "ageLabel": "Recent view"
       },
       {
         "id": "p02",
@@ -60,7 +66,9 @@
         "captured": "2023-12-10",
         "description": "Building exterior, with temporary foreground work",
         "delivery": "commons-thumbnail",
-        "review": "shortlisted-license-and-identity-reviewed"
+        "review": "shortlisted-license-and-identity-reviewed",
+        "category": "archive",
+        "ageLabel": "Earlier reference"
       }
     ],
     "1:2": [
@@ -76,7 +84,9 @@
         "description": "Cathedral exterior during ongoing restoration; visual condition is date-specific.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "recent",
+        "ageLabel": "Recent view"
       },
       {
         "id": "c02",
@@ -90,7 +100,9 @@
         "description": "Secondary perspective of Notre-Dame Cathedral.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "recent",
+        "ageLabel": "Recent view"
       }
     ],
     "1:3": [],
@@ -107,7 +119,9 @@
         "description": "Willow roundabout/Nguyễn Huệ vicinity, not a single destination entrance.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "recent",
+        "ageLabel": "Recent view"
       }
     ],
     "1:5": [
@@ -123,7 +137,9 @@
         "description": "Identifiable Café Apartment on Nguyễn Huệ; older appearance, not current condition.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "archive",
+        "ageLabel": "Earlier reference"
       }
     ],
     "2:0": [
@@ -139,7 +155,9 @@
         "description": "Street scene; neighbourhood anchor.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "recent",
+        "ageLabel": "Recent view"
       }
     ],
     "2:1": [],
@@ -158,7 +176,9 @@
         "captured": "2025-01-26",
         "description": "Building exterior hero candidate",
         "delivery": "commons-thumbnail",
-        "review": "shortlisted-license-and-identity-reviewed"
+        "review": "shortlisted-license-and-identity-reviewed",
+        "category": "recent",
+        "ageLabel": "Recent view"
       },
       {
         "id": "p08",
@@ -171,7 +191,9 @@
         "captured": "2025-05-01",
         "description": "Outdoor exhibit/photo 2",
         "delivery": "commons-thumbnail",
-        "review": "shortlisted-license-and-identity-reviewed"
+        "review": "shortlisted-license-and-identity-reviewed",
+        "category": "recent",
+        "ageLabel": "Recent view"
       }
     ],
     "3:1": [
@@ -187,10 +209,45 @@
         "description": "Recognisable church; older image.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "archive",
+        "ageLabel": "Earlier reference"
+      },
+      {
+        "id": "v811-tan-dinh-interior",
+        "title": "Tân Định Church — ornate Gothic-style nave",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gian%20Ch%C3%ADnh%20nh%C3%A0%20th%E1%BB%9D%20T%C3%A2n%20%C4%90%E1%BB%8Bnh.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gian%20Ch%C3%ADnh%20nh%C3%A0%20th%E1%BB%9D%20T%C3%A2n%20%C4%90%E1%BB%8Bnh.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Gian_Chính_nhà_thờ_Tân_Định.jpg",
+        "author": "Thanhson43ed",
+        "license": "CC BY-SA 4.0",
+        "captured": "2022-03-21",
+        "description": "Historical interior reference; do not assume current access or condition.",
+        "category": "archive",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-identity-date-license-reviewed",
+        "sourceLastChecked": "2026-12-13",
+        "ageLabel": "Earlier reference"
       }
     ],
-    "3:2": [],
+    "3:2": [
+      {
+        "id": "v811-gia-long",
+        "title": "Ho Chi Minh City Museum — Gia Long Palace exterior",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gia%20Long%20Palace.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gia%20Long%20Palace.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Gia_Long_Palace.jpg",
+        "author": "David Stanley",
+        "license": "CC BY 4.0",
+        "captured": "2025-01-25",
+        "description": "Exterior of the actual museum in former Gia Long Palace; verified geotag and source record.",
+        "category": "recent",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-identity-date-license-reviewed",
+        "sourceLastChecked": "2026-12-13",
+        "ageLabel": "Recent view"
+      }
+    ],
     "3:3": [
       {
         "id": "p03",
@@ -203,7 +260,9 @@
         "captured": "2023-12-10",
         "description": "Street sign and side of City Hall; supplementary detail, not hero image",
         "delivery": "commons-thumbnail",
-        "review": "shortlisted-license-and-identity-reviewed"
+        "review": "shortlisted-license-and-identity-reviewed",
+        "category": "archive",
+        "ageLabel": "Earlier reference"
       }
     ],
     "3:4": [
@@ -219,7 +278,9 @@
         "description": "Bót Catinat historic facade on Đồng Khởi; representative street detail only.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "recent",
+        "ageLabel": "Recent view"
       }
     ],
     "3:5": [
@@ -235,7 +296,9 @@
         "description": "Actual Bùi Viện street, evening street scene.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "recent",
+        "ageLabel": "Recent view"
       }
     ],
     "4:0": [
@@ -251,7 +314,9 @@
         "description": "Tunnels scene; not confirmation of Ben Dinh/Ben Duoc tour entrance.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "recent",
+        "ageLabel": "Recent view"
       },
       {
         "id": "c08",
@@ -265,7 +330,9 @@
         "description": "Additional Củ Chi site scene; exact tour site still to be confirmed.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "recent",
+        "ageLabel": "Recent view"
       }
     ],
     "4:1": [],
@@ -282,7 +349,9 @@
         "captured": "2023-07-12",
         "description": "Market interior, useful for visitor expectations",
         "delivery": "commons-thumbnail",
-        "review": "shortlisted-license-and-identity-reviewed"
+        "review": "shortlisted-license-and-identity-reviewed",
+        "category": "archive",
+        "ageLabel": "Earlier reference"
       }
     ],
     "5:2": [
@@ -298,7 +367,9 @@
         "description": "Correct District 5 church, not identically named churches outside Vietnam.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "archive",
+        "ageLabel": "Earlier reference"
       }
     ],
     "5:3": [
@@ -313,7 +384,9 @@
         "captured": "2022-05-24",
         "description": "Temple facade; older but identifiable",
         "delivery": "commons-thumbnail",
-        "review": "shortlisted-license-and-identity-reviewed"
+        "review": "shortlisted-license-and-identity-reviewed",
+        "category": "archive",
+        "ageLabel": "Earlier reference"
       }
     ],
     "6:0": [
@@ -329,7 +402,25 @@
         "description": "Identifiable Bến Thành Market exterior/market scene.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "recent",
+        "ageLabel": "Recent view"
+      },
+      {
+        "id": "v811-ben-thanh",
+        "title": "Bến Thành Market — June 2025",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2025-06-05%20HCMC%20Ben%20Thanh%20(%E3%83%99%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3%E5%B8%82%E5%A0%B4)Ch%E1%BB%A3%20B%E1%BA%BFn%20Th%C3%A0nh%20%2C%F0%A2%84%82%F0%A4%85%B6%E5%9F%8E%20DSCF2942.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2025-06-05%20HCMC%20Ben%20Thanh%20(%E3%83%99%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3%E5%B8%82%E5%A0%B4)Ch%E1%BB%A3%20B%E1%BA%BFn%20Th%C3%A0nh%20%2C%F0%A2%84%82%F0%A4%85%B6%E5%9F%8E%20DSCF2942.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:2025-06-05_HCMC_Ben_Thanh_(ベンタイン市場)Chợ_Bến_Thành_,𢄂𤅶城_DSCF2942.jpg",
+        "author": "Matsuoka.A",
+        "license": "CC BY-SA 4.0",
+        "captured": "2025-06-05",
+        "description": "Actual Bến Thành Market, recent view.",
+        "category": "recent",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-identity-date-license-reviewed",
+        "sourceLastChecked": "2026-12-13",
+        "ageLabel": "Recent view"
       }
     ],
     "6:1": [],
@@ -347,7 +438,9 @@
         "description": "Landmark 81 tower; not the SkyView ticket desk/entry.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "recent",
+        "ageLabel": "Recent view"
       }
     ],
     "6:4": [
@@ -363,7 +456,9 @@
         "description": "Station historical view; venue may have changed since capture.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "archive",
+        "ageLabel": "Earlier reference"
       }
     ],
     "7:0": [],
@@ -380,7 +475,9 @@
         "description": "Actual international terminal T2, not Terminal 3.",
         "delivery": "commons-redirect-thumbnail",
         "review": "source-page-identity-date-and-license-reviewed",
-        "sourceLastChecked": "2026-12-13"
+        "sourceLastChecked": "2026-12-13",
+        "category": "recent",
+        "ageLabel": "Recent view"
       }
     ]
   },
@@ -398,6 +495,7 @@
       "Other unfilled stops remain intentionally empty",
       "Some approved pictures are older historic visual references; verify current facade/access during travel."
     ],
-    "reviewScope": "Source pages and licenses reviewed. Browser image rendering and exact premises are not yet fully verified."
+    "reviewScope": "Source pages and licenses reviewed. Browser image rendering and exact premises are not yet fully verified.",
+    "release": "Three newly source-checked images added; 2024+ preference and archive distinction applied across existing 24 candidates. Other gaps intentionally remain."
   }
 }
