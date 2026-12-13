@@ -1,12 +1,35 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": 2,
   "project": "Saigon Family Navigator",
-  "release": "V8.11",
+  "release": "V8.14",
   "updated": "2026-12-13",
-  "photoPolicy": "Curated source-linked photography; photos from 2024 onward tagged Recent, older photos Archive. Experience photos must depict genuine interiors/exhibits. Age tags do not imply verified present-day appearance. Do not auto-crawl in browser.",
+  "photoPolicy": "Render existing licensed photographs with credit; play videos on request using platform player; link external galleries/articles without copying images. Capture and publication dates distinct; no assumed rights.",
   "delivery": "Source-verified Commons image file redirects (non-local). Validate browser rendering; image binaries have not been mirrored to Cloudflare.",
   "stops": {
-    "0:0": [],
+    "0:0": [
+      {
+        "id": "media-1",
+        "kind": "external",
+        "title": "KiN Hotel official gallery",
+        "source": "https://kinhotel.com/en/kin/kin-hotel-ly-tu-trong-edition",
+        "publisher": "Source",
+        "description": "Exact hotel; official venue imagery.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-2",
+        "kind": "external",
+        "title": "Hotel guest and room photos",
+        "source": "https://sg.trip.com/hotels/ho-chi-minh-city-hotel-detail-713755/kin-hotel-ly-tu-trong/photo.html",
+        "publisher": "Source",
+        "description": "External photo gallery; dates vary.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      }
+    ],
     "1:0": [
       {
         "id": "p01",
@@ -21,7 +44,9 @@
         "delivery": "commons-thumbnail",
         "review": "shortlisted-license-and-identity-reviewed",
         "category": "archive",
-        "ageLabel": "Earlier reference"
+        "ageLabel": "Earlier reference",
+        "kind": "photo",
+        "publisher": "Source"
       },
       {
         "id": "p09",
@@ -36,7 +61,35 @@
         "delivery": "commons-thumbnail",
         "review": "shortlisted-license-and-identity-reviewed",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-3",
+        "kind": "video",
+        "title": "Independence Palace · Through My Lens",
+        "source": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=1023s",
+        "publisher": "Source",
+        "description": "2026 upload; creator chapter timestamp.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "QwI9s4bAsN0",
+        "start": 1023
+      },
+      {
+        "id": "media-4",
+        "kind": "video",
+        "title": "Independence Palace walking tour",
+        "source": "https://www.youtube.com/watch?v=Uvo8ExNuMI0&t=0s",
+        "publisher": "Source",
+        "description": "Published 2026; source describes 2 September visit.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "Uvo8ExNuMI0",
+        "start": 0
       }
     ],
     "1:1": [
@@ -53,7 +106,9 @@
         "delivery": "commons-thumbnail",
         "review": "shortlisted-license-and-identity-reviewed",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
       },
       {
         "id": "p02",
@@ -68,7 +123,22 @@
         "delivery": "commons-thumbnail",
         "review": "shortlisted-license-and-identity-reviewed",
         "category": "archive",
-        "ageLabel": "Earlier reference"
+        "ageLabel": "Earlier reference",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-5",
+        "kind": "video",
+        "title": "Central Post Office · Through My Lens",
+        "source": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=1135s",
+        "publisher": "Source",
+        "description": "2026 upload; creator chapter timestamp.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "QwI9s4bAsN0",
+        "start": 1135
       }
     ],
     "1:2": [
@@ -86,7 +156,9 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
       },
       {
         "id": "c02",
@@ -102,10 +174,61 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-6",
+        "kind": "video",
+        "title": "Notre Dame Cathedral · Through My Lens",
+        "source": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=1096s",
+        "publisher": "Source",
+        "description": "2026 upload; creator chapter timestamp.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "QwI9s4bAsN0",
+        "start": 1096
       }
     ],
-    "1:3": [],
+    "1:3": [
+      {
+        "id": "media-7",
+        "kind": "video",
+        "title": "Book Street · Through My Lens",
+        "source": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=1182s",
+        "publisher": "Source",
+        "description": "2026 upload; creator chapter timestamp.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "QwI9s4bAsN0",
+        "start": 1182
+      },
+      {
+        "id": "media-8",
+        "kind": "external",
+        "title": "Book Street walkthrough and photographs",
+        "source": "https://ahoyvietnam.com/ho-chi-minh-city-book-street/",
+        "publisher": "Source",
+        "description": "Includes creator's 2025 walking video and venue photographs.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-9",
+        "kind": "external",
+        "title": "Book Street photo collection",
+        "source": "https://www.vietnamairlines.com/tw/en/plan-book/travel/travel-guide/ho-chi-minh-city-book-street",
+        "publisher": "Source",
+        "description": "Street and café imagery.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      }
+    ],
     "1:4": [
       {
         "id": "c03",
@@ -121,7 +244,44 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-10",
+        "kind": "external",
+        "title": "Downtown Saigon in 1966",
+        "source": "https://saigoneer.com/old-saigon/old-saigon-categories/7192-photos-take-a-tour-of-1966-saigon",
+        "publisher": "Source",
+        "description": "Historical views of Nguyen Hue and City Hall.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-11",
+        "kind": "external",
+        "title": "Dong Khoi and Nguyen Hue neighbourhood guide",
+        "source": "https://www.discoversaigon.vn/en/neighborhoods/dong-khoi-nguyen-hue",
+        "publisher": "Source",
+        "description": "Street-level context.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-12",
+        "kind": "video",
+        "title": "Nguyen Hue evening street",
+        "source": "https://www.youtube.com/watch?v=TdFc1Nw6KVY&t=91s",
+        "publisher": "Source",
+        "description": "2026 upload; exceptional football celebration, not typical crowd conditions.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "TdFc1Nw6KVY",
+        "start": 91
       }
     ],
     "1:5": [
@@ -139,7 +299,22 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "archive",
-        "ageLabel": "Earlier reference"
+        "ageLabel": "Earlier reference",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-13",
+        "kind": "video",
+        "title": "Cafe Apartment · Through My Lens",
+        "source": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=1271s",
+        "publisher": "Source",
+        "description": "2026 upload; creator chapter timestamp.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "QwI9s4bAsN0",
+        "start": 1271
       }
     ],
     "2:0": [
@@ -157,13 +332,122 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-14",
+        "kind": "external",
+        "title": "Pham Ngu Lao photo collection",
+        "source": "https://commons.wikimedia.org/wiki/Category:Pham_Ngu_Lao_Street%2C_Ho_Chi_Minh_City",
+        "publisher": "Source",
+        "description": "Wikimedia collection; individual dates and licenses vary.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
       }
     ],
-    "2:1": [],
-    "2:2": [],
-    "2:3": [],
-    "2:4": [],
+    "2:1": [
+      {
+        "id": "media-15",
+        "kind": "external",
+        "title": "Phở Museum exhibition",
+        "source": "https://phomuseum.com/en/exhibition",
+        "publisher": "Source",
+        "description": "Official exhibition imagery; exact venue.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-16",
+        "kind": "external",
+        "title": "Phở Museum visitor guide",
+        "source": "https://hello.hochiminhcity.gov.vn/en/discover/bao-tang-pho",
+        "publisher": "Source",
+        "description": "2026 museum; official city visitor portal.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      }
+    ],
+    "2:2": [
+      {
+        "id": "media-17",
+        "kind": "external",
+        "title": "Historic bunker photo report",
+        "source": "https://news.tuoitre.vn/hidden-tunnels-wartime-sites-offer-deeper-look-at-ho-chi-minh-city-103260416142433725.htm",
+        "publisher": "Source",
+        "description": "2026 reporting; includes the planned address, as well as other sites.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-18",
+        "kind": "video-link",
+        "title": "Historic site video report",
+        "source": "https://www.hcmcpv.org.vn/tin-tuc/-video-co-so-giau-vu-khi-cua-biet-dong-thanh-danh-dinh-doc-lap-nam-1968-1491906670",
+        "publisher": "Source",
+        "description": "Local Vietnamese source; opens publisher's player.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      }
+    ],
+    "2:3": [
+      {
+        "id": "media-19",
+        "kind": "external",
+        "title": "Oasis koi café photo report",
+        "source": "https://e.vnexpress.net/photo/places/hcmc-koi-fish-cafe-draws-foreign-tourists-4828450.html",
+        "publisher": "Source",
+        "description": "Phu Nhuan example only; intended branch unconfirmed.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-20",
+        "kind": "video",
+        "title": "Dining beside koi at Oasis",
+        "source": "https://www.youtube.com/watch?v=GnmnO3i1mRg&t=0s",
+        "publisher": "Source",
+        "description": "Illustrative visit; branch not confirmed.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "GnmnO3i1mRg",
+        "start": 0
+      }
+    ],
+    "2:4": [
+      {
+        "id": "media-21",
+        "kind": "external",
+        "title": "Japan Town neighbourhood guide",
+        "source": "https://www.discoversaigon.vn/en/neighborhoods/pho-nhat-thai-van-lung",
+        "publisher": "Source",
+        "description": "Street and dining context.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-22",
+        "kind": "video",
+        "title": "Japan Town nightlife",
+        "source": "https://www.youtube.com/watch?v=TdFc1Nw6KVY&t=584s",
+        "publisher": "Source",
+        "description": "2026 upload; exceptional football celebration, not typical crowd conditions.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "TdFc1Nw6KVY",
+        "start": 584
+      }
+    ],
     "3:0": [
       {
         "id": "p07",
@@ -178,7 +462,9 @@
         "delivery": "commons-thumbnail",
         "review": "shortlisted-license-and-identity-reviewed",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
       },
       {
         "id": "p08",
@@ -193,7 +479,22 @@
         "delivery": "commons-thumbnail",
         "review": "shortlisted-license-and-identity-reviewed",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-23",
+        "kind": "video",
+        "title": "War Remnants Museum · Through My Lens",
+        "source": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=962s",
+        "publisher": "Source",
+        "description": "2026 upload; creator chapter timestamp.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "QwI9s4bAsN0",
+        "start": 962
       }
     ],
     "3:1": [
@@ -211,7 +512,9 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "archive",
-        "ageLabel": "Earlier reference"
+        "ageLabel": "Earlier reference",
+        "kind": "photo",
+        "publisher": "Source"
       },
       {
         "id": "v811-tan-dinh-interior",
@@ -227,7 +530,22 @@
         "delivery": "commons-redirect-thumbnail",
         "review": "source-identity-date-license-reviewed",
         "sourceLastChecked": "2026-12-13",
-        "ageLabel": "Earlier reference"
+        "ageLabel": "Earlier reference",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-24",
+        "kind": "video",
+        "title": "Tan Dinh Church · Through My Lens",
+        "source": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=1371s",
+        "publisher": "Source",
+        "description": "2026 upload; creator chapter timestamp.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "QwI9s4bAsN0",
+        "start": 1371
       }
     ],
     "3:2": [
@@ -245,7 +563,64 @@
         "delivery": "commons-redirect-thumbnail",
         "review": "source-identity-date-license-reviewed",
         "sourceLastChecked": "2026-12-13",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-25",
+        "kind": "external",
+        "title": "City museum visitor guide",
+        "source": "https://hello.hochiminhcity.gov.vn/en/discover/bao-tang-thanh-pho-ho-chi-minh",
+        "publisher": "Hello Ho Chi Minh City",
+        "description": "Architecture, historical collections and visitor context.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-26",
+        "kind": "external",
+        "title": "Preserving the memory of Ho Chi Minh City",
+        "source": "https://vietnam.vnanet.vn/english/english/long-form/preserving-the-memory-of-ho-chi-minh-city-457894.html",
+        "publisher": "Vietnam Pictorial",
+        "description": "Illustrated report on the palace, museum exhibits and underground bunker.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-27",
+        "kind": "external",
+        "title": "Museum photo collection",
+        "source": "https://commons.wikimedia.org/wiki/Category:Museum_of_Ho_Chi_Minh_City",
+        "publisher": "Wikimedia Commons",
+        "description": "Exterior, interior and collections; individual image licences vary.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-28",
+        "kind": "external",
+        "title": "Museum exhibit photographs",
+        "source": "https://commons.wikimedia.org/wiki/Category:Collections_of_the_Museum_of_Ho_Chi_Minh_City",
+        "publisher": "Wikimedia Commons",
+        "description": "Browse historical artefacts and exhibits.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-29",
+        "kind": "external",
+        "title": "Historic mansion and reopened bunker",
+        "source": "https://vietnamnet.vn/en/historic-saigon-mansion-reopens-secret-bunker-to-visitors-2510161.html",
+        "publisher": "VietnamNet",
+        "description": "Illustrated visitor context; museum bunker, distinct from the separate secret weapon bunker stop.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
       }
     ],
     "3:3": [
@@ -262,7 +637,20 @@
         "delivery": "commons-thumbnail",
         "review": "shortlisted-license-and-identity-reviewed",
         "category": "archive",
-        "ageLabel": "Earlier reference"
+        "ageLabel": "Earlier reference",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-30",
+        "kind": "external",
+        "title": "Downtown Saigon in 1966",
+        "source": "https://saigoneer.com/old-saigon/old-saigon-categories/7192-photos-take-a-tour-of-1966-saigon",
+        "publisher": "Source",
+        "description": "Historical views of Nguyen Hue and City Hall.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
       }
     ],
     "3:4": [
@@ -280,7 +668,31 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-31",
+        "kind": "external",
+        "title": "Dong Khoi and Nguyen Hue neighbourhood guide",
+        "source": "https://www.discoversaigon.vn/en/neighborhoods/dong-khoi-nguyen-hue",
+        "publisher": "Source",
+        "description": "Street-level context.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-32",
+        "kind": "external",
+        "title": "Dong Khoi then and now",
+        "source": "https://www.saigoneer.com/old-saigon/old-saigon-categories/14392-photos-saigon-then-now-rue-catinat%2C-tu-do-and-dong-khoi-street",
+        "publisher": "Source",
+        "description": "Archive comparison.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
       }
     ],
     "3:5": [
@@ -298,7 +710,22 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-33",
+        "kind": "video",
+        "title": "Bui Vien nightlife",
+        "source": "https://www.youtube.com/watch?v=TdFc1Nw6KVY&t=325s",
+        "publisher": "Source",
+        "description": "2026 upload; exceptional football celebration, not typical crowd conditions.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "TdFc1Nw6KVY",
+        "start": 325
       }
     ],
     "4:0": [
@@ -316,7 +743,9 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
       },
       {
         "id": "c08",
@@ -332,11 +761,63 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-34",
+        "kind": "external",
+        "title": "Cu Chi visitor sites",
+        "source": "https://hello.hochiminhcity.gov.vn/en/discover/dia-dao-cu-chi",
+        "publisher": "Source",
+        "description": "Both sites; actual excursion still unconfirmed.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
       }
     ],
-    "4:1": [],
-    "5:0": [],
+    "4:1": [
+      {
+        "id": "media-35",
+        "kind": "video",
+        "title": "Ben Tre Mekong day trip",
+        "source": "https://www.youtube.com/watch?v=6_sX2sKqIhg&t=233s",
+        "publisher": "Source",
+        "description": "2026 upload; example itinerary, not our confirmed tour.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "6_sX2sKqIhg",
+        "start": 233
+      }
+    ],
+    "5:0": [
+      {
+        "id": "media-36",
+        "kind": "video",
+        "title": "Cholon and Binh Tay Market",
+        "source": "https://www.youtube.com/watch?v=SWt01HqUn6c&t=0s",
+        "publisher": "Source",
+        "description": "District-level travel vlog.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "SWt01HqUn6c",
+        "start": 0
+      },
+      {
+        "id": "media-37",
+        "kind": "external",
+        "title": "Cholon heritage photo guide",
+        "source": "https://govietnam.travel/destination/cholon-cluster-binh-tay-market-thien-hau-pagoda/",
+        "publisher": "Source",
+        "description": "Market and temple imagery.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      }
+    ],
     "5:1": [
       {
         "id": "p04",
@@ -351,7 +832,33 @@
         "delivery": "commons-thumbnail",
         "review": "shortlisted-license-and-identity-reviewed",
         "category": "archive",
-        "ageLabel": "Earlier reference"
+        "ageLabel": "Earlier reference",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-38",
+        "kind": "video",
+        "title": "Cholon and Binh Tay Market",
+        "source": "https://www.youtube.com/watch?v=SWt01HqUn6c&t=0s",
+        "publisher": "Source",
+        "description": "District-level travel vlog.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "SWt01HqUn6c",
+        "start": 0
+      },
+      {
+        "id": "media-39",
+        "kind": "external",
+        "title": "Cholon heritage photo guide",
+        "source": "https://govietnam.travel/destination/cholon-cluster-binh-tay-market-thien-hau-pagoda/",
+        "publisher": "Source",
+        "description": "Market and temple imagery.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
       }
     ],
     "5:2": [
@@ -369,7 +876,31 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "archive",
-        "ageLabel": "Earlier reference"
+        "ageLabel": "Earlier reference",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-40",
+        "kind": "external",
+        "title": "Cha Tam Church photographs",
+        "source": "https://www.vietnam.vn/en/nha-tho-nguoi-hoa-giua-cho-lon-noi-nhieu-ban-tre-tim-den-dip-noel",
+        "publisher": "Source",
+        "description": "Church and Christmas context.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-41",
+        "kind": "external",
+        "title": "Cha Tam Wikimedia gallery",
+        "source": "https://commons.wikimedia.org/wiki/Category:Saint_Francis_Xavier_Church_(Ho_Chi_Minh_City)",
+        "publisher": "Source",
+        "description": "Individual photo licenses and dates.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
       }
     ],
     "5:3": [
@@ -386,7 +917,33 @@
         "delivery": "commons-thumbnail",
         "review": "shortlisted-license-and-identity-reviewed",
         "category": "archive",
-        "ageLabel": "Earlier reference"
+        "ageLabel": "Earlier reference",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-42",
+        "kind": "video",
+        "title": "Thien Hau Pagoda",
+        "source": "https://www.youtube.com/watch?v=SWt01HqUn6c&t=1386s",
+        "publisher": "Source",
+        "description": "Creator chapter timestamp.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "SWt01HqUn6c",
+        "start": 1386
+      },
+      {
+        "id": "media-43",
+        "kind": "external",
+        "title": "Cholon heritage photo guide",
+        "source": "https://govietnam.travel/destination/cholon-cluster-binh-tay-market-thien-hau-pagoda/",
+        "publisher": "Source",
+        "description": "Market and temple imagery.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
       }
     ],
     "6:0": [
@@ -404,7 +961,9 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
       },
       {
         "id": "v811-ben-thanh",
@@ -420,11 +979,61 @@
         "delivery": "commons-redirect-thumbnail",
         "review": "source-identity-date-license-reviewed",
         "sourceLastChecked": "2026-12-13",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-44",
+        "kind": "video",
+        "title": "Ben Thanh Market · Through My Lens",
+        "source": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=360s",
+        "publisher": "Source",
+        "description": "2026 upload; creator chapter timestamp.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "QwI9s4bAsN0",
+        "start": 360
       }
     ],
-    "6:1": [],
-    "6:2": [],
+    "6:1": [
+      {
+        "id": "media-45",
+        "kind": "external",
+        "title": "Saigon Square shopping guide",
+        "source": "https://www.vietnamtourism.com/en/saigon-square-market-in-ho-chi-minh-city-is-it-worth",
+        "publisher": "Source",
+        "description": "2026 comparison with Ben Thanh.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      }
+    ],
+    "6:2": [
+      {
+        "id": "media-46",
+        "kind": "external",
+        "title": "Saigon Centre and Takashimaya",
+        "source": "https://enter.vn/en/discover/saigon-centre",
+        "publisher": "Source",
+        "description": "Mall entrance and shopping context.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-47",
+        "kind": "external",
+        "title": "Takashimaya visitor guide",
+        "source": "https://enter.vn/en/discover/takashimaya-sai-gon",
+        "publisher": "Source",
+        "description": "Department store and food hall.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      }
+    ],
     "6:3": [
       {
         "id": "c11",
@@ -440,7 +1049,22 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-48",
+        "kind": "video",
+        "title": "Landmark 81 · Through My Lens",
+        "source": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=102s",
+        "publisher": "Source",
+        "description": "2026 upload; creator chapter timestamp.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "QwI9s4bAsN0",
+        "start": 102
       }
     ],
     "6:4": [
@@ -458,10 +1082,57 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "archive",
-        "ageLabel": "Earlier reference"
+        "ageLabel": "Earlier reference",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-49",
+        "kind": "external",
+        "title": "Waterbus video moments",
+        "source": "https://whattodoin.fyi/ho-chi-minh-city/place/saigon-waterbus?play=1",
+        "publisher": "Source",
+        "description": "Indexed travel vlog segments; sailings not confirmed.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-50",
+        "kind": "external",
+        "title": "Waterbus visitor portal",
+        "source": "https://hello.hochiminhcity.gov.vn/en/discover/buyt-duong-song-sai-gon",
+        "publisher": "Source",
+        "description": "River views and visitor information.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
       }
     ],
-    "7:0": [],
+    "7:0": [
+      {
+        "id": "media-51",
+        "kind": "external",
+        "title": "KiN Hotel official gallery",
+        "source": "https://kinhotel.com/en/kin/kin-hotel-ly-tu-trong-edition",
+        "publisher": "Source",
+        "description": "Exact hotel; official venue imagery.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "media-52",
+        "kind": "external",
+        "title": "Hotel guest and room photos",
+        "source": "https://sg.trip.com/hotels/ho-chi-minh-city-hotel-detail-713755/kin-hotel-ly-tu-trong/photo.html",
+        "publisher": "Source",
+        "description": "External photo gallery; dates vary.",
+        "published": "",
+        "license": "External source; no republication permission established",
+        "review": "Reference metadata only; full content and availability not independently qualified"
+      }
+    ],
     "7:1": [
       {
         "id": "c13",
@@ -477,25 +1148,24 @@
         "review": "source-page-identity-date-and-license-reviewed",
         "sourceLastChecked": "2026-12-13",
         "category": "recent",
-        "ageLabel": "Recent view"
+        "ageLabel": "Recent view",
+        "kind": "photo",
+        "publisher": "Source"
+      },
+      {
+        "id": "media-53",
+        "kind": "video",
+        "title": "International terminal departure walk",
+        "source": "https://www.youtube.com/watch?v=mFdJdkFqYcE&t=83s",
+        "publisher": "Source",
+        "description": "2025 upload; check-in and terminal interior, not drop-off verification.",
+        "published": "",
+        "license": "Platform player; embedding subject to publisher settings",
+        "review": "Reference metadata only; full content and availability not independently qualified",
+        "video": "mFdJdkFqYcE",
+        "start": 83
       }
     ]
   },
-  "reviewNotes": {
-    "excluded": [
-      "St Francis Xavier Church. (28616190186).jpg — located in Melaka, Malaysia, not Cho Lon",
-      "Museum of Ho Chi Minh City.jpg — geotag points elsewhere; unsuitable as verified museum facade"
-    ],
-    "pending": [
-      "KiN Hotel requires permission or own photos",
-      "Pho Museum requires licensed venue-specific photo",
-      "Secret weapon bunker requires venue-specific photo",
-      "Oasis Cafe branch unresolved",
-      "Mekong Delta destination unresolved",
-      "Other unfilled stops remain intentionally empty",
-      "Some approved pictures are older historic visual references; verify current facade/access during travel."
-    ],
-    "reviewScope": "Source pages and licenses reviewed. Browser image rendering and exact premises are not yet fully verified.",
-    "release": "Three newly source-checked images added; 2024+ preference and archive distinction applied across existing 24 candidates. Other gaps intentionally remain."
-  }
+  "reviewNotes": "Migrated existing photo and media records; added five sourced City Museum references. Existing links and playback require live qualification."
 }
