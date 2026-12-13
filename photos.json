@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0",
   "project": "Saigon Family Navigator",
-  "release": "V8.4",
+  "release": "V8.5-photo-expansion",
   "updated": "2026-12-13",
-  "photoPolicy": "Curated candidates only; no live search. Missing images are intentionally absent. Photography dates are capture dates, not confirmation of present-day condition.",
-  "delivery": "Fixed Wikimedia Commons thumbnail URLs, NOT downloaded/local image binaries. A future local mirror may replace src after license-compliant download.",
+  "photoPolicy": "Curated Wikimedia Commons candidates matched to intended venues and their source-page licences; photos depict dates captured, not guaranteed current conditions. Do not substitute other locations. Unverified venues retain empty photo arrays.",
+  "delivery": "Source-verified Commons image file redirects (non-local). Validate browser rendering; image binaries have not been mirrored to Cloudflare.",
   "stops": {
     "0:0": [],
     "1:0": [
@@ -63,11 +63,70 @@
         "review": "shortlisted-license-and-identity-reviewed"
       }
     ],
-    "1:2": [],
+    "1:2": [
+      {
+        "id": "c01",
+        "title": "Saigon Notre-Dame Cathedral, Feb 2025",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Saigon%20Notre-Dame%20Cathedral.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Saigon%20Notre-Dame%20Cathedral.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Saigon_Notre-Dame_Cathedral.jpg",
+        "author": "Allan Henderson",
+        "license": "CC BY 2.0",
+        "captured": "2025-02-01",
+        "description": "Cathedral exterior during ongoing restoration; visual condition is date-specific.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      },
+      {
+        "id": "c02",
+        "title": "Notre-Dame Cathedral, 2024",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Notre%20Dame%20de%20Saigon%202024.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Notre%20Dame%20de%20Saigon%202024.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_Saigon_2024.jpg",
+        "author": "Duong VTH",
+        "license": "CC BY-SA 4.0",
+        "captured": "2024",
+        "description": "Secondary perspective of Notre-Dame Cathedral.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      }
+    ],
     "1:3": [],
-    "1:4": [],
+    "1:4": [
+      {
+        "id": "c03",
+        "title": "Nguyễn Huệ area at night, Dec 2024",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/04-12-24%20Nguyen%20Hue%20Street%2C%20Ho%20Chi%20Minh%20City.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/04-12-24%20Nguyen%20Hue%20Street%2C%20Ho%20Chi%20Minh%20City.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:04-12-24_Nguyen_Hue_Street,_Ho_Chi_Minh_City.jpg",
+        "author": "Xuanphuocle",
+        "license": "CC0 1.0",
+        "captured": "2024-12-04",
+        "description": "Willow roundabout/Nguyễn Huệ vicinity, not a single destination entrance.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      }
+    ],
     "1:5": [],
-    "2:0": [],
+    "2:0": [
+      {
+        "id": "c04",
+        "title": "Phạm Ngũ Lão Street, Feb 2025",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/%C4%90%C6%B0%E1%BB%9Dng%20Ph%E1%BA%A1m%20Ng%C5%A9%20L%C3%A3o.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/%C4%90%C6%B0%E1%BB%9Dng%20Ph%E1%BA%A1m%20Ng%C5%A9%20L%C3%A3o.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Đường_Phạm_Ngũ_Lão.jpg",
+        "author": "Lý Kiến Quốc",
+        "license": "CC BY-SA 4.0",
+        "captured": "2025-02-01",
+        "description": "Street scene; neighbourhood anchor.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      }
+    ],
     "2:1": [],
     "2:2": [],
     "2:3": [],
@@ -117,9 +176,68 @@
         "review": "shortlisted-license-and-identity-reviewed"
       }
     ],
-    "3:4": [],
-    "3:5": [],
-    "4:0": [],
+    "3:4": [
+      {
+        "id": "c05",
+        "title": "Đồng Khởi Street heritage facade, Jun 2026",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bot%20Catinat%20building%20on%20Dong%20Khoi%20Street%2C%20Ho%20Chi%20Minh%20City%20-%202.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bot%20Catinat%20building%20on%20Dong%20Khoi%20Street%2C%20Ho%20Chi%20Minh%20City%20-%202.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bot_Catinat_building_on_Dong_Khoi_Street,_Ho_Chi_Minh_City_-_2.jpg",
+        "author": "MagnaFine",
+        "license": "CC BY-SA 4.0",
+        "captured": "2026-06-10",
+        "description": "Bót Catinat historic facade on Đồng Khởi; representative street detail only.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      }
+    ],
+    "3:5": [
+      {
+        "id": "c06",
+        "title": "Bùi Viện Street at night, Nov 2024",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2024-11-16%20Ho%20Chi%20Minh%20City%2C%20Bui%20Vien%20Street%20at%20night%201.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2024-11-16%20Ho%20Chi%20Minh%20City%2C%20Bui%20Vien%20Street%20at%20night%201.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:2024-11-16_Ho_Chi_Minh_City,_Bui_Vien_Street_at_night_1.jpg",
+        "author": "Alexkom000",
+        "license": "CC BY 4.0",
+        "captured": "2024-11-16",
+        "description": "Actual Bùi Viện street, evening street scene.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      }
+    ],
+    "4:0": [
+      {
+        "id": "c07",
+        "title": "Củ Chi Tunnels, Feb 2025",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cu%20Chi%20Tunnels%20Vietnam%20war.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cu%20Chi%20Tunnels%20Vietnam%20war.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cu_Chi_Tunnels_Vietnam_war.jpg",
+        "author": "Andre Hospers",
+        "license": "CC BY-SA 4.0",
+        "captured": "2025-02-26",
+        "description": "Tunnels scene; not confirmation of Ben Dinh/Ben Duoc tour entrance.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      },
+      {
+        "id": "c08",
+        "title": "Củ Chi Tunnels visitor scene, Aug 2025",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/A%20Part%20Of%20Cu%20Chi%20Tunnels.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/A%20Part%20Of%20Cu%20Chi%20Tunnels.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:A_Part_Of_Cu_Chi_Tunnels.jpg",
+        "author": "MinhVN123",
+        "license": "CC BY-SA 4.0",
+        "captured": "2025-08-09",
+        "description": "Additional Củ Chi site scene; exact tour site still to be confirmed.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      }
+    ],
     "4:1": [],
     "5:0": [],
     "5:1": [
@@ -137,7 +255,22 @@
         "review": "shortlisted-license-and-identity-reviewed"
       }
     ],
-    "5:2": [],
+    "5:2": [
+      {
+        "id": "c09",
+        "title": "Cha Tam / Saint Francis Xavier Church, May 2022",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cha%20Tam%20Church.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cha%20Tam%20Church.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cha_Tam_Church.jpg",
+        "author": "Trung geo",
+        "license": "CC0 1.0",
+        "captured": "2022-05-24",
+        "description": "Correct District 5 church, not identically named churches outside Vietnam.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      }
+    ],
     "5:3": [
       {
         "id": "p05",
@@ -153,12 +286,88 @@
         "review": "shortlisted-license-and-identity-reviewed"
       }
     ],
-    "6:0": [],
+    "6:0": [
+      {
+        "id": "c10",
+        "title": "Bến Thành Market, Jan 2025",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ben%20Thanh%20Market%202025.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ben%20Thanh%20Market%202025.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Ben_Thanh_Market_2025.jpg",
+        "author": "HuangWending18072009",
+        "license": "CC0 1.0",
+        "captured": "2025-01-17",
+        "description": "Identifiable Bến Thành Market exterior/market scene.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      }
+    ],
     "6:1": [],
     "6:2": [],
-    "6:3": [],
-    "6:4": [],
+    "6:3": [
+      {
+        "id": "c11",
+        "title": "Landmark 81 building, Jun 2026",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The%20Landmark81.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The%20Landmark81.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Landmark81.jpg",
+        "author": "Mina Nauy",
+        "license": "CC BY-SA 3.0",
+        "captured": "2026-06-26",
+        "description": "Landmark 81 tower; not the SkyView ticket desk/entry.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      }
+    ],
+    "6:4": [
+      {
+        "id": "c12",
+        "title": "Bạch Đằng Waterbus station, Dec 2019",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bach%20Dang%20Station%20-%20Sai%20Gon%20Water%20Bus.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bach%20Dang%20Station%20-%20Sai%20Gon%20Water%20Bus.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bach_Dang_Station_-_Sai_Gon_Water_Bus.jpg",
+        "author": "Pk.over",
+        "license": "CC0 1.0",
+        "captured": "2019-12-28",
+        "description": "Station historical view; venue may have changed since capture.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      }
+    ],
     "7:0": [],
-    "7:1": []
+    "7:1": [
+      {
+        "id": "c13",
+        "title": "Tan Son Nhat International Terminal T2, Aug 2026",
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tan%20Son%20Nhat%20International%20Terminal%20(08.2026).jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tan%20Son%20Nhat%20International%20Terminal%20(08.2026).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Tan_Son_Nhat_International_Terminal_(08.2026).jpg",
+        "author": "Hwi.padam",
+        "license": "CC BY-SA 4.0",
+        "captured": "2026-08-28",
+        "description": "Actual international terminal T2, not Terminal 3.",
+        "delivery": "commons-redirect-thumbnail",
+        "review": "source-page-identity-date-and-license-reviewed",
+        "sourceLastChecked": "2026-12-13"
+      }
+    ]
+  },
+  "reviewNotes": {
+    "excluded": [
+      "St Francis Xavier Church. (28616190186).jpg — located in Melaka, Malaysia, not Cho Lon",
+      "Museum of Ho Chi Minh City.jpg — geotag points elsewhere; unsuitable as verified museum facade"
+    ],
+    "pending": [
+      "KiN Hotel requires permission or own photos",
+      "Pho Museum requires licensed venue-specific photo",
+      "Secret weapon bunker requires venue-specific photo",
+      "Oasis Cafe branch unresolved",
+      "Mekong Delta destination unresolved",
+      "Cafe Apartment/Book Street photo candidates need identity or license confirmation",
+      "Other unfilled stops remain intentionally empty"
+    ],
+    "reviewScope": "Source pages and licenses reviewed. Browser image rendering and exact premises are not yet fully verified."
   }
 }
