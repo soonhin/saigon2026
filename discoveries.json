@@ -1,0 +1,2163 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "1.0.1",
+  "generatedAt": "2026-12-13T17:08:43+08:00",
+  "itineraryBaseline": "V8.26",
+  "travelDates": {
+    "start": "2026-12-25",
+    "end": "2027-01-01"
+  },
+  "comparisonMarket": "Singapore",
+  "stops": {
+    "0:0": {
+      "name": "KiN Hotel Ly Tu Trong Edition",
+      "status": "not_yet_researched",
+      "summary": "Hotel branch screened; no hotel-specific item qualified.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "Official hotel page confirms branch near Ben Thanh; no exclusive item found.",
+        "Nearby retail product-level sweep incomplete; no arrival/departure shop assumption."
+      ]
+    },
+    "1:0": {
+      "name": "Independence Palace",
+      "status": "researched",
+      "summary": "Independence Palace – Stand By A4 poster; From Norodom Palace to Independence Palace (1868–1966)",
+      "associations": [
+        {
+          "discoveryId": "dinh-stand-by-a4",
+          "proximity": "on_site",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": null
+        },
+        {
+          "discoveryId": "palace-norodom-exhibit",
+          "proximity": "on_site",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": null
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "1:1": {
+      "name": "Saigon Central Post Office",
+      "status": "researched",
+      "summary": "Saigon – Ho Chi Minh City Heritage (2025 bilingual reprint)",
+      "associations": [
+        {
+          "discoveryId": "saigon-heritage-2025-m01",
+          "proximity": "nearby",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": "Book Street adjacent to Post Office; qualitative only."
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "1:2": {
+      "name": "Notre Dame Cathedral of Saigon",
+      "status": "researched",
+      "summary": "Notre-Dame Cathedral Christmas lighting 2026; Saigon – Ho Chi Minh City Heritage (2025 bilingual reprint)",
+      "associations": [
+        {
+          "discoveryId": "notre-dame-lights-2026",
+          "proximity": "on_site",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": null
+        },
+        {
+          "discoveryId": "saigon-heritage-2025-m01",
+          "proximity": "nearby",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": "Book Street next to cathedral square; qualitative only."
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "1:3": {
+      "name": "Ho Chi Minh City Book Street",
+      "status": "researched",
+      "summary": "Saigon – Ho Chi Minh City Heritage (2025 bilingual reprint)",
+      "associations": [
+        {
+          "discoveryId": "saigon-heritage-2025-m01",
+          "proximity": "on_site",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": null
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "1:4": {
+      "name": "Nguyen Hue Street",
+      "status": "researched",
+      "summary": "Hands-on Lotus Tea Experience; Heritage Tea Gift Box – Oolong, Ancient Green & Hà Giang Black",
+      "associations": [
+        {
+          "discoveryId": "traviet-lotus-hai-trieu",
+          "proximity": "nearby",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": "Provider describes proximity to Nguyễn Huệ; exact distance from itinerary pin not measured."
+        },
+        {
+          "discoveryId": "traviet-heritage-three-teas",
+          "proximity": "nearby",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": "Provider describes proximity to Nguyễn Huệ; exact distance from itinerary pin not measured."
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "1:5": {
+      "name": "The Cafe Apartment",
+      "status": "researched",
+      "summary": "Hands-on Lotus Tea Experience; Heritage Tea Gift Box – Oolong, Ancient Green & Hà Giang Black",
+      "associations": [
+        {
+          "discoveryId": "traviet-lotus-hai-trieu",
+          "proximity": "nearby",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": true,
+          "note": "Nearby street-area candidate; confirm actual walking distance from 42 Nguyễn Huệ."
+        },
+        {
+          "discoveryId": "traviet-heritage-three-teas",
+          "proximity": "nearby",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": true,
+          "note": "Nearby street-area candidate; confirm actual walking distance from 42 Nguyễn Huệ."
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "2:0": {
+      "name": "Pham Ngu Lao",
+      "status": "researched",
+      "summary": "Phở Museum immersive exhibition and tasting",
+      "associations": [
+        {
+          "discoveryId": "pho-museum-immersive",
+          "proximity": "nearby",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": "Museum at Phạm Ngũ Lão corner; area anchor only."
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "2:1": {
+      "name": "Pho Museum",
+      "status": "researched",
+      "summary": "Phở Museum immersive exhibition and tasting",
+      "associations": [
+        {
+          "discoveryId": "pho-museum-immersive",
+          "proximity": "on_site",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": null
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "2:2": {
+      "name": "Secret weapon bunker in Saigon",
+      "status": "not_yet_researched",
+      "summary": "No additional venue-specific retail item qualified.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "Historical site context identified; current operator retail/visitor access not established."
+      ]
+    },
+    "2:3": {
+      "name": "Oasis Cafe",
+      "status": "unresolved_location",
+      "summary": "Oasis Cafe branch unknown; exact address/branch required.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "Unresolved per mandate; no discovery or glow assigned."
+      ]
+    },
+    "2:4": {
+      "name": "Saigon Japan Town",
+      "status": "researched",
+      "summary": "Cha Kobō Union Square branch-specific matcha menu",
+      "associations": [
+        {
+          "discoveryId": "cha-kobo-union-exclusive-menu",
+          "proximity": "detour",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": true,
+          "note": "Outside Japanese quarter; actual detour distance not measured; do not count as confirmed local."
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "3:0": {
+      "name": "War Remnants Museum",
+      "status": "researched",
+      "summary": "New permanent galleries: Reminiscence, Agent Orange, Vietnam: War and Peace",
+      "associations": [
+        {
+          "discoveryId": "war-museum-new-galleries",
+          "proximity": "on_site",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": null
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "3:1": {
+      "name": "Tan Dinh Church",
+      "status": "not_yet_researched",
+      "summary": "Heritage site identified; no special purchase or additional experience established.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "Church visitor access and festive schedule not verified; do not assume interior entry."
+      ]
+    },
+    "3:2": {
+      "name": "Museum of Ho Chi Minh City",
+      "status": "researched",
+      "summary": "Vietnam Currency exhibition",
+      "associations": [
+        {
+          "discoveryId": "city-museum-currency",
+          "proximity": "on_site",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": true,
+          "note": "Confirm currency gallery is currently open."
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "3:3": {
+      "name": "People's Committee of Ho Chi Minh City",
+      "status": "researched",
+      "summary": "Cha Kobō Union Square branch-specific matcha menu",
+      "associations": [
+        {
+          "discoveryId": "cha-kobo-union-exclusive-menu",
+          "proximity": "nearby",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": true,
+          "note": "Union Square address on Đồng Khởi; verify approach from city hall."
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "3:4": {
+      "name": "Dong Khoi Street",
+      "status": "researched",
+      "summary": "Lacàph Lũy Blend (whole beans); Cha Kobō Union Square branch-specific matcha menu",
+      "associations": [
+        {
+          "discoveryId": "lacaph-luy-dong-khoi",
+          "proximity": "on_site",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": "Exact branch on named street; area anchor, no measured distance."
+        },
+        {
+          "discoveryId": "cha-kobo-union-exclusive-menu",
+          "proximity": "on_site",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": "Exact branch on named street, inside mall."
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "3:5": {
+      "name": "Bui Vien",
+      "status": "no_qualified_find",
+      "summary": "Nightlife district screened; no distinctive additional purchase qualified.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "Tourism context confirms restaurants and nightlife; no exact venue/product evidence."
+      ]
+    },
+    "4:0": {
+      "name": "Cu Chi Tunnel",
+      "status": "unresolved_location",
+      "summary": "Củ Chi entrance/site not selected; confirm Bến Dược or Bến Đình with operator.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "Unresolved per mandate; no discovery or glow assigned."
+      ]
+    },
+    "4:1": {
+      "name": "Mekong River Delta",
+      "status": "unresolved_location",
+      "summary": "Mekong operator, pier and route not selected; do not assume specific producer or shop.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "Unresolved per mandate; no discovery or glow assigned."
+      ]
+    },
+    "5:0": {
+      "name": "Cholon",
+      "status": "researched",
+      "summary": "Tuệ Thành Assembly Hall historic roof ceramics",
+      "associations": [
+        {
+          "discoveryId": "tue-thanh-ceramics",
+          "proximity": "detour",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": true,
+          "note": "Chợ Lớn area; exact distance unmeasured; already separately scheduled at 5:3."
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "5:1": {
+      "name": "Binh Tay Market",
+      "status": "no_qualified_find",
+      "summary": "Wholesale market with regional ingredients; no exact origin-certified item or stall qualified.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "Tourism source supports market context only; no specific tea lot, stall or stock verified."
+      ]
+    },
+    "5:2": {
+      "name": "St Francis Xavier Church",
+      "status": "not_yet_researched",
+      "summary": "Historic church identified; no separate discovery qualified.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "National cultural catalogue supports identity, but no visitor or retail offer verified."
+      ]
+    },
+    "5:3": {
+      "name": "Tue Thanh Assembly Hall",
+      "status": "researched",
+      "summary": "Tuệ Thành Assembly Hall historic roof ceramics",
+      "associations": [
+        {
+          "discoveryId": "tue-thanh-ceramics",
+          "proximity": "on_site",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": null
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "6:0": {
+      "name": "Ben Thanh Market",
+      "status": "no_qualified_find",
+      "summary": "No authenticated destination-specific product qualified.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "2026 market enforcement reports flag counterfeit and untraceable goods; avoid branded bargains.",
+        "Specific authentic local producer/stock not verified."
+      ]
+    },
+    "6:1": {
+      "name": "Saigon Square",
+      "status": "no_qualified_find",
+      "summary": "No authenticated destination-specific product qualified.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "2026 market enforcement reports flag counterfeit and untraceable goods; avoid branded bargains.",
+        "Specific authentic local producer/stock not verified."
+      ]
+    },
+    "6:2": {
+      "name": "Takashimaya",
+      "status": "not_yet_researched",
+      "summary": "Saigon Centre bookstore branch identified; no exact distinctive SKU verified there.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "Phương Nam floor 4 listing does not establish specific book inventory. Electronics and 3C model-level comparison incomplete."
+      ]
+    },
+    "6:3": {
+      "name": "Landmark 81 Sky View Observatory",
+      "status": "no_qualified_find",
+      "summary": "Observation deck already planned; no additional qualified retail or special experience.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "Vincom listing confirms deck; current holiday slots and unique products not verified."
+      ]
+    },
+    "6:4": {
+      "name": "Saigon Waterbus - Bach Dang Wharf",
+      "status": "researched",
+      "summary": "Bạch Đằng–Bình An riverbus ride",
+      "associations": [
+        {
+          "discoveryId": "waterbus-bach-dang-binh-an",
+          "proximity": "on_site",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": false,
+          "note": null
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "No travel-day stock/slot confirmation; holiday hours unknown unless shown. No measured route distance."
+      ]
+    },
+    "7:0": {
+      "name": "KiN Hotel Ly Tu Trong Edition",
+      "status": "not_yet_researched",
+      "summary": "Hotel branch screened; no hotel-specific item qualified.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "Official hotel page confirms branch near Ben Thanh; no exclusive item found.",
+        "Nearby retail product-level sweep incomplete; no arrival/departure shop assumption."
+      ]
+    },
+    "7:1": {
+      "name": "Tan Son Nhat International Airport Terminal 2",
+      "status": "not_yet_researched",
+      "summary": "Airport retailer category range identified; no exact terminal-specific item qualified.",
+      "associations": [],
+      "checkedAt": "2026-12-13",
+      "limitations": [
+        "SASCO generic coffee/specialties listing does not verify T2 airside or landside SKU. January 1 hours and flight-time constraints unverified."
+      ]
+    }
+  },
+  "discoveries": {
+    "lacaph-luy-dong-khoi": {
+      "title": "Lacàph Lũy Blend (whole beans)",
+      "localName": "Lũy Blend",
+      "category": "coffee",
+      "type": "purchase",
+      "classification": "destination_exclusive",
+      "whySpecial": "Producer restricts this 90% Arabica / 10% Robusta blend to two Lacàph venues, including the Đồng Khởi branch.",
+      "origin": {
+        "country": "Vietnam",
+        "region": null,
+        "producer": "Lacàph"
+      },
+      "specification": {
+        "model": null,
+        "isbn": null,
+        "edition": null,
+        "language": null
+      },
+      "venue": {
+        "name": "Lacàph Coffee Bar Đồng Khởi",
+        "address": "Upstairs, 151 Đồng Khởi, Hồ Chí Minh City, Vietnam",
+        "lat": null,
+        "lng": null,
+        "mapsUrl": null,
+        "website": "https://www.lacaph.com/all-products/our-other-brands/luy-blend"
+      },
+      "availability": {
+        "status": "confirmed_listing",
+        "checkedAt": "2026-12-13",
+        "travelDayConfirmed": false,
+        "note": "Direct message required to buy; bag size, roast date, price and physical stock not established."
+      },
+      "hours": {
+        "regular": "Daily 09:00–18:30",
+        "holiday": null,
+        "checkedAt": "2026-12-13"
+      },
+      "price": {
+        "vndMin": null,
+        "vndMax": null,
+        "unit": null,
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": null
+      },
+      "singaporeComparison": {
+        "status": "not_found_in_checked_channels",
+        "channelsChecked": [
+          "Web exact-name Singapore search",
+          "Shopee.sg site-filtered search",
+          "Lazada.sg site-filtered search"
+        ],
+        "checkedAt": "2026-12-13",
+        "note": "No exact Singapore listing surfaced; marketplaces not searched behind login and imports may exist.",
+        "sourceIds": []
+      },
+      "exclusivityClaim": "Producer explicitly limits sales to its two venues, not a single branch.",
+      "evidenceStrength": "high",
+      "sourceIds": [
+        "luy",
+        "lacaph-branch",
+        "luy-award"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "Producer restricts this 90% Arabica / 10% Robusta blend to two Lacàph venues, including the Đồng Khởi branch.",
+          "sourceIds": [
+            "luy",
+            "lacaph-branch",
+            "luy-award"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://www.lacaph.com/all-products/our-other-brands/luy-blend",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Ask about roast date and sealed bag; confirm via producer before visiting."
+      ],
+      "cautions": [],
+      "highlightEligible": false,
+      "highlightReason": "Restricted sales claim is strong, but stock is unconfirmed and the street association lacks a measured distance.",
+      "lastVerified": "2026-12-13",
+      "audioGuide": {
+        "language": "en",
+        "narration": "Lacàph Lũy Blend (whole beans). Producer restricts this 90% Arabica / 10% Robusta blend to two Lacàph venues, including the Đồng Khởi branch. Look for Lacàph Coffee Bar Đồng Khởi at Upstairs, 151 Đồng Khởi, Hồ Chí Minh City, Vietnam. Ask about roast date and sealed bag; confirm via producer before visiting. Direct message required to buy; bag size, roast date, price and physical stock not established. Check availability for your visit.",
+        "estimatedDurationSec": 32,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "luy",
+          "lacaph-branch",
+          "luy-award"
+        ]
+      }
+    },
+    "dinh-stand-by-a4": {
+      "title": "Independence Palace – Stand By A4 poster",
+      "localName": null,
+      "category": "local_exclusive",
+      "type": "purchase",
+      "classification": "destination_exclusive",
+      "whySpecial": "Limited-edition 29.7 × 21 cm print on 280 gsm art paper; seller states it is sold only at the palace design store.",
+      "origin": {
+        "country": "Vietnam",
+        "region": null,
+        "producer": "Cōllective Studio"
+      },
+      "specification": {
+        "model": null,
+        "isbn": null,
+        "edition": "Limited edition A4",
+        "language": null
+      },
+      "venue": {
+        "name": "Dinh Design Store",
+        "address": "Left Wing, Independence Palace, 135 Nam Kỳ Khởi Nghĩa, Hồ Chí Minh City, Vietnam",
+        "lat": 10.7769,
+        "lng": 106.6957,
+        "mapsUrl": null,
+        "website": "https://store.collect.vn/c/posters/p/poster-independence-palace-stand-by-a4-d4ac2a"
+      },
+      "availability": {
+        "status": "confirmed_listing",
+        "checkedAt": "2026-12-13",
+        "travelDayConfirmed": false,
+        "note": "Product page requests contact for price and has no explicit stock count."
+      },
+      "hours": {
+        "regular": "Daily 08:00–18:00",
+        "holiday": null,
+        "checkedAt": "2026-12-13"
+      },
+      "price": {
+        "vndMin": null,
+        "vndMax": null,
+        "unit": null,
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": null
+      },
+      "singaporeComparison": {
+        "status": "unknown",
+        "channelsChecked": [],
+        "checkedAt": null,
+        "note": null,
+        "sourceIds": []
+      },
+      "exclusivityClaim": "Seller states only at Dinh Design Store.",
+      "evidenceStrength": "high",
+      "sourceIds": [
+        "poster",
+        "design-store"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "Limited-edition 29.7 × 21 cm print on 280 gsm art paper; seller states it is sold only at the palace design store.",
+          "sourceIds": [
+            "poster",
+            "design-store"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://store.collect.vn/c/posters/p/poster-independence-palace-stand-by-a4-d4ac2a",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Check by phone +84 375 300 475; carry flat."
+      ],
+      "cautions": [],
+      "highlightEligible": false,
+      "highlightReason": "No actionable stock indicator despite affirmative branch exclusivity.",
+      "lastVerified": "2026-12-13",
+      "audioGuide": {
+        "language": "en",
+        "narration": "Independence Palace – Stand By A4 poster. Limited-edition 29.7 × 21 cm print on 280 gsm art paper; seller states it is sold only at the palace design store. Look for Dinh Design Store at Left Wing, Independence Palace, 135 Nam Kỳ Khởi Nghĩa, Hồ Chí Minh City, Vietnam. Check by phone +84 375 300 475; carry flat. Product page requests contact for price and has no explicit stock count. Check availability for your visit.",
+        "estimatedDurationSec": 33,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "poster",
+          "design-store"
+        ]
+      }
+    },
+    "palace-norodom-exhibit": {
+      "title": "From Norodom Palace to Independence Palace (1868–1966)",
+      "localName": null,
+      "category": "local_exclusive",
+      "type": "experience",
+      "classification": "local_advantage",
+      "whySpecial": "A dedicated historical exhibition in a surviving colonial-era villa, adding archival context to the palace visit.",
+      "origin": {
+        "country": "Vietnam",
+        "region": null,
+        "producer": null
+      },
+      "specification": {
+        "model": null,
+        "isbn": null,
+        "edition": null,
+        "language": null
+      },
+      "venue": {
+        "name": "Independence Palace thematic exhibition",
+        "address": "Independence Palace complex, Nguyễn Du Street, Hồ Chí Minh City, Vietnam",
+        "lat": null,
+        "lng": null,
+        "mapsUrl": null,
+        "website": "https://dinhdoclap.gov.vn/en/exhibition/from-norodom-palace-to-independence-palace/"
+      },
+      "availability": {
+        "status": "confirmed_listing",
+        "checkedAt": "2026-12-13",
+        "travelDayConfirmed": false,
+        "note": "Current public listing only; no travel-date stock or reservation verified."
+      },
+      "hours": {
+        "regular": "Published regular site hours 07:00–18:00",
+        "holiday": null,
+        "checkedAt": "2026-12-13"
+      },
+      "price": {
+        "vndMin": null,
+        "vndMax": null,
+        "unit": null,
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": null
+      },
+      "singaporeComparison": {
+        "status": "unknown",
+        "channelsChecked": [],
+        "checkedAt": null,
+        "note": null,
+        "sourceIds": []
+      },
+      "exclusivityClaim": null,
+      "evidenceStrength": "high",
+      "sourceIds": [
+        "palace-exhibit",
+        "palace-hours"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "A dedicated historical exhibition in a surviving colonial-era villa, adding archival context to the palace visit.",
+          "sourceIds": [
+            "palace-exhibit",
+            "palace-hours"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://dinhdoclap.gov.vn/en/exhibition/from-norodom-palace-to-independence-palace/",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Ask at gate about thematic exhibition admission; allow separate time."
+      ],
+      "cautions": [],
+      "highlightEligible": false,
+      "highlightReason": "Venue-specific historical access; no commercial exclusivity claim.",
+      "lastVerified": "2026-12-13",
+      "audioGuide": {
+        "language": "en",
+        "narration": "From Norodom Palace to Independence Palace (1868–1966). A dedicated historical exhibition in a surviving colonial-era villa, adding archival context to the palace visit. Look for Independence Palace thematic exhibition at Independence Palace complex, Nguyễn Du Street, Hồ Chí Minh City, Vietnam. Ask at gate about thematic exhibition admission; allow separate time. Current public listing only; no travel-date stock or reservation verified. Check availability for your visit.",
+        "estimatedDurationSec": 29,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "palace-exhibit",
+          "palace-hours"
+        ]
+      }
+    },
+    "traviet-lotus-hai-trieu": {
+      "title": "Hands-on Lotus Tea Experience",
+      "localName": null,
+      "category": "tea",
+      "type": "experience",
+      "classification": "local_advantage",
+      "whySpecial": "Make lotus-scented tea and learn Vietnamese brewing at the local provider; workshop uses fresh lotus flowers prepared in advance.",
+      "origin": {
+        "country": "Vietnam",
+        "region": null,
+        "producer": "Trà Việt"
+      },
+      "specification": {
+        "model": null,
+        "isbn": null,
+        "edition": null,
+        "language": null
+      },
+      "venue": {
+        "name": "Trà Việt Tea Experience & Boutique",
+        "address": "19 Hải Triều, floors 2–3, Hồ Chí Minh City, Vietnam",
+        "lat": null,
+        "lng": null,
+        "mapsUrl": null,
+        "website": "https://en.traviet.com/p/lotus-tea-experience/"
+      },
+      "availability": {
+        "status": "confirmed_listing",
+        "checkedAt": "2026-12-13",
+        "travelDayConfirmed": false,
+        "note": "Current public listing only; no travel-date stock or reservation verified."
+      },
+      "hours": {
+        "regular": "Shop 08:00–21:00; workshop by arrangement",
+        "holiday": null,
+        "checkedAt": "2026-12-13"
+      },
+      "price": {
+        "vndMin": null,
+        "vndMax": null,
+        "unit": null,
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": null
+      },
+      "singaporeComparison": {
+        "status": "unknown",
+        "channelsChecked": [
+          "Lazada.sg Vietnamese lotus tea listings"
+        ],
+        "checkedAt": "2026-12-13",
+        "note": "Generic lotus tea can be ordered in Singapore; this is a local hands-on experience, not an exclusive claim about packaged tea.",
+        "sourceIds": [
+          "sg-lotus"
+        ]
+      },
+      "exclusivityClaim": null,
+      "evidenceStrength": "high",
+      "sourceIds": [
+        "lotus",
+        "tea-branch"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "Make lotus-scented tea and learn Vietnamese brewing at the local provider; workshop uses fresh lotus flowers prepared in advance.",
+          "sourceIds": [
+            "lotus",
+            "tea-branch"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://en.traviet.com/p/lotus-tea-experience/",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Book ahead for four; ask for English session and fresh lotus supply in December.",
+        "Compare preparation with Japanese sencha or usucha."
+      ],
+      "cautions": [
+        "Narrow stairs; do not assume fresh plant material can be brought into Singapore."
+      ],
+      "highlightEligible": false,
+      "highlightReason": "Local access advantage; offered at multiple Vietnam branches and no affirmative country-only exclusivity.",
+      "lastVerified": "2026-12-13",
+      "audioGuide": {
+        "language": "en",
+        "narration": "Hands-on Lotus Tea Experience. Make lotus-scented tea and learn Vietnamese brewing at the local provider; workshop uses fresh lotus flowers prepared in advance. Look for Trà Việt Tea Experience & Boutique at 19 Hải Triều, floors 2–3, Hồ Chí Minh City, Vietnam. Book ahead for four; ask for English session and fresh lotus supply in December. Current public listing only; no travel-date stock or reservation verified. Check availability for your visit.",
+        "estimatedDurationSec": 31,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "lotus",
+          "tea-branch"
+        ]
+      }
+    },
+    "traviet-heritage-three-teas": {
+      "title": "Heritage Tea Gift Box – Oolong, Ancient Green & Hà Giang Black",
+      "localName": null,
+      "category": "tea",
+      "type": "purchase",
+      "classification": "local_advantage",
+      "whySpecial": "Compare three named Vietnamese tea origins: Bảo Lộc oolong 100 g, Tà Xùa ancient green 80 g and Hà Giang ancient Shan Tuyết black 80 g. The branch offers tasting before purchase.",
+      "origin": {
+        "country": "Vietnam",
+        "region": "Lâm Đồng; Sơn La; Hà Giang",
+        "producer": "Trà Việt"
+      },
+      "specification": {
+        "model": null,
+        "isbn": null,
+        "edition": null,
+        "language": null
+      },
+      "venue": {
+        "name": "Trà Việt Tea Experience & Boutique",
+        "address": "19 Hải Triều, floors 2–3, Hồ Chí Minh City, Vietnam",
+        "lat": null,
+        "lng": null,
+        "mapsUrl": null,
+        "website": "https://en.traviet.com/p/heritage-tea-gift-box-oolong-ancient-green-black-tea/"
+      },
+      "availability": {
+        "status": "confirmed_listing",
+        "checkedAt": "2026-12-13",
+        "travelDayConfirmed": false,
+        "note": "Exact box listed online; branch stock, harvest date and price unconfirmed."
+      },
+      "hours": {
+        "regular": "08:00–21:00 shop",
+        "holiday": null,
+        "checkedAt": "2026-12-13"
+      },
+      "price": {
+        "vndMin": null,
+        "vndMax": null,
+        "unit": null,
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": null
+      },
+      "singaporeComparison": {
+        "status": "unknown",
+        "channelsChecked": [
+          "Exact-name Singapore web search",
+          "Shopee.sg site-filtered Trà Việt Heritage search",
+          "Lazada.sg generic lotus tea search"
+        ],
+        "checkedAt": "2026-12-13",
+        "note": "No exact local box surfaced; generic lotus tea is available cross-border. No price advantage claimed.",
+        "sourceIds": [
+          "sg-lotus"
+        ]
+      },
+      "exclusivityClaim": null,
+      "evidenceStrength": "medium",
+      "sourceIds": [
+        "tea-box",
+        "tea-branch"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "Compare three named Vietnamese tea origins: Bảo Lộc oolong 100 g, Tà Xùa ancient green 80 g and Hà Giang ancient Shan Tuyết black 80 g. The branch offers tasting before purchase.",
+          "sourceIds": [
+            "tea-box",
+            "tea-branch"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://en.traviet.com/p/heritage-tea-gift-box-oolong-ancient-green-black-tea/",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Taste first; ask for harvest/packing date and origin of exact lot; select sealed packs."
+      ],
+      "cautions": [],
+      "highlightEligible": false,
+      "highlightReason": "Local tasting advantage, not exclusive; exact stock unknown.",
+      "lastVerified": "2026-12-13",
+      "audioGuide": {
+        "language": "en",
+        "narration": "Heritage Tea Gift Box – Oolong, Ancient Green & Hà Giang Black. Compare three named Vietnamese tea origins: Bảo Lộc oolong 100 g, Tà Xùa ancient green 80 g and Hà Giang ancient Shan Tuyết black 80 g. The branch offers tasting before purchase. Look for Trà Việt Tea Experience & Boutique at 19 Hải Triều, floors 2–3, Hồ Chí Minh City, Vietnam. Taste first; ask for harvest/packing date and origin of exact lot; select sealed packs. Exact box listed online; branch stock, harvest date and price unconfirmed. Check availability for your visit.",
+        "estimatedDurationSec": 41,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "tea-box",
+          "tea-branch"
+        ]
+      }
+    },
+    "saigon-heritage-2025-m01": {
+      "title": "Saigon – Ho Chi Minh City Heritage (2025 bilingual reprint)",
+      "localName": "Di sản Sài Gòn – Thành phố Hồ Chí Minh",
+      "category": "books",
+      "type": "purchase",
+      "classification": "local_advantage",
+      "whySpecial": "Locally published illustrated urban heritage book with over 300 photographs; Vietnamese–English text and a verified ISBN. Publisher lists the 2025 edition and its own Book Street shop.",
+      "origin": {
+        "country": "Vietnam",
+        "region": null,
+        "producer": "HCMC General Publishing House / Tạp chí Xưa và Nay"
+      },
+      "specification": {
+        "model": null,
+        "isbn": "9786326031713",
+        "edition": "2025 colour hardcover reprint",
+        "language": "Vietnamese and English"
+      },
+      "venue": {
+        "name": "HCMC General Publishing House, M01",
+        "address": "M01, Nguyễn Văn Bình Book Street, Hồ Chí Minh City, Vietnam",
+        "lat": null,
+        "lng": null,
+        "mapsUrl": null,
+        "website": "https://nxbhcm.com.vn/90/di-san-sai-gon-thanh-pho-ho-chi-minh-tai-ban-bia-cung-sach-mau-7147"
+      },
+      "availability": {
+        "status": "confirmed_listing",
+        "checkedAt": "2026-12-13",
+        "travelDayConfirmed": false,
+        "note": "Online buy button; M01 physical stock not verified. 2016 edition marked sold out; not same ISBN."
+      },
+      "hours": {
+        "regular": null,
+        "holiday": null,
+        "checkedAt": null
+      },
+      "price": {
+        "vndMin": 259000,
+        "vndMax": 259000,
+        "unit": "book; displayed online promotional price",
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": "2026-12-13"
+      },
+      "singaporeComparison": {
+        "status": "not_found_in_checked_channels",
+        "channelsChecked": [
+          "Exact ISBN Singapore web search",
+          "Kinokuniya.com.sg site-filtered ISBN search",
+          "English title Singapore web search"
+        ],
+        "checkedAt": "2026-12-13",
+        "note": "No Singapore retail listing surfaced in indexed searches; direct catalogue/database and special orders not verified.",
+        "sourceIds": []
+      },
+      "exclusivityClaim": null,
+      "evidenceStrength": "high",
+      "sourceIds": [
+        "heritage-book",
+        "heritage-isbn",
+        "book-branch",
+        "book-old",
+        "book-neighbor",
+        "book-adjacency"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "Locally published illustrated urban heritage book with over 300 photographs; Vietnamese–English text and a verified ISBN. Publisher lists the 2025 edition and its own Book Street shop.",
+          "sourceIds": [
+            "heritage-book",
+            "heritage-isbn",
+            "book-branch",
+            "book-old",
+            "book-neighbor",
+            "book-adjacency"
+          ]
+        },
+        {
+          "claim": "Book Street is next to the post office and cathedral square.",
+          "sourceIds": [
+            "book-adjacency"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://nxbhcm.com.vn/90/di-san-sai-gon-thanh-pho-ho-chi-minh-tai-ban-bia-cung-sach-mau-7147",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Show ISBN at M01; confirm edition and price before paying."
+      ],
+      "cautions": [
+        "Publisher counts 168 pages, library 167; likely cataloguing difference, not resolved."
+      ],
+      "highlightEligible": false,
+      "highlightReason": "Local publisher access advantage; not destination-exclusive.",
+      "lastVerified": "2026-12-13",
+      "audioGuide": {
+        "language": "en",
+        "narration": "Saigon – Ho Chi Minh City Heritage (2025 bilingual reprint). Locally published illustrated urban heritage book with over 300 photographs; Vietnamese–English text and a verified ISBN. Publisher lists the 2025 edition and its own Book Street shop. Look for HCMC General Publishing House, M01 at M01, Nguyễn Văn Bình Book Street, Hồ Chí Minh City, Vietnam. Show ISBN at M01; confirm edition and price before paying. Online buy button; M01 physical stock not verified. 2016 edition marked sold out; not same ISBN. Check availability for your visit.",
+        "estimatedDurationSec": 38,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "heritage-book",
+          "heritage-isbn",
+          "book-branch",
+          "book-old",
+          "book-neighbor",
+          "book-adjacency"
+        ]
+      }
+    },
+    "pho-museum-immersive": {
+      "title": "Phở Museum immersive exhibition and tasting",
+      "localName": null,
+      "category": "local_exclusive",
+      "type": "experience",
+      "classification": "local_advantage",
+      "whySpecial": "New 2026 museum dedicated to phở, with regional culinary history, show kitchen and a meal. Operator also advertises a special admission gift, but exact item and ticket tier are unclear.",
+      "origin": {
+        "country": "Vietnam",
+        "region": null,
+        "producer": null
+      },
+      "specification": {
+        "model": null,
+        "isbn": null,
+        "edition": null,
+        "language": null
+      },
+      "venue": {
+        "name": "Phở Museum",
+        "address": "211 Nguyễn Thái Học, Hồ Chí Minh City, Vietnam",
+        "lat": null,
+        "lng": null,
+        "mapsUrl": null,
+        "website": "https://phomuseum.com/en/exhibition"
+      },
+      "availability": {
+        "status": "confirmed_listing",
+        "checkedAt": "2026-12-13",
+        "travelDayConfirmed": false,
+        "note": "Official exhibition/booking text not fully readable; tourism portal confirms venue. Exact ticket inclusions, current price, regular hours and Dec 27 slots require confirmation."
+      },
+      "hours": {
+        "regular": null,
+        "holiday": null,
+        "checkedAt": null
+      },
+      "price": {
+        "vndMin": 750000,
+        "vndMax": 750000,
+        "unit": "adult ticket; tourism portal indicative Nov 2026",
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": "2026-12-13"
+      },
+      "singaporeComparison": {
+        "status": "unknown",
+        "channelsChecked": [],
+        "checkedAt": null,
+        "note": null,
+        "sourceIds": []
+      },
+      "exclusivityClaim": null,
+      "evidenceStrength": "medium",
+      "sourceIds": [
+        "pho",
+        "pho-tourism",
+        "pho-booking"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "New 2026 museum dedicated to phở, with regional culinary history, show kitchen and a meal. Operator also advertises a special admission gift, but exact item and ticket tier are unclear.",
+          "sourceIds": [
+            "pho",
+            "pho-tourism",
+            "pho-booking"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://phomuseum.com/en/exhibition",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Compare ticket packages; four adult tickets at indicative rate would total 3,000,000 VND.",
+        "Do not eat a full lunch before the tasting."
+      ],
+      "cautions": [
+        "Tourism portal and operator extracts differ on hours; no authoritative current slot checked."
+      ],
+      "highlightEligible": false,
+      "highlightReason": "No exact exclusive gift specification or current booking slot confirmed.",
+      "lastVerified": "2026-12-13",
+      "audioGuide": {
+        "language": "en",
+        "narration": "Phở Museum immersive exhibition and tasting. New 2026 museum dedicated to phở, with regional culinary history, show kitchen and a meal. Operator also advertises a special admission gift, but exact item and ticket tier are unclear. Look for Phở Museum at 211 Nguyễn Thái Học, Hồ Chí Minh City, Vietnam. Compare ticket packages; four adult tickets at indicative rate would total 3,000,000 VND. Official exhibition/booking text not fully readable; tourism portal confirms venue. Exact ticket inclusions, current price, regular hours and Dec 27 slots require confirmation. Check availability for your visit.",
+        "estimatedDurationSec": 40,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "pho",
+          "pho-tourism",
+          "pho-booking"
+        ]
+      }
+    },
+    "notre-dame-lights-2026": {
+      "title": "Notre-Dame Cathedral Christmas lighting 2026",
+      "localName": null,
+      "category": "local_exclusive",
+      "type": "experience",
+      "classification": "local_advantage",
+      "whySpecial": "A dated 2026 illumination of the cathedral during restoration; reported schedule overlaps the family trip.",
+      "origin": {
+        "country": "Vietnam",
+        "region": null,
+        "producer": null
+      },
+      "specification": {
+        "model": null,
+        "isbn": null,
+        "edition": null,
+        "language": null
+      },
+      "venue": {
+        "name": "Notre-Dame Cathedral of Saigon",
+        "address": "Công Xã Paris, Hồ Chí Minh City, Vietnam",
+        "lat": null,
+        "lng": null,
+        "mapsUrl": null,
+        "website": "https://news.tuoitre.vn/1000km-of-led-lights-brighten-notre-dame-cathedral-in-ho-chi-minh-city-this-christmas-10326120822364875.htm"
+      },
+      "availability": {
+        "status": "reported_available",
+        "checkedAt": "2026-12-13",
+        "travelDayConfirmed": false,
+        "note": "Reported switched on Dec 8; subject to change. Exterior display only."
+      },
+      "hours": {
+        "regular": null,
+        "holiday": "Reported daily 18:30–23:45, 2026-12-09 through 2027-01-02",
+        "checkedAt": "2026-12-13"
+      },
+      "price": {
+        "vndMin": null,
+        "vndMax": null,
+        "unit": null,
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": null
+      },
+      "singaporeComparison": {
+        "status": "unknown",
+        "channelsChecked": [],
+        "checkedAt": null,
+        "note": null,
+        "sourceIds": []
+      },
+      "exclusivityClaim": null,
+      "evidenceStrength": "high",
+      "sourceIds": [
+        "cathedral"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "A dated 2026 illumination of the cathedral during restoration; reported schedule overlaps the family trip.",
+          "sourceIds": [
+            "cathedral"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://news.tuoitre.vn/1000km-of-led-lights-brighten-notre-dame-cathedral-in-ho-chi-minh-city-this-christmas-10326120822364875.htm",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Optional evening revisit; avoid peak crowds and respect worship."
+      ],
+      "cautions": [],
+      "highlightEligible": false,
+      "highlightReason": "Dated local experience, no explicit exclusivity claim.",
+      "lastVerified": "2026-12-13",
+      "audioGuide": {
+        "language": "en",
+        "narration": "Notre-Dame Cathedral Christmas lighting 2026. A dated 2026 illumination of the cathedral during restoration; reported schedule overlaps the family trip. Look for Notre-Dame Cathedral of Saigon at Công Xã Paris, Hồ Chí Minh City, Vietnam. Optional evening revisit; avoid peak crowds and respect worship. Reported switched on Dec 8; subject to change. Exterior display only. Check availability for your visit.",
+        "estimatedDurationSec": 27,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "cathedral"
+        ]
+      }
+    },
+    "cha-kobo-union-exclusive-menu": {
+      "title": "Cha Kobō Union Square branch-specific matcha menu",
+      "localName": null,
+      "category": "tea",
+      "type": "experience",
+      "classification": "destination_exclusive",
+      "whySpecial": "Brand says Union Square has its own exclusive drinks menu. Matcha is sourced and sealed in Japan; the distinctiveness is the local menu, not Vietnamese-grown tea.",
+      "origin": {
+        "country": "Japan",
+        "region": null,
+        "producer": "Cha Kobō / Hoshi Cha Kobō"
+      },
+      "specification": {
+        "model": null,
+        "isbn": null,
+        "edition": null,
+        "language": null
+      },
+      "venue": {
+        "name": "Cha Kobō Union Square",
+        "address": "LL1, Union Square Mall, 171 Đồng Khởi, Hồ Chí Minh City, Vietnam",
+        "lat": null,
+        "lng": null,
+        "mapsUrl": null,
+        "website": "https://www.chakobotea.com/pages/faq"
+      },
+      "availability": {
+        "status": "confirmed_listing",
+        "checkedAt": "2026-12-13",
+        "travelDayConfirmed": false,
+        "note": "Branch/menu policy current on official site; individual exclusive drink names, availability, price and holiday hours not verified."
+      },
+      "hours": {
+        "regular": null,
+        "holiday": null,
+        "checkedAt": null
+      },
+      "price": {
+        "vndMin": null,
+        "vndMax": null,
+        "unit": null,
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": null
+      },
+      "singaporeComparison": {
+        "status": "unknown",
+        "channelsChecked": [],
+        "checkedAt": null,
+        "note": null,
+        "sourceIds": []
+      },
+      "exclusivityClaim": "Brand states Union Square offers drinks unavailable at its other locations.",
+      "evidenceStrength": "high",
+      "sourceIds": [
+        "matcha",
+        "matcha-branch"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "Brand says Union Square has its own exclusive drinks menu. Matcha is sourced and sealed in Japan; the distinctiveness is the local menu, not Vietnamese-grown tea.",
+          "sourceIds": [
+            "matcha",
+            "matcha-branch"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://www.chakobotea.com/pages/faq",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Ask which drinks are exclusive to this branch; compare to traditional usucha."
+      ],
+      "cautions": [],
+      "highlightEligible": false,
+      "highlightReason": "Exact menu item and association distance unverified; no glow.",
+      "lastVerified": "2026-12-13",
+      "audioGuide": {
+        "language": "en",
+        "narration": "Cha Kobō Union Square branch-specific matcha menu. Brand says Union Square has its own exclusive drinks menu. Matcha is sourced and sealed in Japan; the distinctiveness is the local menu, not Vietnamese-grown tea. Look for Cha Kobō Union Square at LL1, Union Square Mall, 171 Đồng Khởi, Hồ Chí Minh City, Vietnam. Ask which drinks are exclusive to this branch; compare to traditional usucha. Branch/menu policy current on official site; individual exclusive drink names, availability, price and holiday hours not verified. Check availability for your visit.",
+        "estimatedDurationSec": 38,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "matcha",
+          "matcha-branch"
+        ]
+      }
+    },
+    "war-museum-new-galleries": {
+      "title": "New permanent galleries: Reminiscence, Agent Orange, Vietnam: War and Peace",
+      "localName": null,
+      "category": "local_exclusive",
+      "type": "experience",
+      "classification": "local_advantage",
+      "whySpecial": "Three permanent galleries reported opened 21 September 2026; valuable for discussion of war memory and the ethics of documentary evidence.",
+      "origin": {
+        "country": "Vietnam",
+        "region": null,
+        "producer": null
+      },
+      "specification": {
+        "model": null,
+        "isbn": null,
+        "edition": null,
+        "language": null
+      },
+      "venue": {
+        "name": "War Remnants Museum",
+        "address": "28 Võ Văn Tần, Hồ Chí Minh City, Vietnam",
+        "lat": null,
+        "lng": null,
+        "mapsUrl": null,
+        "website": "https://news.tuoitre.vn/in-ho-chi-minh-city-war-remnants-museum-lets-visitors-experience-life-as-war-reporter-103260921202023648.htm"
+      },
+      "availability": {
+        "status": "reported_available",
+        "checkedAt": "2026-12-13",
+        "travelDayConfirmed": false,
+        "note": "Current public listing only; no travel-date stock or reservation verified."
+      },
+      "hours": {
+        "regular": null,
+        "holiday": null,
+        "checkedAt": null
+      },
+      "price": {
+        "vndMin": null,
+        "vndMax": null,
+        "unit": null,
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": null
+      },
+      "singaporeComparison": {
+        "status": "unknown",
+        "channelsChecked": [],
+        "checkedAt": null,
+        "note": null,
+        "sourceIds": []
+      },
+      "exclusivityClaim": null,
+      "evidenceStrength": "medium",
+      "sourceIds": [
+        "war-new",
+        "war-museum"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "Three permanent galleries reported opened 21 September 2026; valuable for discussion of war memory and the ethics of documentary evidence.",
+          "sourceIds": [
+            "war-new",
+            "war-museum"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://news.tuoitre.vn/in-ho-chi-minh-city-war-remnants-museum-lets-visitors-experience-life-as-war-reporter-103260921202023648.htm",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Allow time for reflection; distinguish historical evidence and curatorial perspective."
+      ],
+      "cautions": [
+        "Some material is distressing."
+      ],
+      "highlightEligible": false,
+      "highlightReason": "New local museum access, not a verified exclusive product.",
+      "lastVerified": "2026-12-13",
+      "audioGuide": {
+        "language": "en",
+        "narration": "New permanent galleries: Reminiscence, Agent Orange, Vietnam: War and Peace. Three permanent galleries reported opened 21 September 2026; valuable for discussion of war memory and the ethics of documentary evidence. Look for War Remnants Museum at 28 Võ Văn Tần, Hồ Chí Minh City, Vietnam. Allow time for reflection; distinguish historical evidence and curatorial perspective. Current public listing only; no travel-date stock or reservation verified. Check availability for your visit.",
+        "estimatedDurationSec": 31,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "war-new",
+          "war-museum"
+        ]
+      }
+    },
+    "city-museum-currency": {
+      "title": "Vietnam Currency exhibition",
+      "localName": null,
+      "category": "local_exclusive",
+      "type": "experience",
+      "classification": "unverified_candidate",
+      "whySpecial": "Museum listing for Vietnamese historical currency; a chance to discuss money, value and political authority.",
+      "origin": {
+        "country": "Vietnam",
+        "region": null,
+        "producer": null
+      },
+      "specification": {
+        "model": null,
+        "isbn": null,
+        "edition": null,
+        "language": null
+      },
+      "venue": {
+        "name": "Museum of Ho Chi Minh City",
+        "address": "Hồ Chí Minh City, Vietnam",
+        "lat": null,
+        "lng": null,
+        "mapsUrl": null,
+        "website": "https://hcmc-museum.edu.vn/en/exhibition/current-exhibition"
+      },
+      "availability": {
+        "status": "unknown",
+        "checkedAt": "2026-12-13",
+        "travelDayConfirmed": false,
+        "note": "Official listing dates to 2021; current gallery access not confirmed. Two other galleries were temporarily closed in 2024, no reopening verified."
+      },
+      "hours": {
+        "regular": null,
+        "holiday": null,
+        "checkedAt": null
+      },
+      "price": {
+        "vndMin": null,
+        "vndMax": null,
+        "unit": null,
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": null
+      },
+      "singaporeComparison": {
+        "status": "unknown",
+        "channelsChecked": [],
+        "checkedAt": null,
+        "note": null,
+        "sourceIds": []
+      },
+      "exclusivityClaim": null,
+      "evidenceStrength": "medium",
+      "sourceIds": [
+        "currency"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "Museum listing for Vietnamese historical currency; a chance to discuss money, value and political authority.",
+          "sourceIds": [
+            "currency"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://hcmc-museum.edu.vn/en/exhibition/current-exhibition",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Ask at ticket counter if currency gallery is open."
+      ],
+      "cautions": [],
+      "highlightEligible": false,
+      "highlightReason": "Old exhibition listing; current access unverified.",
+      "lastVerified": "2026-12-13",
+      "audioGuide": {
+        "language": "en",
+        "narration": "Vietnam Currency exhibition. Museum listing for Vietnamese historical currency; a chance to discuss money, value and political authority. Look for Museum of Ho Chi Minh City at Hồ Chí Minh City, Vietnam. Ask at ticket counter if currency gallery is open. Official listing dates to 2021; current gallery access not confirmed. Two other galleries were temporarily closed in 2024, no reopening verified. Check availability for your visit.",
+        "estimatedDurationSec": 30,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "currency"
+        ]
+      }
+    },
+    "tue-thanh-ceramics": {
+      "title": "Tuệ Thành Assembly Hall historic roof ceramics",
+      "localName": null,
+      "category": "local_exclusive",
+      "type": "experience",
+      "classification": "local_advantage",
+      "whySpecial": "Observe historic ceramic reliefs and Cantonese maritime religious heritage in the original assembly hall.",
+      "origin": {
+        "country": "Vietnam",
+        "region": null,
+        "producer": null
+      },
+      "specification": {
+        "model": null,
+        "isbn": null,
+        "edition": null,
+        "language": null
+      },
+      "venue": {
+        "name": "Tuệ Thành Assembly Hall / Thiên Hậu Temple",
+        "address": "710 Nguyễn Trãi, Hồ Chí Minh City, Vietnam",
+        "lat": null,
+        "lng": null,
+        "mapsUrl": null,
+        "website": "https://hello.hochiminhcity.gov.vn/ja/discover/mieu-thien-hau-cho-lon"
+      },
+      "availability": {
+        "status": "reported_available",
+        "checkedAt": "2026-12-13",
+        "travelDayConfirmed": false,
+        "note": "Current public listing only; no travel-date stock or reservation verified."
+      },
+      "hours": {
+        "regular": null,
+        "holiday": null,
+        "checkedAt": null
+      },
+      "price": {
+        "vndMin": null,
+        "vndMax": null,
+        "unit": null,
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": null
+      },
+      "singaporeComparison": {
+        "status": "unknown",
+        "channelsChecked": [],
+        "checkedAt": null,
+        "note": null,
+        "sourceIds": []
+      },
+      "exclusivityClaim": null,
+      "evidenceStrength": "medium",
+      "sourceIds": [
+        "temple",
+        "temple-heritage"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "Observe historic ceramic reliefs and Cantonese maritime religious heritage in the original assembly hall.",
+          "sourceIds": [
+            "temple",
+            "temple-heritage"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://hello.hochiminhcity.gov.vn/ja/discover/mieu-thien-hau-cho-lon",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Observe roof figures; respect prayer and photography rules."
+      ],
+      "cautions": [],
+      "highlightEligible": false,
+      "highlightReason": "Heritage context, not a verified exclusive retail item.",
+      "lastVerified": "2026-12-13",
+      "audioGuide": {
+        "language": "en",
+        "narration": "Tuệ Thành Assembly Hall historic roof ceramics. Observe historic ceramic reliefs and Cantonese maritime religious heritage in the original assembly hall. Look for Tuệ Thành Assembly Hall / Thiên Hậu Temple at 710 Nguyễn Trãi, Hồ Chí Minh City, Vietnam. Observe roof figures; respect prayer and photography rules. Current public listing only; no travel-date stock or reservation verified. Check availability for your visit.",
+        "estimatedDurationSec": 28,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "temple",
+          "temple-heritage"
+        ]
+      }
+    },
+    "waterbus-bach-dang-binh-an": {
+      "title": "Bạch Đằng–Bình An riverbus ride",
+      "localName": null,
+      "category": "local_exclusive",
+      "type": "experience",
+      "classification": "local_advantage",
+      "whySpecial": "An everyday local transit experience with a river-level perspective of the city, rather than a generic cruise.",
+      "origin": {
+        "country": "Vietnam",
+        "region": null,
+        "producer": null
+      },
+      "specification": {
+        "model": null,
+        "isbn": null,
+        "edition": null,
+        "language": null
+      },
+      "venue": {
+        "name": "Saigon Waterbus – Bạch Đằng Wharf",
+        "address": "Bạch Đằng Wharf, Hồ Chí Minh City, Vietnam",
+        "lat": null,
+        "lng": null,
+        "mapsUrl": null,
+        "website": "https://saigonwaterbus.com/"
+      },
+      "availability": {
+        "status": "confirmed_listing",
+        "checkedAt": "2026-12-13",
+        "travelDayConfirmed": false,
+        "note": "Current public listing only; no travel-date stock or reservation verified."
+      },
+      "hours": {
+        "regular": null,
+        "holiday": null,
+        "checkedAt": null
+      },
+      "price": {
+        "vndMin": 15000,
+        "vndMax": 15000,
+        "unit": "one-way fare from, displayed in booking engine",
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": "2026-12-13"
+      },
+      "singaporeComparison": {
+        "status": "unknown",
+        "channelsChecked": [],
+        "checkedAt": null,
+        "note": null,
+        "sourceIds": []
+      },
+      "exclusivityClaim": null,
+      "evidenceStrength": "medium",
+      "sourceIds": [
+        "waterbus",
+        "waterbus-ticket"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "An everyday local transit experience with a river-level perspective of the city, rather than a generic cruise.",
+          "sourceIds": [
+            "waterbus",
+            "waterbus-ticket"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://saigonwaterbus.com/",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Check Dec 31 sailing and return plan; avoid assuming evening operation during countdown."
+      ],
+      "cautions": [],
+      "highlightEligible": false,
+      "highlightReason": "Public transit, no exclusivity claim.",
+      "lastVerified": "2026-12-13",
+      "audioGuide": {
+        "language": "en",
+        "narration": "Bạch Đằng–Bình An riverbus ride. An everyday local transit experience with a river-level perspective of the city, rather than a generic cruise. Look for Saigon Waterbus – Bạch Đằng Wharf at Bạch Đằng Wharf, Hồ Chí Minh City, Vietnam. Check Dec 31 sailing and return plan; avoid assuming evening operation during countdown. Current public listing only; no travel-date stock or reservation verified. Check availability for your visit.",
+        "estimatedDurationSec": 30,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "waterbus",
+          "waterbus-ticket"
+        ]
+      }
+    }
+  },
+  "sources": {
+    "luy": {
+      "url": "https://www.lacaph.com/all-products/our-other-brands/luy-blend",
+      "title": "Lũy Blend",
+      "publisher": "Lacàph",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "90% Arabica, 10% Robusta; seller restricts sales to its two venues; contact to purchase."
+    },
+    "lacaph-branch": {
+      "url": "https://www.lacaph.com/locations",
+      "title": "Locations",
+      "publisher": "Lacàph",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "151 Đồng Khởi upstairs; regular hours 09:00–18:30 daily."
+    },
+    "luy-award": {
+      "url": "https://www.worldcoffeechallenge.com/official-results-2023/",
+      "title": "Official results 2023",
+      "publisher": "World Coffee Challenge",
+      "type": "other",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Lũy Blend listed as winner in 2023; historical award, not current stock."
+    },
+    "lotus": {
+      "url": "https://en.traviet.com/p/lotus-tea-experience/",
+      "title": "Lotus Tea Experience",
+      "publisher": "Trà Việt",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Bookable experience at four Vietnam branches; fresh lotus flowers require advance booking."
+    },
+    "tea-branch": {
+      "url": "https://www.traviet.com/a/tra-viet-19-hai-trieu/",
+      "title": "Trà Việt 19 Hải Triều",
+      "publisher": "Trà Việt",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Address, stairs, tasting of regional teas, workshop, regular hours 08:00–21:00."
+    },
+    "tea-box": {
+      "url": "https://en.traviet.com/p/heritage-tea-gift-box-oolong-ancient-green-black-tea/",
+      "title": "Heritage Tea Gift Box",
+      "publisher": "Trà Việt",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Bảo Lộc oolong 100 g, Tà Xùa ancient green 80 g, Hà Giang Shan Tuyết black 80 g."
+    },
+    "sg-lotus": {
+      "url": "https://www.lazada.sg/tag/vietnamese-lotus-tea/",
+      "title": "Vietnamese Lotus Tea listings",
+      "publisher": "Lazada Singapore",
+      "type": "retailer",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Generic lotus tea is offered including cross-border Vietnam listings; not proof of equivalent Trà Việt product or physical SG stock."
+    },
+    "palace-exhibit": {
+      "url": "https://dinhdoclap.gov.vn/en/exhibition/from-norodom-palace-to-independence-palace/",
+      "title": "From Norodom Palace to Independence Palace",
+      "publisher": "Independence Palace",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Exhibition in a historic villa within the complex."
+    },
+    "palace-hours": {
+      "url": "https://dinhdoclap.gov.vn/en/new-visiting-hours-and-ticket-prices-applying-from-01-08-2025/",
+      "title": "Visiting hours and ticket prices effective 1 August 2025",
+      "publisher": "Independence Palace",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "07:00–18:00 regular visiting hours and named thematic exhibition included in applicable sites."
+    },
+    "poster": {
+      "url": "https://store.collect.vn/c/posters/p/poster-independence-palace-stand-by-a4-d4ac2a",
+      "title": "Poster: Independence Palace – Stand By",
+      "publisher": "Cōllective Studio",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "A4 280 gsm art paper, limited edition only at Dinh Design Store; contact for price; no stock indicator."
+    },
+    "design-store": {
+      "url": "https://collect.vn/visit/dinh-design-store",
+      "title": "Dinh Design Store",
+      "publisher": "Cōllective Studio",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Exact location in palace left wing, coordinates, daily 08:00–18:00."
+    },
+    "heritage-book": {
+      "url": "https://nxbhcm.com.vn/90/di-san-sai-gon-thanh-pho-ho-chi-minh-tai-ban-bia-cung-sach-mau-7147",
+      "title": "Di sản Sài Gòn Thành phố Hồ Chí Minh (2025 reprint)",
+      "publisher": "HCMC General Publishing House",
+      "type": "publisher",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "2025 hardback colour reprint, 168 pages, online buy button, displayed 259000 VND promotional and 370000 list price."
+    },
+    "heritage-isbn": {
+      "url": "https://www.emiclib.com/Item/ItemDetail/2049331",
+      "title": "Library record for Saigon – Ho Chi Minh City Heritage",
+      "publisher": "Vietnam library union catalogue",
+      "type": "other",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "2025 reprint, ISBN 9786326031713, Vietnamese and English, editor Nguyễn Hạnh, translator Phạm Viêm Phương; 167 catalogued pages."
+    },
+    "book-branch": {
+      "url": "https://www.nxbhcm.com.vn/san-pham",
+      "title": "Publisher product catalogue and retail locations",
+      "publisher": "HCMC General Publishing House",
+      "type": "publisher",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Book Street shop M01, Nguyễn Văn Bình."
+    },
+    "book-old": {
+      "url": "https://nxbhcm.com.vn/2/di-san-sai-gon-thanh-pho-ho-chi-minh-saigon-ho-chi-minh-city-heritage-1362",
+      "title": "2016 Heritage edition",
+      "publisher": "HCMC General Publishing House",
+      "type": "publisher",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Older edition marked out of stock; not the 2025 edition."
+    },
+    "book-neighbor": {
+      "url": "https://www.vietnamairlines.com/at/en/plan-book/travel/travel-guide/ho-chi-minh-city-book-street",
+      "title": "Ho Chi Minh City Book Street",
+      "publisher": "Vietnam Airlines",
+      "type": "other",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Book Street destination and bookstore context."
+    },
+    "book-adjacency": {
+      "url": "https://tripmap.vn/en/news-duong_sach_nguyen_van_binh_sai_gon_hieu_sach_cu_ca_phe_via-f18fb445.html",
+      "title": "Nguyễn Văn Bình Book Street",
+      "publisher": "Tripmap",
+      "type": "independent_media",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Book Street beside Central Post Office and Notre-Dame square; qualitative adjacency."
+    },
+    "pho": {
+      "url": "https://phomuseum.com/en/exhibition",
+      "title": "Phở Museum exhibition",
+      "publisher": "Phở Museum",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Operator describes immersive meal and admission gift; search extract readable, direct page text unavailable."
+    },
+    "pho-tourism": {
+      "url": "https://hello.hochiminhcity.gov.vn/en/discover/bao-tang-pho",
+      "title": "Pho Museum",
+      "publisher": "Hello HCMC city tourism",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "November 2026 visitor info: opened Jan 15 2026, exhibit, tasting, address and indicative adult 750000 VND."
+    },
+    "pho-booking": {
+      "url": "https://www.phomuseum.com/booking",
+      "title": "Phở Museum booking",
+      "publisher": "Phở Museum",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Booking page exists; rendered slots/prices not accessible in text."
+    },
+    "cathedral": {
+      "url": "https://news.tuoitre.vn/1000km-of-led-lights-brighten-notre-dame-cathedral-in-ho-chi-minh-city-this-christmas-10326120822364875.htm",
+      "title": "Notre-Dame Cathedral Christmas lights 2026",
+      "publisher": "Tuổi Trẻ News",
+      "type": "independent_media",
+      "publishedAt": "2026-12-08",
+      "accessedAt": "2026-12-13",
+      "supports": "Report quoting restoration committee: 18:30–23:45 Dec 9–Jan 2."
+    },
+    "matcha": {
+      "url": "https://www.chakobotea.com/pages/faq",
+      "title": "Cha Kobō FAQ",
+      "publisher": "Cha Kobō",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Union Square menu exclusive to location; tea first harvest sourced and packed in Japan, not Vietnamese-grown."
+    },
+    "matcha-branch": {
+      "url": "https://www.chakobotea.com/pages/stores",
+      "title": "Cha Kobō stores",
+      "publisher": "Cha Kobō",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Union Square branch LL1 171 Đồng Khởi; exclusive menu, local contact."
+    },
+    "war-new": {
+      "url": "https://news.tuoitre.vn/in-ho-chi-minh-city-war-remnants-museum-lets-visitors-experience-life-as-war-reporter-103260921202023648.htm",
+      "title": "New permanent galleries at War Remnants Museum",
+      "publisher": "Tuổi Trẻ News",
+      "type": "independent_media",
+      "publishedAt": "2026-09-21",
+      "accessedAt": "2026-12-13",
+      "supports": "Three new permanent galleries launched September 21, 2026."
+    },
+    "war-museum": {
+      "url": "https://baotangchungtichchientranh.vn/en/",
+      "title": "War Remnants Museum",
+      "publisher": "War Remnants Museum",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Museum permanent exhibitions and peace museum context."
+    },
+    "currency": {
+      "url": "https://hcmc-museum.edu.vn/en/exhibition/current-exhibition",
+      "title": "Current exhibitions",
+      "publisher": "Museum of Ho Chi Minh City",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Vietnam Currency listing; notice closing two other galleries from July 12 2024."
+    },
+    "cholon": {
+      "url": "https://vietnam.travel/things-to-do/best-ways-explore-cho-lon/",
+      "title": "Best ways to explore Cho Lon",
+      "publisher": "Vietnam Tourism",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Wholesale market ingredients, local trading culture, heritage temples."
+    },
+    "temple": {
+      "url": "https://hello.hochiminhcity.gov.vn/ja/discover/mieu-thien-hau-cho-lon",
+      "title": "Thien Hau Pagoda",
+      "publisher": "Hello HCMC city tourism",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Tuệ Thành identity, 710 Nguyễn Trãi, roof ceramics and incense coils."
+    },
+    "temple-heritage": {
+      "url": "https://en.vcci.com.vn/economic-news/ba-thien-hau-pagoda-a-slice-of-china-in-saigon-57764",
+      "title": "Ba Thien Hau Pagoda",
+      "publisher": "Vietnam Chamber of Commerce and Industry",
+      "type": "other",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Historic Cantonese merchant community and ceramic roof figures."
+    },
+    "waterbus": {
+      "url": "https://saigonwaterbus.com/",
+      "title": "Saigon Waterbus",
+      "publisher": "Saigon Waterbus",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Operator site; service and ticketing information."
+    },
+    "waterbus-ticket": {
+      "url": "https://waterbus.nhaxe.vn/",
+      "title": "Saigon Waterbus online tickets",
+      "publisher": "Thường Nhật",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Booking engine lists Bạch Đằng to Bình An from 15000 VND; actual date availability untested."
+    },
+    "counterfeit": {
+      "url": "https://en.vietnamplus.vn/ho-chi-minh-city-cracks-down-on-counterfeit-goods-intellectual-property-infringement-hotspots-post343228.vnp",
+      "title": "Market enforcement in HCMC",
+      "publisher": "VietnamPlus",
+      "type": "independent_media",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "2026 enforcement at Ben Thanh and Saigon Square; authenticity risk."
+    },
+    "airport": {
+      "url": "https://www.sasco.com.vn/en/posts/retail-store",
+      "title": "Retail store",
+      "publisher": "SASCO",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Airport Vietnamese coffee and specialties; no exact product-level T2 stock."
+    },
+    "hotel": {
+      "url": "https://kinhotel.com/en/kin/kin-hotel-ly-tu-trong-edition",
+      "title": "KiN Hotel Ly Tu Trong Edition",
+      "publisher": "KiN Hotel",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Branch near Ben Thanh Market."
+    },
+    "cafe-apartment": {
+      "url": "https://www.vietnamairlines.com/vn/en/plan-book/travel/travel-guide/the-cafe-apartment",
+      "title": "The Cafe Apartment",
+      "publisher": "Vietnam Airlines",
+      "type": "other",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "42 Nguyễn Huệ, cafe and creative retail context."
+    },
+    "bui-vien": {
+      "url": "https://hello.hochiminhcity.gov.vn/en/discover/pho-tay-bui-vien",
+      "title": "Bui Vien Walking Street",
+      "publisher": "Hello HCMC city tourism",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Nightlife and adjacent Pham Ngu Lao context."
+    },
+    "japan-town": {
+      "url": "https://www.vietnamairlines.com/at/en/plan-book/travel/travel-guide/saigon-japan-town",
+      "title": "Saigon Japan Town",
+      "publisher": "Vietnam Airlines",
+      "type": "other",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Japanese quarter dining context, not distinctive local tea product evidence."
+    },
+    "tan-dinh": {
+      "url": "https://dt.gov.vn/data/nha-tho-tan-dinh",
+      "title": "Tan Dinh Church",
+      "publisher": "National cultural data repository",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Church heritage, not shop stock or access hours."
+    },
+    "cha-tam": {
+      "url": "https://dt.gov.vn/data/nha-tho-cha-tam",
+      "title": "Cha Tam Church",
+      "publisher": "National cultural data repository",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Church identity, address and Chinese community architectural context."
+    },
+    "city-hall": {
+      "url": "https://enter.vn/en/discover/tru-so-ubnd-tp-ho-chi-minh",
+      "title": "HCMC City Hall",
+      "publisher": "Hello Vietnam",
+      "type": "other",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Historic interior tours require registration; no Dec 28 slot established."
+    },
+    "skyview": {
+      "url": "https://vincom.com.vn/store/landmark-81-skyview",
+      "title": "Landmark 81 SkyView",
+      "publisher": "Vincom",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Observation deck listing; no separate distinctive product verified."
+    },
+    "phuong-nam": {
+      "url": "https://nhasachphuongnam.com/pages/he-thong-nha-sach-phuong-nam",
+      "title": "Phương Nam branches",
+      "publisher": "Phương Nam",
+      "type": "retailer",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Saigon Centre floor 4 branch; no exact qualified stock established."
+    },
+    "maker": {
+      "url": "https://hshop.vn/gioi-thieu",
+      "title": "About Hshop",
+      "publisher": "Hshop",
+      "type": "retailer",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Electronics and robotics specialist; no exact local-origin item qualified."
+    },
+    "smartphone": {
+      "url": "https://vnexpress.net/smartphone-viet-lui-tan-4553779.html",
+      "title": "Vietnamese smartphone market decline",
+      "publisher": "VnExpress",
+      "type": "independent_media",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Older context, not proof of current stock or warranty."
+    },
+    "holiday": {
+      "url": "https://www.vietnamtourism.com/en/ho-chi-minh-city-in-december-weather-christmas",
+      "title": "HCMC December travel and holidays",
+      "publisher": "VietnamTourism.com",
+      "type": "other",
+      "publishedAt": null,
+      "accessedAt": "2026-12-13",
+      "supports": "Christmas not public holiday; general holiday context, not venue schedule."
+    }
+  },
+  "audioGuideNote": "Narration derived from supplied research, not independently reverified."
+}
