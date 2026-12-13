@@ -169,9 +169,34 @@
         "review": "Reference metadata only; full content and availability not independently qualified",
         "video": "Uvo8ExNuMI0",
         "start": 0
+      },
+      {
+        "id": "v816-link-1:0",
+        "kind": "external",
+        "title": "Palace official 2025 photo essay",
+        "source": "https://dinhdoclap.gov.vn/en/photo-independence-palace-preserving-the-imprints-of-history-after-50-years-of-liberation/",
+        "publisher": "Independence Palace",
+        "published": "2025",
+        "description": "Original illustrated source.",
+        "license": "External source",
+        "review": "Source indexed"
       }
     ],
     "1:1": [
+      {
+        "id": "v816-media-1:1-8",
+        "kind": "photo",
+        "title": "Central Post Office main hall",
+        "src": "https://nld.mediacdn.vn/291774122806476800/2026/2/7/img7333-17704674287631412555695.jpg",
+        "full": "https://nld.mediacdn.vn/291774122806476800/2026/2/7/img7333-17704674287631412555695.jpg",
+        "source": "https://nld.com.vn/buu-dien-tphcm-diem-hen-di-san-ket-noi-tinh-than-dip-tet-196260207193552381.htm",
+        "publisher": "Nguoi Lao Dong",
+        "published": "2026-02-07",
+        "description": "Main hall and vaulted roof during Tet season.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
       {
         "id": "p06",
         "title": "Central Post Office exterior — 2025",
@@ -224,6 +249,20 @@
     ],
     "1:2": [
       {
+        "id": "v816-media-1:2-9",
+        "kind": "photo",
+        "title": "Cathedral restoration progress",
+        "src": "https://cdnphoto.dantri.com.vn/SDbIZnoAfuDVLnE2sNWCnKxoSck%3D/thumb_w/1920/2026/03/20/nhathoducbatrinhnguyen1-1773982341378.jpg?watermark=true",
+        "full": "https://cdnphoto.dantri.com.vn/SDbIZnoAfuDVLnE2sNWCnKxoSck%3D/thumb_w/1920/2026/03/20/nhathoducbatrinhnguyen1-1773982341378.jpg?watermark=true",
+        "source": "https://dantri.com.vn/thoi-su/nha-tho-duc-ba-sai-gon-sau-gan-mot-thap-ky-trung-tu-20260320115949442.htm",
+        "publisher": "Dan Tri",
+        "published": "2026-03-20",
+        "description": "Restoration-era exterior; retain publisher watermark.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
+      {
         "id": "c01",
         "title": "Saigon Notre-Dame Cathedral, Feb 2025",
         "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Saigon%20Notre-Dame%20Cathedral.jpg?width=960",
@@ -273,9 +312,34 @@
         "review": "Reference metadata only; full content and availability not independently qualified",
         "video": "QwI9s4bAsN0",
         "start": 1096
+      },
+      {
+        "id": "v816-link-1:2",
+        "kind": "external",
+        "title": "Christmas lights December 2026",
+        "source": "https://news.tuoitre.vn/notre-dame-cathedral-becomes-christmas-magnet-in-ho-chi-minh-city-103261209141201632.htm",
+        "publisher": "Tuoi Tre",
+        "published": "2026-12-09",
+        "description": "Original illustrated source.",
+        "license": "External source",
+        "review": "Source indexed"
       }
     ],
     "1:3": [
+      {
+        "id": "v816-media-1:3-10",
+        "kind": "photo",
+        "title": "Book Street New Year visitors",
+        "src": "https://cdn.tienphong.vn/images/f9618af0a3355322e83eb9ec82c5f1521d56c404e8cf833ae036876078c935344be565afc1593d13bc7b11a48dd1a9b9/tp-ld-1-9.jpg",
+        "full": "https://cdn.tienphong.vn/images/f9618af0a3355322e83eb9ec82c5f1521d56c404e8cf833ae036876078c935344be565afc1593d13bc7b11a48dd1a9b9/tp-ld-1-9.jpg",
+        "source": "https://tienphong.vn/gioi-tre-tp-hcm-dao-duong-sach-chup-hinh-check-in-ngay-dau-nam-post1809609.tpo",
+        "publisher": "Tien Phong",
+        "published": "2026-01",
+        "description": "Pedestrian street and bookshops during New Year.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
       {
         "id": "v815-1:3",
         "kind": "photo",
@@ -327,6 +391,20 @@
       }
     ],
     "1:4": [
+      {
+        "id": "v816-media-1:4-11",
+        "kind": "photo",
+        "title": "Nguyễn Huệ flower street",
+        "src": "https://cdn.tcdulichtphcm.vn/upload/1-2026/images/2026-02-15/picture-5-1771125670-254-width1430height953.jpg",
+        "full": "https://cdn.tcdulichtphcm.vn/upload/1-2026/images/2026-02-15/picture-5-1771125670-254-width1430height953.jpg",
+        "source": "https://tcdulichtphcm.vn/du-khao/tha-buoc-du-xuan-ngam-duong-hoa-xuan-tet-binh-ngo-truoc-gio-g-c14a110114.html",
+        "publisher": "Ho Chi Minh City Tourism Magazine",
+        "published": "2026-02-15",
+        "description": "Tet flower installation, not ordinary December street conditions.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
       {
         "id": "c03",
         "title": "Nguyễn Huệ area at night, Dec 2024",
@@ -383,6 +461,20 @@
       }
     ],
     "1:5": [
+      {
+        "id": "v816-media-1:5-12",
+        "kind": "photo",
+        "title": "Cafe Apartment illuminated facade",
+        "src": "https://cms.junglebosstours.com/assets/c3599dc9-b3d2-4f9c-8ce3-1951828b5b14?height=1080&width=1080",
+        "full": "https://cms.junglebosstours.com/assets/c3599dc9-b3d2-4f9c-8ce3-1951828b5b14?height=1080&width=1080",
+        "source": "https://junglebosstours.com/explorer/tourism-blog/cafe-apartment-ho-chi-minh-city",
+        "publisher": "Jungle Boss Tours",
+        "published": "",
+        "description": "Café storefronts and balconies; capture date unknown.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
       {
         "id": "extra-1-5",
         "title": "The Café Apartment facade (historic capture)",
@@ -450,6 +542,34 @@
     ],
     "2:1": [
       {
+        "id": "v816-media-2:1-2",
+        "kind": "photo",
+        "title": "Phở Museum heritage display",
+        "src": "https://epicurevietnam.com/Data/Sites/1/News/2993/ph%E1%BB%9F-mesum-%281%29.png",
+        "full": "https://epicurevietnam.com/Data/Sites/1/News/2993/ph%E1%BB%9F-mesum-%281%29.png",
+        "source": "https://epicurevietnam.com/gourmet-traveller-1/vietnam-2/pho-museum-the-first-pho-museum-in-vietnam",
+        "publisher": "Epicure Vietnam",
+        "published": "",
+        "description": "Museum display of bowls and historical photographs.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
+      {
+        "id": "v816-media-2:1-1",
+        "kind": "photo",
+        "title": "Phở Museum exhibition",
+        "src": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/01/16/1768517415234_bao_tang_pho_znews_16.jpeg",
+        "full": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/01/16/1768517415234_bao_tang_pho_znews_16.jpeg",
+        "source": "https://www.vietnam.vn/en/ben-trong-bao-tang-pho-dau-tien-tai-viet-nam-o-tp-hcm",
+        "publisher": "Vietnam.vn / Znews",
+        "published": "2026-01-16",
+        "description": "Opening-period exhibition interior.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
+      {
         "id": "media-15",
         "kind": "external",
         "title": "Phở Museum exhibition",
@@ -474,6 +594,20 @@
     ],
     "2:2": [
       {
+        "id": "v816-media-2:2-3",
+        "kind": "photo",
+        "title": "Historic house exterior",
+        "src": "https://media-cdn-v2.laodong.vn/storage/newsportal/2026/4/30/1694087/1.jpg",
+        "full": "https://media-cdn-v2.laodong.vn/storage/newsportal/2026/4/30/1694087/1.jpg",
+        "source": "https://news.laodong.vn/van-hoa-giai-tri/tham-can-ham-bi-mat-noi-giau-hon-2-tan-vu-khi-ngay-gan-dinh-doc-lap-1694087.ldo",
+        "publisher": "Lao Dong / Le Bao",
+        "published": "2026-04-30",
+        "description": "Publisher caption identifies the house at 287/70 Nguyen Dinh Chieu; image delivery not checked.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
+      {
         "id": "media-17",
         "kind": "external",
         "title": "Historic bunker photo report",
@@ -497,6 +631,20 @@
       }
     ],
     "2:3": [
+      {
+        "id": "v816-media-2:3-4",
+        "kind": "photo",
+        "title": "Oasis Café pond seating",
+        "src": "https://cdn.xanhsm.com/2025/03/e2965e43-oasis-cafe-9.jpg",
+        "full": "https://cdn.xanhsm.com/2025/03/e2965e43-oasis-cafe-9.jpg",
+        "source": "https://www.xanhsm.com/news/oasis-cafe-phu-nhuan-tphcm",
+        "publisher": "Xanh SM",
+        "published": "",
+        "description": "Lê Văn Sỹ branch illustration only; intended branch not confirmed.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
       {
         "id": "media-19",
         "kind": "external",
@@ -523,6 +671,20 @@
       }
     ],
     "2:4": [
+      {
+        "id": "v816-media-2:4-5",
+        "kind": "photo",
+        "title": "Japan Town lantern-lined alley",
+        "src": "https://vcdn1-english.vnecdn.net/2020/03/02/vnexpressjapansaigon1jpg158340-1486-5428-1583133467.jpg?dpr=1&fit=crop&h=0&q=100&s=oDtLN0dde9CHfTxOVWntsA&w=1200",
+        "full": "https://vcdn1-english.vnecdn.net/2020/03/02/vnexpressjapansaigon1jpg158340-1486-5428-1583133467.jpg?dpr=1&fit=crop&h=0&q=100&s=oDtLN0dde9CHfTxOVWntsA&w=1200",
+        "source": "https://e.vnexpress.net/news/travel/places/little-japan-adds-allure-to-saigon-4062826.html",
+        "publisher": "VnExpress",
+        "published": "2020-03",
+        "description": "Earlier view of Thai Van Lung alley.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
       {
         "id": "media-21",
         "kind": "external",
@@ -601,6 +763,34 @@
     ],
     "3:1": [
       {
+        "id": "v816-media-3:1-14",
+        "kind": "photo",
+        "title": "Christmas church lighting",
+        "src": "https://media.vietnamplus.vn/images/c14f6479e83e315b4cf3a2906cc6a51e50a73c72e9e50e9e8415357878a7de3ded102c5a4de1c25d7e594f0e526846c7f9e0fa1ec5c11077c682fd5beaf4770d/ttxvn-giang-sinh-6-9568.jpg.webp",
+        "full": "https://media.vietnamplus.vn/images/c14f6479e83e315b4cf3a2906cc6a51e50a73c72e9e50e9e8415357878a7de3ded102c5a4de1c25d7e594f0e526846c7f9e0fa1ec5c11077c682fd5beaf4770d/ttxvn-giang-sinh-6-9568.jpg.webp",
+        "source": "https://www.vietnamplus.vn/lung-linh-sac-mau-giang-sinh-2025-tai-thanh-pho-ho-chi-minh-post1083250.vnp",
+        "publisher": "VietnamPlus",
+        "published": "2025-12",
+        "description": "2025 festive facade; not confirmation of this year's display.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
+      {
+        "id": "v816-media-3:1-13",
+        "kind": "photo",
+        "title": "Tân Định Church facade",
+        "src": "https://makeyourasia.com/images/discover-asia/900x600/vietnam/5-best-things-to-do-in-hcmc/5.jpg",
+        "full": "https://makeyourasia.com/images/discover-asia/900x600/vietnam/5-best-things-to-do-in-hcmc/5.jpg",
+        "source": "https://makeyourasia.com/discover-asia/vietnam/5-best-things-to-do-in-ho-chi-minh-city-vietnam.html",
+        "publisher": "MakeYourAsia",
+        "published": "",
+        "description": "Church exterior; date unknown.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
+      {
         "id": "extra-3-1",
         "title": "Tân Định Church",
         "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tan%20Dinh%20Church.jpg?width=960",
@@ -653,6 +843,20 @@
       }
     ],
     "3:2": [
+      {
+        "id": "v816-media-3:2-15",
+        "kind": "photo",
+        "title": "Gia Long Palace entrance",
+        "src": "https://i2.ex-cdn.com/crystalbay.com/files/content/2024/10/13/dinh-gia-long-5-0022.jpg",
+        "full": "https://i2.ex-cdn.com/crystalbay.com/files/content/2024/10/13/dinh-gia-long-5-0022.jpg",
+        "source": "https://crystalbay.com/dinh-gia-long-va-nhung-giai-thoai-lich-su-ly-ky-n51627.html",
+        "publisher": "Crystal Bay",
+        "published": "2024-10",
+        "description": "Front steps and columns.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
       {
         "id": "v811-gia-long",
         "title": "Ho Chi Minh City Museum — Gia Long Palace exterior",
@@ -761,6 +965,20 @@
     ],
     "3:4": [
       {
+        "id": "v816-media-3:4-16",
+        "kind": "photo",
+        "title": "Đồng Khởi street crossing",
+        "src": "https://i.ex-cdn.com/theinvestor.vn/files/content/2026/03/16/dong-khoi2-1658.jpg",
+        "full": "https://i.ex-cdn.com/theinvestor.vn/files/content/2026/03/16/dong-khoi2-1658.jpg",
+        "source": "https://theinvestor.vn/which-tops-vietnams-most-expensive-retail-streets-d18590.html",
+        "publisher": "The Investor",
+        "published": "2026-03-16",
+        "description": "Street-level architecture and crossing.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
+      {
         "id": "c05",
         "title": "Đồng Khởi Street heritage facade, Jun 2026",
         "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bot%20Catinat%20building%20on%20Dong%20Khoi%20Street%2C%20Ho%20Chi%20Minh%20City%20-%202.jpg?width=960",
@@ -804,6 +1022,20 @@
     ],
     "3:5": [
       {
+        "id": "v816-media-3:5-17",
+        "kind": "photo",
+        "title": "Bùi Viện walking street sign",
+        "src": "https://en.playfultours.com/img/blog/vietnam-nightlife-guide.jpg",
+        "full": "https://en.playfultours.com/img/blog/vietnam-nightlife-guide.jpg",
+        "source": "https://en.playfultours.com/blog/vietnam-nightlife-guide",
+        "publisher": "Playful Tours",
+        "published": "",
+        "description": "Nighttime street scene; date unknown.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
+      {
         "id": "c06",
         "title": "Bùi Viện Street at night, Nov 2024",
         "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2024-11-16%20Ho%20Chi%20Minh%20City%2C%20Bui%20Vien%20Street%20at%20night%201.jpg?width=960",
@@ -837,6 +1069,20 @@
       }
     ],
     "4:0": [
+      {
+        "id": "v816-media-4:0-18",
+        "kind": "photo",
+        "title": "Củ Chi visitor entrance example",
+        "src": "https://www.thestupidbear.com/wp-content/uploads/2020/03/Cu-Chi-Tunnel_6-1024x761.jpg",
+        "full": "https://www.thestupidbear.com/wp-content/uploads/2020/03/Cu-Chi-Tunnel_6-1024x761.jpg",
+        "source": "https://www.thestupidbear.com/cu-chi-tunnels-day-tour-best-and-affordable/",
+        "publisher": "The Stupid Bear",
+        "published": "2020-03",
+        "description": "Earlier visitor arch; actual site unconfirmed.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
       {
         "id": "c07",
         "title": "Củ Chi Tunnels, Feb 2025",
@@ -889,6 +1135,20 @@
     ],
     "4:1": [
       {
+        "id": "v816-media-4:1-19",
+        "kind": "photo",
+        "title": "Bến Tre canal excursion example",
+        "src": "https://www.asiatouradvisor.com/img/2023/11/30/in-con-phung.png?h=600&w=900",
+        "full": "https://www.asiatouradvisor.com/img/2023/11/30/in-con-phung.png?h=600&w=900",
+        "source": "https://www.asiatouradvisor.com/get-inspired/vietnam/ben-tre-itinerary/",
+        "publisher": "Asia Tour Advisor",
+        "published": "",
+        "description": "Regional boat-tour example only.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
+      {
         "id": "v815-4:1",
         "kind": "photo",
         "title": "Bến Tre river view",
@@ -940,6 +1200,17 @@
         "published": "",
         "license": "External source; no republication permission established",
         "review": "Reference metadata only; full content and availability not independently qualified"
+      },
+      {
+        "id": "v816-link-5:0",
+        "kind": "external",
+        "title": "Cholon cultural heritage photographs",
+        "source": "https://dt.gov.vn/data/nha-tho-cha-tam",
+        "publisher": "National Digital Culture Repository",
+        "published": "",
+        "description": "Original illustrated source.",
+        "license": "External source",
+        "review": "Source indexed"
       }
     ],
     "5:1": [
@@ -1030,6 +1301,20 @@
       }
     ],
     "5:3": [
+      {
+        "id": "v816-media-5:3-20",
+        "kind": "photo",
+        "title": "Thiên Hậu Temple worship hall",
+        "src": "https://cdn.prod.rexby.com/image/c04080ecdf1247fda0525059fe0c2b81",
+        "full": "https://cdn.prod.rexby.com/image/c04080ecdf1247fda0525059fe0c2b81",
+        "source": "https://www.rexby.com/worldpitou/ttd/chinese-style-temple-in-cholon",
+        "publisher": "Rexby / Worldpitou",
+        "published": "",
+        "description": "Interior incense coils and altar; date unknown.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
       {
         "id": "p05",
         "title": "Thiên Hậu Temple entrance",
@@ -1128,6 +1413,20 @@
     ],
     "6:1": [
       {
+        "id": "v816-media-6:1-6",
+        "kind": "photo",
+        "title": "Saigon Square shopping aisles",
+        "src": "https://images2.thanhnien.vn/528068263637045248/2025/5/30/img7754-1748578142066286021975.jpg",
+        "full": "https://images2.thanhnien.vn/528068263637045248/2025/5/30/img7754-1748578142066286021975.jpg",
+        "source": "https://thanhnien.vn/saigon-square-nhon-nhip-sang-305-khach-tay-hao-huc-mua-sam-giua-trung-tam-tphcm-185250530112606283.htm",
+        "publisher": "Thanh Nien",
+        "published": "2025-05-30",
+        "description": "Actual market interior and visitors.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
+      {
         "id": "media-45",
         "kind": "external",
         "title": "Saigon Square shopping guide",
@@ -1140,6 +1439,20 @@
       }
     ],
     "6:2": [
+      {
+        "id": "v816-media-6:2-7",
+        "kind": "photo",
+        "title": "Takashimaya entrance",
+        "src": "https://www.holidify.com/images/cmsuploads/compressed/maxresdefault_20190121151056.jpg",
+        "full": "https://www.holidify.com/images/cmsuploads/compressed/maxresdefault_20190121151056.jpg",
+        "source": "https://www.holidify.com/places/ho-chi-minh-city/takashimaya-ho-chi-minh-city-sightseeing-123492.html",
+        "publisher": "Holidify",
+        "published": "",
+        "description": "Earlier storefront reference; date unknown.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
       {
         "id": "media-46",
         "kind": "external",
@@ -1164,6 +1477,20 @@
       }
     ],
     "6:3": [
+      {
+        "id": "v816-media-6:3-21",
+        "kind": "photo",
+        "title": "Landmark 81 observation deck",
+        "src": "https://image.kkday.com/v2/image/get/h_650%2Cc_fit/s1.kkday.com/product_34041/20260403043503_V5HYK/jpg",
+        "full": "https://image.kkday.com/v2/image/get/h_650%2Cc_fit/s1.kkday.com/product_34041/20260403043503_V5HYK/jpg",
+        "source": "https://www.kkday.com/en-hk/product/34041-landmark-81-saigon-ticket",
+        "publisher": "KKday",
+        "published": "",
+        "description": "Observation deck promotional photograph; capture date unknown.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
       {
         "id": "c11",
         "title": "Landmark 81 building, Jun 2026",
@@ -1198,6 +1525,20 @@
       }
     ],
     "6:4": [
+      {
+        "id": "v816-media-6:4-22",
+        "kind": "photo",
+        "title": "Waterbus boarding at Bạch Đằng",
+        "src": "https://images2.thanhnien.vn/528068263637045248/2025/1/16/2buyt-173701075359645860562.jpg",
+        "full": "https://images2.thanhnien.vn/528068263637045248/2025/1/16/2buyt-173701075359645860562.jpg",
+        "source": "https://acnoshotel.com/hotel/en/saigon-river-bus-experience/",
+        "publisher": "Acnos Hotel / Thanh Nien",
+        "published": "",
+        "description": "Pier and vessel; not a sailing schedule.",
+        "license": "Remote reference; publisher retains rights; embedding permission not established",
+        "delivery": "remote-reference",
+        "review": "Search image or publisher caption reviewed; browser delivery not tested; capture date unknown"
+      },
       {
         "id": "c12",
         "title": "Bạch Đằng Waterbus station, Dec 2019",
@@ -1376,5 +1717,6 @@
       }
     ]
   },
-  "reviewNotes": "Migrated existing photo and media records; added five sourced City Museum references. Existing links and playback require live qualification."
+  "reviewNotes": "Migrated existing photo and media records; added five sourced City Museum references. Existing links and playback require live qualification.",
+  "mediaRevision": "V8.16-media.1"
 }
