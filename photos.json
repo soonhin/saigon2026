@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "project": "Saigon Family Navigator",
-  "release": "V8.14",
+  "release": "V8.15",
   "updated": "2026-12-13",
   "photoPolicy": "Render existing licensed photographs with credit; play videos on request using platform player; link external galleries/articles without copying images. Capture and publication dates distinct; no assumed rights.",
   "delivery": "Source-verified Commons image file redirects (non-local). Validate browser rendering; image binaries have not been mirrored to Cloudflare.",
@@ -46,7 +46,8 @@
         "category": "archive",
         "ageLabel": "Earlier reference",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Independence_Palace,_Ho_Chi_Minh_(LRM_20230823_093633).jpg?width=960"
       },
       {
         "id": "p09",
@@ -63,7 +64,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahjong_on_the_First_Lady%E2%80%99s_Reception_Room_of_Independence_Palace,_HCMC_20250825.jpg?width=960"
       },
       {
         "id": "media-3",
@@ -108,7 +110,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Saigon_Central_Post_Office_2025.jpg?width=960"
       },
       {
         "id": "p02",
@@ -125,7 +128,8 @@
         "category": "archive",
         "ageLabel": "Earlier reference",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-12-10_Saigon_Central_Post_Office_(B%C6%B0u_%C4%91i%E1%BB%87n_trung_t%C3%A2m_S%C3%A0i_G%C3%B2n)_01.jpg?width=960"
       },
       {
         "id": "media-5",
@@ -158,7 +162,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Saigon_Notre-Dame_Cathedral.jpg?width=960"
       },
       {
         "id": "c02",
@@ -176,7 +181,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Notre_Dame_de_Saigon_2024.jpg?width=960"
       },
       {
         "id": "media-6",
@@ -193,6 +199,20 @@
       }
     ],
     "1:3": [
+      {
+        "id": "v815-1:3",
+        "kind": "photo",
+        "title": "Book Street cultural display",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%A5t_r%E1%BB%ABng_ph%C6%B0%C6%A1ng_Nam_t%E1%BA%A1i_%C4%91%C6%B0%E1%BB%9Dng_S%C3%A1ch%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh%2C_2023.jpg",
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%C4%90%E1%BA%A5t_r%E1%BB%ABng_ph%C6%B0%C6%A1ng_Nam_t%E1%BA%A1i_%C4%91%C6%B0%E1%BB%9Dng_S%C3%A1ch%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh%2C_2023.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/%C4%90%E1%BA%A5t_r%E1%BB%ABng_ph%C6%B0%C6%A1ng_Nam_t%E1%BA%A1i_%C4%91%C6%B0%E1%BB%9Dng_S%C3%A1ch%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh%2C_2023.jpg?width=960",
+        "publisher": "Wikimedia Commons",
+        "author": "Khangdora2809",
+        "license": "CC BY-SA 4.0",
+        "captured": "2023",
+        "description": "Earlier Book Street cultural display; not current entrance.",
+        "review": "Indexed source identity and licence; actual image delivery not tested"
+      },
       {
         "id": "media-7",
         "kind": "video",
@@ -246,7 +266,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/04-12-24_Nguyen_Hue_Street,_Ho_Chi_Minh_City.jpg?width=960"
       },
       {
         "id": "media-10",
@@ -301,7 +322,8 @@
         "category": "archive",
         "ageLabel": "Earlier reference",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Saigon_cafe_apartment.jpg?width=960"
       },
       {
         "id": "media-13",
@@ -334,7 +356,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Đường_Phạm_Ngũ_Lão.jpg?width=960"
       },
       {
         "id": "media-14",
@@ -464,7 +487,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/War_Remnants_Museum_2025.jpg?width=960"
       },
       {
         "id": "p08",
@@ -481,7 +505,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Vietnam_War_Remnants_Museum_-_May_1st_2025.jpg?width=960"
       },
       {
         "id": "media-23",
@@ -514,7 +539,8 @@
         "category": "archive",
         "ageLabel": "Earlier reference",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Tan_Dinh_Church.jpg?width=960"
       },
       {
         "id": "v811-tan-dinh-interior",
@@ -532,7 +558,8 @@
         "sourceLastChecked": "2026-12-13",
         "ageLabel": "Earlier reference",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Gian_Chính_nhà_thờ_Tân_Định.jpg?width=960"
       },
       {
         "id": "media-24",
@@ -565,7 +592,8 @@
         "sourceLastChecked": "2026-12-13",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Gia_Long_Palace.jpg?width=960"
       },
       {
         "id": "media-25",
@@ -639,7 +667,8 @@
         "category": "archive",
         "ageLabel": "Earlier reference",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-12-10_Junction_of_Nguy%E1%BB%85n_Hu%E1%BB%87_Boulevard_and_L%C3%AA_Th%C3%A1nh_T%C3%B4n_Street,_Ho_Chi_Minh_City.jpg?width=960"
       },
       {
         "id": "media-30",
@@ -670,7 +699,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Bot_Catinat_building_on_Dong_Khoi_Street,_Ho_Chi_Minh_City_-_2.jpg?width=960"
       },
       {
         "id": "media-31",
@@ -712,7 +742,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/2024-11-16_Ho_Chi_Minh_City,_Bui_Vien_Street_at_night_1.jpg?width=960"
       },
       {
         "id": "media-33",
@@ -745,7 +776,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Cu_Chi_Tunnels_Vietnam_war.jpg?width=960"
       },
       {
         "id": "c08",
@@ -763,7 +795,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Part_Of_Cu_Chi_Tunnels.jpg?width=960"
       },
       {
         "id": "media-34",
@@ -778,6 +811,20 @@
       }
     ],
     "4:1": [
+      {
+        "id": "v815-4:1",
+        "kind": "photo",
+        "title": "Bến Tre river view",
+        "source": "https://commons.wikimedia.org/wiki/File:20190924_Ben_Tre_river_boat_view-1.jpg",
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/20190924_Ben_Tre_river_boat_view-1.jpg?width=960",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/20190924_Ben_Tre_river_boat_view-1.jpg?width=960",
+        "publisher": "Wikimedia Commons",
+        "author": "See Commons source record",
+        "license": "CC0",
+        "captured": "2019-09-24",
+        "description": "Regional illustration; not our confirmed excursion destination.",
+        "review": "Indexed source identity and licence; actual image delivery not tested"
+      },
       {
         "id": "media-35",
         "kind": "video",
@@ -834,7 +881,8 @@
         "category": "archive",
         "ageLabel": "Earlier reference",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Binh_Tay_market.jpg?width=960"
       },
       {
         "id": "media-38",
@@ -878,7 +926,8 @@
         "category": "archive",
         "ageLabel": "Earlier reference",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Cha_Tam_Church.jpg?width=960"
       },
       {
         "id": "media-40",
@@ -919,7 +968,8 @@
         "category": "archive",
         "ageLabel": "Earlier reference",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Thien_Hau_Temple.jpg?width=960"
       },
       {
         "id": "media-42",
@@ -963,7 +1013,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben_Thanh_Market_2025.jpg?width=960"
       },
       {
         "id": "v811-ben-thanh",
@@ -981,7 +1032,8 @@
         "sourceLastChecked": "2026-12-13",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/2025-06-05_HCMC_Ben_Thanh_(ベンタイン市場)Chợ_Bến_Thành_,𢄂𤅶城_DSCF2942.jpg?width=960"
       },
       {
         "id": "media-44",
@@ -1051,7 +1103,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Landmark81.jpg?width=960"
       },
       {
         "id": "media-48",
@@ -1084,7 +1137,8 @@
         "category": "archive",
         "ageLabel": "Earlier reference",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Bach_Dang_Station_-_Sai_Gon_Water_Bus.jpg?width=960"
       },
       {
         "id": "media-49",
@@ -1150,7 +1204,8 @@
         "category": "recent",
         "ageLabel": "Recent view",
         "kind": "photo",
-        "publisher": "Source"
+        "publisher": "Source",
+        "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Tan_Son_Nhat_International_Terminal_(08.2026).jpg?width=960"
       },
       {
         "id": "media-53",
