@@ -1,0 +1,393 @@
+{
+  "schema": 1,
+  "reviewed": "2026-12-13",
+  "notes": "Search-indexed source metadata; playback, full visual content and rights to republish not verified. External pages stay external. Video embeds on demand only.",
+  "stops": {
+    "0:0": [
+      {
+        "type": "Photo / guide",
+        "title": "KiN Hotel official gallery",
+        "url": "https://kinhotel.com/en/kin/kin-hotel-ly-tu-trong-edition",
+        "note": "Exact hotel; official venue imagery."
+      },
+      {
+        "type": "Photo / guide",
+        "title": "Hotel guest and room photos",
+        "url": "https://sg.trip.com/hotels/ho-chi-minh-city-hotel-detail-713755/kin-hotel-ly-tu-trong/photo.html",
+        "note": "External photo gallery; dates vary."
+      }
+    ],
+    "7:0": [
+      {
+        "type": "Photo / guide",
+        "title": "KiN Hotel official gallery",
+        "url": "https://kinhotel.com/en/kin/kin-hotel-ly-tu-trong-edition",
+        "note": "Exact hotel; official venue imagery."
+      },
+      {
+        "type": "Photo / guide",
+        "title": "Hotel guest and room photos",
+        "url": "https://sg.trip.com/hotels/ho-chi-minh-city-hotel-detail-713755/kin-hotel-ly-tu-trong/photo.html",
+        "note": "External photo gallery; dates vary."
+      }
+    ],
+    "1:0": [
+      {
+        "type": "Video / vlog",
+        "title": "Independence Palace · Through My Lens",
+        "url": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=1023s",
+        "note": "2026 upload; creator chapter timestamp.",
+        "video": "QwI9s4bAsN0",
+        "start": 1023
+      },
+      {
+        "type": "Video / vlog",
+        "title": "Independence Palace walking tour",
+        "url": "https://www.youtube.com/watch?v=Uvo8ExNuMI0&t=0s",
+        "note": "Published 2026; source describes 2 September visit.",
+        "video": "Uvo8ExNuMI0",
+        "start": 0
+      }
+    ],
+    "1:1": [
+      {
+        "type": "Video / vlog",
+        "title": "Central Post Office · Through My Lens",
+        "url": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=1135s",
+        "note": "2026 upload; creator chapter timestamp.",
+        "video": "QwI9s4bAsN0",
+        "start": 1135
+      }
+    ],
+    "1:2": [
+      {
+        "type": "Video / vlog",
+        "title": "Notre Dame Cathedral · Through My Lens",
+        "url": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=1096s",
+        "note": "2026 upload; creator chapter timestamp.",
+        "video": "QwI9s4bAsN0",
+        "start": 1096
+      }
+    ],
+    "1:3": [
+      {
+        "type": "Video / vlog",
+        "title": "Book Street · Through My Lens",
+        "url": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=1182s",
+        "note": "2026 upload; creator chapter timestamp.",
+        "video": "QwI9s4bAsN0",
+        "start": 1182
+      },
+      {
+        "type": "Photo / guide",
+        "title": "Book Street walkthrough and photographs",
+        "url": "https://ahoyvietnam.com/ho-chi-minh-city-book-street/",
+        "note": "Includes creator's 2025 walking video and venue photographs."
+      },
+      {
+        "type": "Photo / guide",
+        "title": "Book Street photo collection",
+        "url": "https://www.vietnamairlines.com/tw/en/plan-book/travel/travel-guide/ho-chi-minh-city-book-street",
+        "note": "Street and café imagery."
+      }
+    ],
+    "1:5": [
+      {
+        "type": "Video / vlog",
+        "title": "Cafe Apartment · Through My Lens",
+        "url": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=1271s",
+        "note": "2026 upload; creator chapter timestamp.",
+        "video": "QwI9s4bAsN0",
+        "start": 1271
+      }
+    ],
+    "3:0": [
+      {
+        "type": "Video / vlog",
+        "title": "War Remnants Museum · Through My Lens",
+        "url": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=962s",
+        "note": "2026 upload; creator chapter timestamp.",
+        "video": "QwI9s4bAsN0",
+        "start": 962
+      }
+    ],
+    "3:1": [
+      {
+        "type": "Video / vlog",
+        "title": "Tan Dinh Church · Through My Lens",
+        "url": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=1371s",
+        "note": "2026 upload; creator chapter timestamp.",
+        "video": "QwI9s4bAsN0",
+        "start": 1371
+      }
+    ],
+    "6:0": [
+      {
+        "type": "Video / vlog",
+        "title": "Ben Thanh Market · Through My Lens",
+        "url": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=360s",
+        "note": "2026 upload; creator chapter timestamp.",
+        "video": "QwI9s4bAsN0",
+        "start": 360
+      }
+    ],
+    "6:3": [
+      {
+        "type": "Video / vlog",
+        "title": "Landmark 81 · Through My Lens",
+        "url": "https://www.youtube.com/watch?v=QwI9s4bAsN0&t=102s",
+        "note": "2026 upload; creator chapter timestamp.",
+        "video": "QwI9s4bAsN0",
+        "start": 102
+      }
+    ],
+    "1:4": [
+      {
+        "type": "Photo / guide",
+        "title": "Downtown Saigon in 1966",
+        "url": "https://saigoneer.com/old-saigon/old-saigon-categories/7192-photos-take-a-tour-of-1966-saigon",
+        "note": "Historical views of Nguyen Hue and City Hall."
+      },
+      {
+        "type": "Photo / guide",
+        "title": "Dong Khoi and Nguyen Hue neighbourhood guide",
+        "url": "https://www.discoversaigon.vn/en/neighborhoods/dong-khoi-nguyen-hue",
+        "note": "Street-level context."
+      },
+      {
+        "type": "Video / vlog",
+        "title": "Nguyen Hue evening street",
+        "url": "https://www.youtube.com/watch?v=TdFc1Nw6KVY&t=91s",
+        "note": "2026 upload; exceptional football celebration, not typical crowd conditions.",
+        "video": "TdFc1Nw6KVY",
+        "start": 91
+      }
+    ],
+    "3:3": [
+      {
+        "type": "Photo / guide",
+        "title": "Downtown Saigon in 1966",
+        "url": "https://saigoneer.com/old-saigon/old-saigon-categories/7192-photos-take-a-tour-of-1966-saigon",
+        "note": "Historical views of Nguyen Hue and City Hall."
+      }
+    ],
+    "3:4": [
+      {
+        "type": "Photo / guide",
+        "title": "Dong Khoi and Nguyen Hue neighbourhood guide",
+        "url": "https://www.discoversaigon.vn/en/neighborhoods/dong-khoi-nguyen-hue",
+        "note": "Street-level context."
+      },
+      {
+        "type": "Photo / guide",
+        "title": "Dong Khoi then and now",
+        "url": "https://www.saigoneer.com/old-saigon/old-saigon-categories/14392-photos-saigon-then-now-rue-catinat%2C-tu-do-and-dong-khoi-street",
+        "note": "Archive comparison."
+      }
+    ],
+    "2:0": [
+      {
+        "type": "Photo / guide",
+        "title": "Pham Ngu Lao photo collection",
+        "url": "https://commons.wikimedia.org/wiki/Category:Pham_Ngu_Lao_Street%2C_Ho_Chi_Minh_City",
+        "note": "Wikimedia collection; individual dates and licenses vary."
+      }
+    ],
+    "2:1": [
+      {
+        "type": "Photo / guide",
+        "title": "Phở Museum exhibition",
+        "url": "https://phomuseum.com/en/exhibition",
+        "note": "Official exhibition imagery; exact venue."
+      },
+      {
+        "type": "Photo / guide",
+        "title": "Phở Museum visitor guide",
+        "url": "https://hello.hochiminhcity.gov.vn/en/discover/bao-tang-pho",
+        "note": "2026 museum; official city visitor portal."
+      }
+    ],
+    "2:2": [
+      {
+        "type": "Photo / guide",
+        "title": "Historic bunker photo report",
+        "url": "https://news.tuoitre.vn/hidden-tunnels-wartime-sites-offer-deeper-look-at-ho-chi-minh-city-103260416142433725.htm",
+        "note": "2026 reporting; includes the planned address, as well as other sites."
+      },
+      {
+        "type": "Video / vlog",
+        "title": "Historic site video report",
+        "url": "https://www.hcmcpv.org.vn/tin-tuc/-video-co-so-giau-vu-khi-cua-biet-dong-thanh-danh-dinh-doc-lap-nam-1968-1491906670",
+        "note": "Local Vietnamese source; opens publisher's player."
+      }
+    ],
+    "2:3": [
+      {
+        "type": "Photo / guide",
+        "title": "Oasis koi café photo report",
+        "url": "https://e.vnexpress.net/photo/places/hcmc-koi-fish-cafe-draws-foreign-tourists-4828450.html",
+        "note": "Phu Nhuan example only; intended branch unconfirmed."
+      },
+      {
+        "type": "Video / vlog",
+        "title": "Dining beside koi at Oasis",
+        "url": "https://www.youtube.com/watch?v=GnmnO3i1mRg&t=0s",
+        "note": "Illustrative visit; branch not confirmed.",
+        "video": "GnmnO3i1mRg",
+        "start": 0
+      }
+    ],
+    "2:4": [
+      {
+        "type": "Photo / guide",
+        "title": "Japan Town neighbourhood guide",
+        "url": "https://www.discoversaigon.vn/en/neighborhoods/pho-nhat-thai-van-lung",
+        "note": "Street and dining context."
+      },
+      {
+        "type": "Video / vlog",
+        "title": "Japan Town nightlife",
+        "url": "https://www.youtube.com/watch?v=TdFc1Nw6KVY&t=584s",
+        "note": "2026 upload; exceptional football celebration, not typical crowd conditions.",
+        "video": "TdFc1Nw6KVY",
+        "start": 584
+      }
+    ],
+    "3:5": [
+      {
+        "type": "Video / vlog",
+        "title": "Bui Vien nightlife",
+        "url": "https://www.youtube.com/watch?v=TdFc1Nw6KVY&t=325s",
+        "note": "2026 upload; exceptional football celebration, not typical crowd conditions.",
+        "video": "TdFc1Nw6KVY",
+        "start": 325
+      }
+    ],
+    "4:0": [
+      {
+        "type": "Photo / guide",
+        "title": "Cu Chi visitor sites",
+        "url": "https://hello.hochiminhcity.gov.vn/en/discover/dia-dao-cu-chi",
+        "note": "Both sites; actual excursion still unconfirmed."
+      }
+    ],
+    "4:1": [
+      {
+        "type": "Video / vlog",
+        "title": "Ben Tre Mekong day trip",
+        "url": "https://www.youtube.com/watch?v=6_sX2sKqIhg&t=233s",
+        "note": "2026 upload; example itinerary, not our confirmed tour.",
+        "video": "6_sX2sKqIhg",
+        "start": 233
+      }
+    ],
+    "5:0": [
+      {
+        "type": "Video / vlog",
+        "title": "Cholon and Binh Tay Market",
+        "url": "https://www.youtube.com/watch?v=SWt01HqUn6c&t=0s",
+        "note": "District-level travel vlog.",
+        "video": "SWt01HqUn6c",
+        "start": 0
+      },
+      {
+        "type": "Photo / guide",
+        "title": "Cholon heritage photo guide",
+        "url": "https://govietnam.travel/destination/cholon-cluster-binh-tay-market-thien-hau-pagoda/",
+        "note": "Market and temple imagery."
+      }
+    ],
+    "5:1": [
+      {
+        "type": "Video / vlog",
+        "title": "Cholon and Binh Tay Market",
+        "url": "https://www.youtube.com/watch?v=SWt01HqUn6c&t=0s",
+        "note": "District-level travel vlog.",
+        "video": "SWt01HqUn6c",
+        "start": 0
+      },
+      {
+        "type": "Photo / guide",
+        "title": "Cholon heritage photo guide",
+        "url": "https://govietnam.travel/destination/cholon-cluster-binh-tay-market-thien-hau-pagoda/",
+        "note": "Market and temple imagery."
+      }
+    ],
+    "5:3": [
+      {
+        "type": "Video / vlog",
+        "title": "Thien Hau Pagoda",
+        "url": "https://www.youtube.com/watch?v=SWt01HqUn6c&t=1386s",
+        "note": "Creator chapter timestamp.",
+        "video": "SWt01HqUn6c",
+        "start": 1386
+      },
+      {
+        "type": "Photo / guide",
+        "title": "Cholon heritage photo guide",
+        "url": "https://govietnam.travel/destination/cholon-cluster-binh-tay-market-thien-hau-pagoda/",
+        "note": "Market and temple imagery."
+      }
+    ],
+    "5:2": [
+      {
+        "type": "Photo / guide",
+        "title": "Cha Tam Church photographs",
+        "url": "https://www.vietnam.vn/en/nha-tho-nguoi-hoa-giua-cho-lon-noi-nhieu-ban-tre-tim-den-dip-noel",
+        "note": "Church and Christmas context."
+      },
+      {
+        "type": "Photo / guide",
+        "title": "Cha Tam Wikimedia gallery",
+        "url": "https://commons.wikimedia.org/wiki/Category:Saint_Francis_Xavier_Church_(Ho_Chi_Minh_City)",
+        "note": "Individual photo licenses and dates."
+      }
+    ],
+    "6:1": [
+      {
+        "type": "Photo / guide",
+        "title": "Saigon Square shopping guide",
+        "url": "https://www.vietnamtourism.com/en/saigon-square-market-in-ho-chi-minh-city-is-it-worth",
+        "note": "2026 comparison with Ben Thanh."
+      }
+    ],
+    "6:2": [
+      {
+        "type": "Photo / guide",
+        "title": "Saigon Centre and Takashimaya",
+        "url": "https://enter.vn/en/discover/saigon-centre",
+        "note": "Mall entrance and shopping context."
+      },
+      {
+        "type": "Photo / guide",
+        "title": "Takashimaya visitor guide",
+        "url": "https://enter.vn/en/discover/takashimaya-sai-gon",
+        "note": "Department store and food hall."
+      }
+    ],
+    "6:4": [
+      {
+        "type": "Photo / guide",
+        "title": "Waterbus video moments",
+        "url": "https://whattodoin.fyi/ho-chi-minh-city/place/saigon-waterbus?play=1",
+        "note": "Indexed travel vlog segments; sailings not confirmed."
+      },
+      {
+        "type": "Photo / guide",
+        "title": "Waterbus visitor portal",
+        "url": "https://hello.hochiminhcity.gov.vn/en/discover/buyt-duong-song-sai-gon",
+        "note": "River views and visitor information."
+      }
+    ],
+    "7:1": [
+      {
+        "type": "Video / vlog",
+        "title": "International terminal departure walk",
+        "url": "https://www.youtube.com/watch?v=mFdJdkFqYcE&t=83s",
+        "note": "2025 upload; check-in and terminal interior, not drop-off verification.",
+        "video": "mFdJdkFqYcE",
+        "start": 83
+      }
+    ]
+  }
+}
