@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "1.0.1",
+  "datasetVersion": "1.1.0",
   "generatedAt": "2026-12-13T17:08:43+08:00",
-  "itineraryBaseline": "V8.26",
+  "itineraryBaseline": "V8.39",
   "travelDates": {
     "start": "2026-12-25",
     "end": "2027-01-01"
@@ -505,6 +505,74 @@
       "checkedAt": "2026-12-13",
       "limitations": [
         "SASCO generic coffee/specialties listing does not verify T2 airside or landside SKU. January 1 hours and flight-time constraints unverified."
+      ]
+    },
+    "new:fine": {
+      "name": "Ho Chi Minh City Museum of Fine Arts",
+      "status": "researched",
+      "summary": "Vietnamese fine arts in a historic mansion",
+      "associations": [],
+      "checkedAt": "2026-12-24",
+      "limitations": [
+        "Travel-day availability and stock not confirmed; no exclusivity claim."
+      ]
+    },
+    "new:opera": {
+      "name": "Saigon Opera House",
+      "status": "researched",
+      "summary": "A colonial theatre with a changing civic role",
+      "associations": [],
+      "checkedAt": "2026-12-24",
+      "limitations": [
+        "Travel-day availability and stock not confirmed; no exclusivity claim."
+      ]
+    },
+    "new:jade": {
+      "name": "Jade Emperor Pagoda",
+      "status": "researched",
+      "summary": "Chinese-Vietnamese religious heritage",
+      "associations": [],
+      "checkedAt": "2026-12-24",
+      "limitations": [
+        "Travel-day availability and stock not confirmed; no exclusivity claim."
+      ]
+    },
+    "new:roast": {
+      "name": "96B Cafe & Roastery",
+      "status": "researched",
+      "summary": "Vietnamese beans, roasting and phin",
+      "associations": [
+        {
+          "discoveryId": "v839-roastery-workshop",
+          "proximity": "on_site",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": true,
+          "note": "Contact venue before visiting."
+        }
+      ],
+      "checkedAt": "2026-12-24",
+      "limitations": [
+        "Travel-day availability and stock not confirmed; no exclusivity claim."
+      ]
+    },
+    "new:tea": {
+      "name": "Hatvala Tea Studio",
+      "status": "researched",
+      "summary": "Discover Vietnamese tea traditions",
+      "associations": [
+        {
+          "discoveryId": "v839-hatvala-tasting",
+          "proximity": "on_site",
+          "distanceM": null,
+          "distanceBasis": null,
+          "conditional": true,
+          "note": "Contact venue before visiting."
+        }
+      ],
+      "checkedAt": "2026-12-24",
+      "limitations": [
+        "Travel-day availability and stock not confirmed; no exclusivity claim."
       ]
     }
   },
@@ -1750,6 +1818,188 @@
           "waterbus-ticket"
         ]
       }
+    },
+    "v839-roastery-workshop": {
+      "title": "Vietnamese beans, roasting and phin",
+      "localName": null,
+      "category": "coffee",
+      "type": "experience",
+      "classification": "distinctive",
+      "whySpecial": "The roastery offers a 90-minute roast-your-own coffee workshop and a 45-minute Vietnamese coffee workshop covering phin, egg coffee and coconut coffee. Confirm a session in advance; ordinary café visits are also possible.",
+      "origin": {
+        "country": "Vietnam",
+        "region": null,
+        "producer": "96B Cafe & Roastery"
+      },
+      "specification": {
+        "model": null,
+        "isbn": null,
+        "edition": null,
+        "language": null
+      },
+      "venue": {
+        "name": "96B Cafe & Roastery",
+        "address": "96B Phan Ngu, Tan Dinh, Ho Chi Minh City, Vietnam",
+        "lat": 10.790109,
+        "lng": 106.696778,
+        "mapsUrl": null,
+        "website": "https://www.96b.co/workshops"
+      },
+      "availability": {
+        "status": "confirmed_listing",
+        "checkedAt": "2026-12-24",
+        "travelDayConfirmed": false,
+        "note": "Confirm booking and holiday opening directly."
+      },
+      "hours": {
+        "regular": "08:00–18:00",
+        "holiday": null,
+        "checkedAt": "2026-12-24"
+      },
+      "price": {
+        "vndMin": 380000,
+        "vndMax": 660000,
+        "unit": "per person",
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": "2026-12-24"
+      },
+      "singaporeComparison": {
+        "status": "not_assessed",
+        "channelsChecked": [],
+        "checkedAt": null,
+        "note": "No exclusivity claimed.",
+        "sourceIds": []
+      },
+      "exclusivityClaim": null,
+      "evidenceStrength": "high",
+      "sourceIds": [
+        "v839-roastery-workshop-official"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "The roastery offers a 90-minute roast-your-own coffee workshop and a 45-minute Vietnamese coffee workshop covering phin, egg coffee and coconut coffee. Confirm a session in advance; ordinary café visits are also possible.",
+          "sourceIds": [
+            "v839-roastery-workshop-official"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://www.96b.co/workshops",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Confirm appointment; allow a relaxed visit."
+      ],
+      "cautions": [
+        "Availability unconfirmed."
+      ],
+      "highlightEligible": false,
+      "highlightReason": "No verified travel-day availability or exclusivity.",
+      "lastVerified": "2026-12-24",
+      "audioGuide": {
+        "language": "en",
+        "narration": "The roastery offers a 90-minute roast-your-own coffee workshop and a 45-minute Vietnamese coffee workshop covering phin, egg coffee and coconut coffee. Confirm a session in advance; ordinary café visits are also possible.",
+        "estimatedDurationSec": 16,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "v839-roastery-workshop-official"
+        ]
+      }
+    },
+    "v839-hatvala-tasting": {
+      "title": "Discover Vietnamese tea traditions",
+      "localName": null,
+      "category": "tea",
+      "type": "experience",
+      "classification": "distinctive",
+      "whySpecial": "The tea studio showcases Vietnamese-origin character teas. It offers scheduled tastings and a showroom for browsing and purchasing tea. Reserve in advance for a guided tasting.",
+      "origin": {
+        "country": "Vietnam",
+        "region": null,
+        "producer": "Hatvala Tea Studio"
+      },
+      "specification": {
+        "model": null,
+        "isbn": null,
+        "edition": null,
+        "language": null
+      },
+      "venue": {
+        "name": "Hatvala Tea Studio",
+        "address": "2A Le Van Duyet, Binh Thanh, Ho Chi Minh City, Vietnam",
+        "lat": 10.79412,
+        "lng": 106.69616,
+        "mapsUrl": null,
+        "website": "https://hatvala.com/our-hcmc-store/"
+      },
+      "availability": {
+        "status": "confirmed_listing",
+        "checkedAt": "2026-12-24",
+        "travelDayConfirmed": false,
+        "note": "Confirm booking and holiday opening directly."
+      },
+      "hours": {
+        "regular": "08:00–18:00",
+        "holiday": null,
+        "checkedAt": "2026-12-24"
+      },
+      "price": {
+        "vndMin": null,
+        "vndMax": null,
+        "unit": "per person",
+        "sgdEstimate": null,
+        "vndPerSgd": null,
+        "fxSourceId": null,
+        "checkedAt": "2026-12-24"
+      },
+      "singaporeComparison": {
+        "status": "not_assessed",
+        "channelsChecked": [],
+        "checkedAt": null,
+        "note": "No exclusivity claimed.",
+        "sourceIds": []
+      },
+      "exclusivityClaim": null,
+      "evidenceStrength": "high",
+      "sourceIds": [
+        "v839-hatvala-tasting-official"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "The tea studio showcases Vietnamese-origin character teas. It offers scheduled tastings and a showroom for browsing and purchasing tea. Reserve in advance for a guided tasting.",
+          "sourceIds": [
+            "v839-hatvala-tasting-official"
+          ]
+        }
+      ],
+      "image": {
+        "url": null,
+        "sourcePage": "https://hatvala.com/our-hcmc-store/",
+        "credit": null,
+        "rights": null
+      },
+      "practicalNotes": [
+        "Confirm appointment; allow a relaxed visit."
+      ],
+      "cautions": [
+        "Availability unconfirmed."
+      ],
+      "highlightEligible": false,
+      "highlightReason": "No verified travel-day availability or exclusivity.",
+      "lastVerified": "2026-12-24",
+      "audioGuide": {
+        "language": "en",
+        "narration": "The tea studio showcases Vietnamese-origin character teas. It offers scheduled tastings and a showroom for browsing and purchasing tea. Reserve in advance for a guided tasting.",
+        "estimatedDurationSec": 13,
+        "speechRate": 0.95,
+        "sourceIds": [
+          "v839-hatvala-tasting-official"
+        ]
+      }
     }
   },
   "sources": {
@@ -2157,6 +2407,24 @@
       "publishedAt": null,
       "accessedAt": "2026-12-13",
       "supports": "Christmas not public holiday; general holiday context, not venue schedule."
+    },
+    "v839-roastery-workshop-official": {
+      "url": "https://www.96b.co/workshops",
+      "title": "Vietnamese beans, roasting and phin",
+      "publisher": "96B official workshop menu",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-24",
+      "supports": "The roastery offers a 90-minute roast-your-own coffee workshop and a 45-minute Vietnamese coffee workshop covering phin, egg coffee and coconut coffee. Confirm a session in advance; ordinary café visits are also possible."
+    },
+    "v839-hatvala-tasting-official": {
+      "url": "https://hatvala.com/our-hcmc-store/",
+      "title": "Discover Vietnamese tea traditions",
+      "publisher": "Hatvala official tea studio",
+      "type": "official",
+      "publishedAt": null,
+      "accessedAt": "2026-12-24",
+      "supports": "The tea studio showcases Vietnamese-origin character teas. It offers scheduled tastings and a showroom for browsing and purchasing tea. Reserve in advance for a guided tasting."
     }
   },
   "audioGuideNote": "Narration derived from supplied research, not independently reverified."
