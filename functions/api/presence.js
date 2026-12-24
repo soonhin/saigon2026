@@ -12,17 +12,19 @@ function nickname(key){
 }
 // Verify signed membership using the public P-256 key only. The private
 // signing key is offline. No contact data or per-member verifiers here.
-const publicKey='MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpcEvA6fltyui2jOEChfMDOGMBCatVKWis9rRK20aghGN5iE6r36VD9/4aIzNM2Gc9dNS3T1GOSllYlATXlcl6g==';
+const publicKey='MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEdTcsMSv3d9tlXpphtx3j62lQ6ZowzACm1i20gCCn/F8f3rJRsIpbcNobMZZFtpXQYsmFY8Wm/J3j4uZJCfwCOQ==';
 async function signedMember(data){
- if(!['Dad','Mum','Girl','Boy'].includes(data.member)||typeof data.signature!=='string'||!/^[a-f0-9]{128}$/.test(data.signature))return null;
+ if(!['Dad','Mum','Girl','Boy'].includes(data.member)||typeof data.nonce!=='string'||!/^[a-f0-9]{32}$/.test(data.nonce)||typeof data.signature!=='string'||!/^[a-zA-Z0-9_-]{86}$/.test(data.signature))return null;
  const key=await crypto.subtle.importKey('spki',Uint8Array.from(atob(publicKey),c=>c.charCodeAt(0)),{name:'ECDSA',namedCurve:'P-256'},false,['verify']);
- const message=new TextEncoder().encode('our-saigon-family-v1|'+data.member);
- const signature=Uint8Array.from(data.signature.match(/../g),n=>parseInt(n,16));
+ const message=new TextEncoder().encode('our-saigon-invite-v2|'+data.member+'|'+data.nonce);
+ const signature=Uint8Array.from(atob(data.signature.replaceAll('-','+').replaceAll('_','/')),c=>c.charCodeAt(0));
  return await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},key,signature,message)?data.member:null;
 }
 const cookieName='__Host-sg-family';
 const duration=14*86400;
 const schema=[
+ 'CREATE TABLE IF NOT EXISTS presence_invite66 (nonce TEXT PRIMARY KEY,claim TEXT NOT NULL)',
+ 'CREATE TABLE IF NOT EXISTS presence_pin66 (page TEXT PRIMARY KEY,session TEXT NOT NULL,lat REAL,lng REAL,accuracy INTEGER,seen INTEGER NOT NULL)',
  'CREATE TABLE IF NOT EXISTS presence_links65 (session TEXT PRIMARY KEY,device TEXT NOT NULL,role TEXT NOT NULL,expires INTEGER NOT NULL)',
  'CREATE TABLE IF NOT EXISTS presence_info65 (device TEXT PRIMARY KEY,role TEXT,alias TEXT,platform TEXT,country TEXT,network TEXT,seen INTEGER NOT NULL)'
 ];
@@ -63,7 +65,7 @@ export async function onRequest({request,env}){
   let data;try{data=JSON.parse(raw)}catch(_){return reply({ok:false,error:'json'},400)}
   const {id,device,action,list}=data||{};
   if(device===undefined)return reply({ok:false,error:'refresh_required'},409);
-  if(!uuid(device)||!uuid(id)||!['link','unlink','beat','leave'].includes(action))return reply({ok:false,error:'invalid'},400);
+  if(!uuid(device)||!uuid(id)||!['link','unlink','beat','leave','pins','unshare'].includes(action))return reply({ok:false,error:'invalid'},400);
   await ensure(db);
   const now=Date.now(),cutoff=now-TTL;
   const token=(request.headers.get('Cookie')||'').split(/;\s*/).find(v=>v.startsWith(cookieName+'='))?.slice(cookieName.length+1);
@@ -71,15 +73,55 @@ export async function onRequest({request,env}){
   const q=(sql,...args)=>db.prepare(sql).bind(...args);
   if(action==='link'||action==='unlink'){
    if(!origin||site==='none')return reply({ok:false,error:'origin'},403);
-   const ops=[q('DELETE FROM presence_links65 WHERE session=? OR expires<=?',session,now),q('DELETE FROM presence_info65 WHERE device=?',device)];
-   let value='';
-   if(action==='link'){
-    const role=await signedMember(data);
-    if(!role)return reply({ok:false,error:'incorrect'},403);
-    value=Array.from(crypto.getRandomValues(new Uint8Array(32)),b=>b.toString(16).padStart(2,'0')).join('');
-    ops.push(q('INSERT INTO presence_links65(session,device,role,expires) VALUES (?,?,?,?)',await digest(value),device,role,now+duration*1000));
+   if(action==='unlink'){
+    await db.batch([q('DELETE FROM presence_pin66 WHERE session=?',session),
+     q('DELETE FROM presence_info65 WHERE device=? AND EXISTS(SELECT 1 FROM presence_links65 WHERE session=? AND device=?)',device,session,device),
+     q('DELETE FROM presence_links65 WHERE session=?',session)]);
+    return cookie('');
    }
-   await db.batch(ops);return cookie(value);
+   const role=await signedMember(data);
+   if(!role)return reply({ok:false,error:'incorrect'},403);
+   const value=Array.from(crypto.getRandomValues(new Uint8Array(32)),b=>b.toString(16).padStart(2,'0')).join('');
+   const claim=await digest(value);
+   // Claim and issue a cookie in a single batch. Replays cannot issue a session.
+   const out=await db.batch([
+    q('INSERT OR IGNORE INTO presence_invite66 (nonce,claim) SELECT ?,? WHERE NOT EXISTS (SELECT 1 FROM presence_links65 WHERE session=? AND expires>?)',data.nonce,claim,session,now),
+    q('INSERT INTO presence_links65 (session,device,role,expires) SELECT ?,?,?,? WHERE EXISTS (SELECT 1 FROM presence_invite66 WHERE nonce=? AND claim=?)',claim,device,role,now+duration*1000,data.nonce,claim),
+    q('SELECT role FROM presence_links65 WHERE session=?',claim)
+   ]);
+   if(!out[2].results.length)return reply({ok:false,error:'used'},409);
+   return cookie(value);
+  }
+  const pinCut=now-45000;
+  const cleanPins=q('DELETE FROM presence_pin66 WHERE seen BETWEEN ? AND ?',-pinCut,pinCut);
+  const readRole='SELECT role FROM presence_links65 WHERE session=? AND device=? AND expires>?';
+  if(action==='pins'||action==='unshare'){
+   if(!origin||!session)return reply({ok:false,error:'private'},403);
+   const ops=[cleanPins,q(readRole,session,device,now)];
+   if(data.fix||action==='unshare'){
+    if(!uuid(data.share))return reply({ok:false,error:'invalid'},400);
+    const pin=session+':'+data.share;
+    if(action==='unshare'){
+     // A short-lived closed marker prevents a delayed GPS update from restoring a stopped share.
+     ops.push(q('INSERT OR REPLACE INTO presence_pin66(page,session,seen) SELECT ?,?,? WHERE EXISTS ('+readRole+')',pin,session,-now,session,device,now));
+    }else{
+     const {lat,lng,accuracy}=data.fix;
+     if(![lat,lng,accuracy].every(Number.isFinite)||Math.abs(lat)>90||Math.abs(lng)>180||accuracy<0||accuracy>1000)return reply({ok:false,error:'fix'},400);
+     ops.push(q('INSERT INTO presence_pin66(page,session,lat,lng,accuracy,seen) SELECT ?,?,?,?,?,? WHERE EXISTS ('+readRole+') ON CONFLICT(page) DO UPDATE SET lat=excluded.lat,lng=excluded.lng,accuracy=excluded.accuracy,seen=excluded.seen WHERE presence_pin66.seen>0',
+      pin,session,+lat.toFixed(5),+lng.toFixed(5),Math.ceil(accuracy),now,session,device,now));
+    }
+   }
+   if(action==='pins')ops.push(q('SELECT l.role,m.alias,l.device,p.lat,p.lng,p.accuracy,p.seen FROM presence_pin66 p JOIN presence_links65 l ON l.session=p.session LEFT JOIN presence_info65 m ON m.device=l.device WHERE p.seen>? AND l.expires>? AND EXISTS ('+readRole+') ORDER BY p.seen DESC LIMIT 32',pinCut,now,session,device,now));
+   const out=await db.batch(ops);
+   if(!out[1].results.length)return reply({ok:false,error:'private'},403);
+   if(action==='unshare')return reply({ok:true});
+   const devices=new Set(),pins=[];
+   for(const row of out.at(-1).results){
+    if(devices.has(row.device))continue;
+    devices.add(row.device);
+    pins.push({role:row.role,alias:row.alias||'',self:device===row.device,lat:row.lat,lng:row.lng,accuracy:row.accuracy,age:Math.max(0,now-row.seen)});
+   }
+   return reply({ok:true,pins});
   }
   const key='v2:'+device+':'+id;
   const active=" FROM presence_sessions WHERE id LIKE 'v2:%' AND last_seen>?";
@@ -102,6 +144,7 @@ export async function onRequest({request,env}){
   ops.push(q('INSERT OR REPLACE INTO presence_info65 (device,role,alias,platform,country,network,seen) SELECT ?,('+auth+'),?,?,?,?,? WHERE EXISTS (SELECT 1 FROM presence_sessions WHERE id=? AND last_seen>?)',device,session,device,now,alias,client,country,masked,now,key,cutoff));
   ops.push(q('SELECT COUNT(DISTINCT substr(id,4,36)) AS count,('+auth+') AS viewer'+active,session,device,now,cutoff));
   if(list===true)ops.push(q('SELECT a.device,a.seen,m.role,m.alias,m.platform,m.country,m.network FROM (SELECT substr(id,4,36) AS device,MAX(last_seen) AS seen'+active+' GROUP BY device) a LEFT JOIN presence_info65 m ON a.device=m.device ORDER BY (a.device=?) DESC,a.device LIMIT ?',cutoff,device,LIMIT));
+  ops.push(cleanPins);
   const result=await db.batch(ops);
   const {viewer,count}=result[5].results[0];
   if(!Number.isSafeInteger(count)||count<1)return reply({ok:false,error:'unavailable'},503);
