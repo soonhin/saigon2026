@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "Saigon Family Navigator",
-  "release": "V8.16",
-  "updated": "2026-12-13",
+  "release": "V8.39",
+  "updated": "2026-12-24",
   "photoPolicy": "Render existing licensed photographs with credit; play videos on request using platform player; link external galleries/articles without copying images. Capture and publication dates distinct; no assumed rights. Publicly linked hotel images are remote references, not copied or rehosted; availability and usage rights are not certified. Remove on request.",
   "delivery": "Source-verified Commons image file redirects (non-local). Validate browser rendering; image binaries have not been mirrored to Cloudflare.",
   "stops": {
@@ -1714,6 +1714,66 @@
         "review": "Reference metadata only; full content and availability not independently qualified",
         "video": "mFdJdkFqYcE",
         "start": 83
+      }
+    ],
+    "new:fine": [
+      {
+        "id": "v839-new:fine",
+        "kind": "external",
+        "title": "Vietnamese fine arts in a historic mansion",
+        "source": "https://hello.hochiminhcity.gov.vn/en/discover/bao-tang-my-thuat-tp-hcm",
+        "publisher": "Ho Chi Minh City tourism",
+        "description": "Source guide and venue imagery where available; open the original page.",
+        "license": "External link only; no image copied",
+        "review": "Source-linked, not individually photo-verified"
+      }
+    ],
+    "new:opera": [
+      {
+        "id": "v839-new:opera",
+        "kind": "external",
+        "title": "A colonial theatre with a changing civic role",
+        "source": "https://hello.hochiminhcity.gov.vn/en/discover/nha-hat-lon-thanh-pho",
+        "publisher": "Ho Chi Minh City tourism",
+        "description": "Source guide and venue imagery where available; open the original page.",
+        "license": "External link only; no image copied",
+        "review": "Source-linked, not individually photo-verified"
+      }
+    ],
+    "new:jade": [
+      {
+        "id": "v839-new:jade",
+        "kind": "external",
+        "title": "Chinese-Vietnamese religious heritage",
+        "source": "https://hello.hochiminhcity.gov.vn/en/discover/chua-ngoc-hoang",
+        "publisher": "Ho Chi Minh City tourism",
+        "description": "Source guide and venue imagery where available; open the original page.",
+        "license": "External link only; no image copied",
+        "review": "Source-linked, not individually photo-verified"
+      }
+    ],
+    "new:roast": [
+      {
+        "id": "v839-new:roast",
+        "kind": "external",
+        "title": "Vietnamese beans, roasting and phin",
+        "source": "https://www.96b.co/workshops",
+        "publisher": "96B official workshop menu",
+        "description": "Source guide and venue imagery where available; open the original page.",
+        "license": "External link only; no image copied",
+        "review": "Source-linked, not individually photo-verified"
+      }
+    ],
+    "new:tea": [
+      {
+        "id": "v839-new:tea",
+        "kind": "external",
+        "title": "Discover Vietnamese tea traditions",
+        "source": "https://hatvala.com/our-hcmc-store/",
+        "publisher": "Hatvala official tea studio",
+        "description": "Source guide and venue imagery where available; open the original page.",
+        "license": "External link only; no image copied",
+        "review": "Source-linked, not individually photo-verified"
       }
     ]
   },
