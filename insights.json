@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-13",
+  "reviewed": "2026-12-24",
   "stops": {
     "1:0": [
       {
@@ -116,6 +116,56 @@
         "source": "ASCE engineering proceedings",
         "url": "https://ascelibrary.org/doi/10.1061/9780784482780.001",
         "interpretation": ""
+      }
+    ],
+    "new:fine": [
+      {
+        "category": "Art & architecture",
+        "title": "Vietnamese fine arts in a historic mansion",
+        "body": "Explore Vietnamese lacquer, silk painting and sculpture in a mansion that blends European and Asian architecture. Take time to examine a few works rather than rushing through every gallery.",
+        "source": "Ho Chi Minh City tourism",
+        "url": "https://hello.hochiminhcity.gov.vn/en/discover/bao-tang-my-thuat-tp-hcm",
+        "interpretation": "Consider how art expresses identity and historical change."
+      }
+    ],
+    "new:opera": [
+      {
+        "category": "History & architecture",
+        "title": "A colonial theatre with a changing civic role",
+        "body": "The theatre opened in 1900 and remains a prominent landmark of the central streetscape. Its building has served different cultural and civic roles over time. Exterior viewing is sufficient when passing.",
+        "source": "Ho Chi Minh City tourism",
+        "url": "https://hello.hochiminhcity.gov.vn/en/discover/nha-hat-lon-thanh-pho",
+        "interpretation": ""
+      }
+    ],
+    "new:jade": [
+      {
+        "category": "Culture & religion",
+        "title": "Chinese-Vietnamese religious heritage",
+        "body": "The early twentieth-century temple reflects Cantonese heritage and houses Taoist and Buddhist figures. Visit respectfully and allow worshippers space.",
+        "source": "Ho Chi Minh City tourism",
+        "url": "https://hello.hochiminhcity.gov.vn/en/discover/chua-ngoc-hoang",
+        "interpretation": "Consider the coexistence of religious traditions within one city."
+      }
+    ],
+    "new:roast": [
+      {
+        "category": "Coffee & craftsmanship",
+        "title": "Vietnamese beans, roasting and phin",
+        "body": "The roastery offers a 90-minute roast-your-own coffee workshop and a 45-minute Vietnamese coffee workshop covering phin, egg coffee and coconut coffee. Confirm a session in advance; ordinary café visits are also possible.",
+        "source": "96B official workshop menu",
+        "url": "https://www.96b.co/workshops",
+        "interpretation": "Compare how green bean origin, roast and brewing process influence taste."
+      }
+    ],
+    "new:tea": [
+      {
+        "category": "Tea & culture",
+        "title": "Discover Vietnamese tea traditions",
+        "body": "The tea studio showcases Vietnamese-origin character teas. It offers scheduled tastings and a showroom for browsing and purchasing tea. Reserve in advance for a guided tasting.",
+        "source": "Hatvala official tea studio",
+        "url": "https://hatvala.com/our-hcmc-store/",
+        "interpretation": "Compare leaf origin, processing and infusion techniques."
       }
     ]
   }
