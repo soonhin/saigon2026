@@ -509,7 +509,75 @@ header .version-label{background:#ffffff25;border-radius:6px;padding:3px 8px;fon
 @media(max-width:380px){.slow{margin-inline:8px}.slow h2{font-size:18px}.slow select{min-width:90px}.slow-head{gap:5px}}
 .meal-item{flex:1 1 155px;min-width:0}.meal-item p{margin:3px 0 8px}
 
-</style></head><body><div class="app"><header><div class="header-title"><h1><img class="family-brand" src="./favicon.svg" alt="">Our Saigon</h1><div class="header-status"><div class="presence-version"><button type="button" id="livePresence" class="live-presence" aria-label="Online viewer count unavailable" title="Connected browser sessions"><span class="presence-dot" aria-hidden="true"></span><span id="presenceCount">–</span></button><span class="version-label" aria-label="Our Saigon version V8.40 R6 candidate">V8.40 R6</span></div><span id="todayLabel" class="today-label"></span></div></div><div class="header-bottom"><small>25 Dec – 1 Jan · 2026/27</small><button id="themeToggle" class="theme-toggle" type="button" aria-label="Change appearance" title="Change appearance"><svg id="themeSun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg><svg id="themeMoon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 15.4A9 9 0 0 1 8.6 3.5a9 9 0 1 0 11.9 11.9Z"/></svg></button><button id="themeAuto" type="button" class="theme-auto" title="Follow device appearance" aria-label="Follow device appearance">Auto</button></div></header><section class="quest-hero" id="questHero" aria-label="Play your adventure">
+/* These radii use the same build-time scaling as the quest board. */
+.slow details[open] summary span:last-child{transform:none}
+.slow #slowGuide[open]>summary>span:last-child,.slow #timeGuide[open]>summary>.time-toggle,.slow #timeOther[open]>summary>span:last-child{transform:rotate(45deg)}
+#timeGuide{--lagoon:#125d58;--foam:#e3f6f0;--line:#c6e5dc;margin-top:12px;min-width:0}
+#timeGuide>summary{display:grid;grid-template-columns:minmax(0,1fr) auto 23px;align-items:center;gap:4px 9px;color:var(--lagoon);background:var(--foam);margin:0;padding:12px 14px;line-height:1.25}
+#timeGuide .time-top{display:flex;align-items:center;gap:7px;min-width:0}
+.time-top svg{flex-shrink:0}
+#timePulse{display:flex;align-items:center}
+.time-preview{grid-column:1/3;display:flex;flex-wrap:wrap;gap:1px 10px;font:400 14px/1.4 var(--quest-body);overflow-wrap:anywhere}
+.time-preview b{font-weight:700}
+.time-toggle{grid-area:1 / 3 / 3 / 4;justify-self:center;font-size:21px;transition:transform .16s ease}
+.timing-tag{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;white-space:nowrap;border-radius:8px;line-height:1.4;font:700 13px/1.35 var(--quest-body);background:#e7eff8;color:#3c546e}
+.timing-tag.band-1{background:#d4f3e6;color:#18583e}
+.timing-tag.band-2{background:#fff0c6;color:#76500c}
+.timing-tag.band-3{background:#ffdfd8;color:#8d3428}
+.timing-bars{display:flex;gap:2px;align-items:flex-end;height:12px}
+.timing-bars i{display:block;background:currentColor;border-radius:1.5px;height:5px;width:3px;opacity:.24}
+.timing-bars i:nth-child(2){height:8px}.timing-bars i:nth-child(3){height:11px}.timing-bars .on{opacity:1}
+.time-body{padding:0 13px 12px}
+#timeGuide .time-note,.meal-item .meal-hours{font:600 13px/1.45 var(--quest-body);color:var(--nav-muted);margin:10px 0}
+.meal-item .meal-hours{color:inherit}
+#timeGuide #timeEvent{padding:10px 12px;border-radius:9px;background:#fff4dc;color:#714716;font-size:14px}
+.time-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:9px}
+.time-stop{padding:12px 13px;border:1px solid var(--line);border-radius:11px;min-width:0;background:var(--nav-surface);color:var(--nav-text)}
+.time-stop[aria-current]{box-shadow:inset 3px 0 var(--lagoon);background:var(--foam)}
+.time-row{display:flex;align-items:flex-start;justify-content:space-between;gap:6px 8px;flex-wrap:wrap}
+.time-row h3{flex:1 1 128px;font:600 17px/1.26 var(--quest-heading);color:inherit}
+.time-hour{color:var(--lagoon);margin:3px 0;font:700 15px/1.4 var(--quest-body);font-variant-numeric:tabular-nums}
+#timeGuide .time-stop p{color:var(--nav-muted);font:400 15px/1.45 var(--quest-body);margin:4px 0 0}
+#timeOther>summary{border-radius:9px;background:var(--nav-tile);color:var(--nav-text);border:1px solid var(--line);font-size:15px;margin:9px 0 0}
+#timeExtras{margin-top:9px}
+#slowGuide>summary{margin-top:2px}
+#timeGuide summary:focus-visible{outline-offset:-4px}
+:root[data-theme="dark"] #timeGuide{--lagoon:#a9ebd7;--foam:#203f42;--line:#406368}
+:root[data-theme="dark"] #timeGuide #timeEvent{background:#453c2b;color:#ffe2ad}
+:root[data-theme="dark"] #slowGuide>summary{background:#263f55;color:#cfeeff}
+@media(min-width:760px){.time-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.time-stop:only-child{grid-column:1/-1}.time-body{padding-inline:18px}}
+@media(max-width:365px){#timeGuide>summary{gap:5px;padding-inline:10px;grid-template-columns:minmax(0,1fr) auto 17px}.time-body{padding-inline:9px}#timeGuide .time-top{gap:4px;font-size:15px}.time-top svg{width:17px}.timing-tag{padding:4px 6px}.time-stop{padding:10px}}
+@media(prefers-reduced-motion:reduce){.time-toggle{transition:none}}
+
+@media(max-width:340px){.time-top svg{display:none}.time-row h3{flex-basis:115px}}
+
+/* Source radii are halved by the shared R6 build. */
+.quest-loop .visit-actions{grid-column:1/-1;display:flex;align-items:stretch;gap:8px;min-width:0}
+.quest-hero .visit-actions .quest-primary{flex:1 1 auto;min-width:0;width:auto;margin:0}
+.quest-hero .visit-actions .quest-undo{flex:0 1 auto;max-width:48%;min-height:48px;padding:8px 12px;border:2px solid #7bafc7;border-radius:10px;background:#f8fcff;color:#1d516a;font:600 15px/1.15 var(--quest-heading);box-shadow:0 3px 0 #98bdcf;overflow-wrap:anywhere}
+.quest-hero .visit-actions .quest-undo[hidden],.quest-loop #legCompare[hidden],.quest-loop #legCompare button[hidden]{display:none!important}
+.quest-hero .quest-loop .quest-feedback{grid-template-columns:minmax(0,1fr);min-height:24px}
+.quest-hero .quest-loop .fur-leg-info{padding:10px;gap:5px;min-width:0;background:#f3fafc}
+.quest-hero .fur-leg-info #furLeg{font:600 15px/1.3 var(--quest-heading)}
+#legCompare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:2px 0}
+#legCompare .leg-option{position:relative;display:grid;align-content:center;justify-items:center;min-width:0;width:100%;min-height:70px;gap:2px;padding:7px 3px;line-height:1.2;border-radius:9px;color:#234862;background:white;border:2px solid #c4dce7;box-shadow:0 2px 0 #b5ccda;cursor:pointer}
+#legCompare .leg-option[aria-pressed=true]{color:#125440;background:#ddf7ee;border-color:#33866d;box-shadow:0 2px 0 #33866d}
+#legCompare .leg-option[aria-pressed=true]::after{content:'✓';position:absolute;top:5px;right:7px;font-size:14px;font-weight:700}
+#legCompare .leg-type{font:600 15px/1.2 var(--quest-heading)}
+#legCompare .leg-duration{font:600 18px/1.17 var(--quest-heading)}
+#legCompare .leg-distance{font:700 14px/1.2 var(--quest-body)}
+#legCompare.car-only{grid-template-columns:minmax(0,1fr)}
+#legCompare.car-only .leg-option{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 10px;padding-inline:20px;min-height:50px}
+#legCompare button:focus-visible,.visit-actions button:focus-visible{outline:3px solid #835bb7;outline-offset:2px}
+#legCompare button:active,.visit-actions button:active{transform:scale(.98)}
+.quest-loop #furRouteEstimate{font:600 12px/1.35 var(--quest-body)}
+:root[data-theme="dark"] .quest-hero .quest-loop .fur-leg-info{background:#203d4e;color:#f1faff;border-color:#517281}
+:root[data-theme="dark"] .quest-loop .fur-leg-info :is(#furRouteEstimate,#furMapsTarget,#furGps){color:#c4e2eb}
+:root[data-theme="dark"] #legCompare .leg-option{background:#29495e;color:#eef9ff;border-color:#63859a;box-shadow:0 2px 0 #172e3c}
+:root[data-theme="dark"] #legCompare .leg-option[aria-pressed=true]{background:#205747;color:#edfff6;border-color:#83dfbc}
+@media(max-width:360px){.quest-hero .visit-actions .quest-undo{padding-inline:6px;font-size:14px}#legCompare .leg-duration{font-size:16px}#legCompare .leg-option[aria-pressed=true]::after{right:4px}}
+
+</style></head><body><div class="app"><header><div class="header-title"><h1><img class="family-brand" src="./favicon.svg" alt="">Our Saigon</h1><div class="header-status"><div class="presence-version"><button type="button" id="livePresence" class="live-presence" aria-label="Online viewer count unavailable" title="Connected browser sessions"><span class="presence-dot" aria-hidden="true"></span><span id="presenceCount">–</span></button><span class="version-label" aria-label="Our Saigon version V8.40 R6.2 candidate">V8.40 R6.2</span></div><span id="todayLabel" class="today-label"></span></div></div><div class="header-bottom"><small>25 Dec – 1 Jan · 2026/27</small><button id="themeToggle" class="theme-toggle" type="button" aria-label="Change appearance" title="Change appearance"><svg id="themeSun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg><svg id="themeMoon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 15.4A9 9 0 0 1 8.6 3.5a9 9 0 1 0 11.9 11.9Z"/></svg></button><button id="themeAuto" type="button" class="theme-auto" title="Follow device appearance" aria-label="Follow device appearance">Auto</button></div></header><section class="quest-hero" id="questHero" aria-label="Play your adventure">
  <div class="quest-mascot-slot">
   <div class="quest-mascot" id="questMascot" role="img" aria-label="Friendly explorer mascot with a yellow hat, red scarf and backpack">
     <span class="pack"></span><span class="body"></span><span class="arm"></span><span class="scarf"></span><span class="head"><span class="cheek"></span><span class="smile"></span></span><span class="hat"></span><span class="shoe"></span>
@@ -536,9 +604,9 @@ header .version-label{background:#ffffff25;border-radius:6px;padding:3px 8px;fon
     <span id="questNextState" class="quest-loop-state"></span>
    </button>
   </div>
-  <button id="questPrimary" type="button" class="quest-primary">★ Visited! Collect star</button>
-  <div class="quest-feedback"><div class="quest-feedback-message" aria-live="polite"><div class="quest-celebration" id="questCelebration" hidden></div><span id="questReadyHint">Choose when ready.</span></div><button id="questUndo" class="quest-undo" type="button" hidden>↶ Undo star</button></div>
-  <div class="fur-leg-info"><strong id="furLeg">Next leg</strong><span id="furMapsTarget"></span><span id="furRouteEstimate"></span><span id="furGps" hidden></span></div><div id="questRouteCaution" class="quest-loop-caution" role="status" hidden></div>
+  <div class="visit-actions"><button id="questPrimary" type="button" class="quest-primary">★ Mark visited</button><button id="questUndo" class="quest-undo" type="button" hidden>↶ Unmark visited</button></div>
+  <div class="quest-feedback"><div class="quest-feedback-message" aria-live="polite"><div class="quest-celebration" id="questCelebration" hidden></div><span id="questReadyHint">Choose when ready.</span></div></div>
+  <div class="fur-leg-info"><strong id="furLeg">Next leg</strong><span id="furMapsTarget"></span><div id="legCompare" role="group" aria-label="Travel mode for Directions" hidden><button id="quickwalk" class="leg-option" type="button" aria-pressed="false"><span class="leg-type">🚶 Walk</span><span id="walkTime" class="leg-duration"></span><span id="walkDistance" class="leg-distance"></span></button><button id="quickcar" class="leg-option" type="button" aria-pressed="false"><span class="leg-type">🚗 Car</span><span id="carTime" class="leg-duration"></span><span id="carDistance" class="leg-distance"></span></button></div><span id="furRouteEstimate"></span><span id="furGps" hidden></span></div><div id="questRouteCaution" class="quest-loop-caution" role="status" hidden></div>
   
   
   <div class="quest-shortcuts" aria-label="Quick travel tools">
@@ -554,7 +622,21 @@ header .version-label{background:#ffffff25;border-radius:6px;padding:3px 8px;fon
  <div class="slow-options" id="slowOptions" role="group" aria-label="Today's route choices" hidden></div>
  <div class="slow-rhythm" id="slowRhythm"></div>
  <div class="slow-actions"><button type="button" id="slowPace"></button><button type="button" id="slowToggle" hidden></button><button type="button" id="slowFinish" hidden>Finish today</button></div>
- <details id="slowGuide"><summary><span id="guideLabel">Food &amp; stories</span><span aria-hidden="true">＋</span></summary>
+  <details id="timeGuide">
+  <summary>
+   <span class="time-top"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>Hours &amp; crowds</span>
+   <span id="timePulse" role="group" aria-label="Estimated crowds"></span>
+   <span class="time-preview"><b><span id="timeContext"></span><span id="timeSpot"></span></b><span id="timeWindow"></span></span>
+   <span class="time-toggle" aria-hidden="true">＋</span>
+  </summary>
+  <div class="time-body">
+   <p class="time-note">Vietnam time · Usual hours and crowd estimates. No live counts. Check holiday changes.</p>
+   <p id="timeEvent" hidden></p>
+   <div id="timeList" class="time-grid"></div>
+   <details id="timeOther"><summary><span id="timeCount"></span><span aria-hidden="true">＋</span></summary><div id="timeExtras" class="time-grid"></div></details>
+  </div>
+ </details>
+<details id="slowGuide"><summary><span id="guideLabel">Food &amp; stories</span><span aria-hidden="true">＋</span></summary>
  <div class="slow-content">
    <div class="slow-pair"><div class="slow-meal"><h3 id="mealTitle">🍜 Local table</h3><p id="mealText"></p><div id="mealLinks"></div></div>
    <div class="slow-talk"><h3>💬 Around the table</h3><p id="slowQuestion"></p><p id="slowPause"></p></div></div>
@@ -767,9 +849,9 @@ async function weatherFor(di,p){const day=visitDates[di],cacheKey=`${di}:${Math.
  const out={value:`${Math.round(tmin)}–${Math.round(tmax)}°C`,detail:`${wxText(d.weather_code[index])}${Number.isFinite(rain)?` · rain chance up to ${rain}%`:''} · daily area forecast`};out.at=Date.now();wxCache.set(cacheKey,out);return out;
  }catch(e){return {value:'Forecast unavailable',detail:'Check again online near the visit; no fabricated forecast.'}}}
 let weatherGeneration=0;
-function renderVisitEssentials(){const el=document.getElementById('essentials');if(!el)return;const f=visitFacts[originKey(di,si)],p=here(),date=visitDates[di],token=++weatherGeneration;
- const hotel=/hotel/i.test(p.name)&&['0:0','7:0'].includes(originKey(di,si));const transport=airport(p);const publicSpace=['1:4','2:0','2:4','3:4','3:5','5:0'].includes(originKey(di,si));const safe=hotel?'<a href="https://kinhotel.com/en/kin/kin-hotel-ly-tu-trong-edition" target="_blank" rel="noopener noreferrer">Hotel website</a>':transport||publicSpace?'':f?`<a href="${f.url}" target="_blank" rel="noopener noreferrer">Official source</a>${f.booking?`<a href="${f.booking}" target="_blank" rel="noopener noreferrer">Official tickets</a>`:''}`:'<span>Tickets/hours not independently verified yet</span>';
- el.innerHTML=`<div class="ve-title"><span>🎟 Visit essentials</span><span style="font-size:11px;font-weight:500">${date}</span></div><div class="ve-grid"><div class="ve-cell"><div class="ve-label">${hotel?'Stay':transport?'Flight':publicSpace?'Access':'🎟 Admission'}</div><div class="ve-value">${htmlSafe(hotel?'25 Dec – 1 Jan':transport?(p.virtualAirport?'VJ816 · 17:20':'VJ815 · 12:10'):publicSpace?'Public area':f?.price||'Not verified')}</div><div class="ve-detail">${htmlSafe(hotel?'7 nights · booked itinerary':transport?(p.virtualAirport?'International arrival · T2 · confirm pickup':'International departure · T2 · confirm drop-off'):publicSpace?'Individual businesses may charge':f?.priceNote||'Check official venue.')}</div></div><div class="ve-cell"><div class="ve-label">${hotel?'Check-in / out':transport?(p.virtualAirport?'Hotel transfer':'Airport arrival'):publicSpace?'Access hours':'🕒 Opening hours'}</div><div class="ve-value">${htmlSafe(hotel?'Check booking':transport?(p.virtualAirport?'Car / Grab':'Allow extra time'):publicSpace?'Check local restrictions':f?.hours||'Not verified')}</div><div class="ve-detail">${htmlSafe(hotel?'Use confirmed reservation times':transport?(p.virtualAirport?'After immigration and baggage collection':'Follow airline check-in guidance'):publicSpace?'Business and event hours vary':f?.hoursNote||'Holiday hours may differ; confirm before departure.')}</div></div><div class="ve-cell"><div class="ve-label">🌦 Weather · planned date</div><div class="ve-value" id="wxValue">Checking…</div><div class="ve-detail" id="wxDetail">Local area weather; not venue-specific indoor conditions.</div></div></div><div class="ve-source">${safe}<a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener noreferrer">Weather: Open-Meteo</a><span>${f?htmlSafe(f.source):hotel?'Reservation details take precedence':transport?'Check airline updates':publicSpace?'Public area, not venue hours':'Unknown ≠ free or open'}</span></div>`;
+function renderVisitEssentials(){const el=document.getElementById('essentials');if(!el)return;const f=visitFacts[originKey(di,si)],p=here(),[,windowText,band,tip]=guideInfo(p),date=visitDates[di],token=++weatherGeneration;
+ const hotel=/hotel/i.test(p.name)&&['0:0','7:0'].includes(originKey(di,si));const transport=airport(p);const publicSpace=['1:4','2:0','2:4','3:4','3:5','5:0'].includes(originKey(di,si));const safe=hotel?'<a href="https://kinhotel.com/en/kin/kin-hotel-ly-tu-trong-edition" target="_blank" rel="noopener noreferrer">Hotel website</a>':transport||publicSpace?'':f?`<a href="${f.url}" target="_blank" rel="noopener noreferrer">Official source</a>${f.booking?`<a href="${f.booking}" target="_blank" rel="noopener noreferrer">Official tickets</a>`:''}`:'<span>Confirm access and holiday hours with the venue.</span>';
+ el.innerHTML=`<div class="ve-title"><span>🎟 Visit essentials</span><span style="font-size:11px;font-weight:500">${date}</span></div><div class="ve-grid"><div class="ve-cell"><div class="ve-label">${hotel?'Stay':transport?'Flight':publicSpace?'Access':'🎟 Admission'}</div><div class="ve-value">${htmlSafe(hotel?'25 Dec – 1 Jan':transport?(p.virtualAirport?'VJ816 · 17:20':'VJ815 · 12:10'):publicSpace?'Public area':f?.price||'Not verified')}</div><div class="ve-detail">${htmlSafe(hotel?'7 nights · booked itinerary':transport?(p.virtualAirport?'International arrival · T2 · confirm pickup':'International departure · T2 · confirm drop-off'):publicSpace?'Individual businesses may charge':f?.priceNote||'Check official venue.')}</div></div><div class="ve-cell"><div class="ve-label">${hotel?'Hotel notes':transport?(p.virtualAirport?'Hotel transfer':'Airport arrival'):publicSpace?'Access hours':'🕒 Opening hours'}</div><div class="ve-value">${htmlSafe(hotel?windowText:transport?(p.virtualAirport?'Car / Grab':'Allow extra time'):windowText)}</div><div class="ve-detail">${htmlSafe(hotel?tip:transport?tip:'Estimated crowds · '+['Varies','Quieter','Moderate','Busy'][band]+' · '+tip)}</div></div><div class="ve-cell"><div class="ve-label">🌦 Weather · planned date</div><div class="ve-value" id="wxValue">Checking…</div><div class="ve-detail" id="wxDetail">Local area weather; not venue-specific indoor conditions.</div></div></div><div class="ve-source">${safe}<a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener noreferrer">Weather: Open-Meteo</a><span>${f?htmlSafe(f.source):hotel?'Reservation details take precedence':transport?'Check airline updates':publicSpace?'Public area, not venue hours':'Unknown ≠ free or open'}</span></div>`;
  weatherFor(di,p).then(w=>{if(token!==weatherGeneration)return;const v=document.getElementById('wxValue'),d=document.getElementById('wxDetail');if(v){v.textContent=weatherSymbol(w.detail+' '+w.value)+' '+w.value;d.textContent=w.detail}})}
 const originalVisitRender=render;
 render=function(){originalVisitRender();renderVisitEssentials()};
@@ -994,7 +1076,7 @@ function refreshQuest(){
   badge.setAttribute('aria-hidden','true');
   b.setAttribute('aria-label',[p.name,i===si?'Selected stop':isNext?'Next stop':'',visited?(furPresentation==='navigator'?'Visited':'Star earned'):'',bypassed?'Bypassed in current plan':''].filter(Boolean).join(', '));
  });
- $('visited').textContent=virtualIndex(di,si)?'Transfer · not counted':done[key(di,si)]?(furPresentation==='navigator'?'↶ Undo visit':'↶ Undo star'):(furPresentation==='navigator'?'✓ Mark visited':'★ Mark visited');
+ $('visited').textContent=virtualIndex(di,si)?'Transfer · not counted':done[key(di,si)]?('↶ Unmark visited'):(furPresentation==='navigator'?'✓ Mark visited':'★ Mark visited');
  // Keep focus and user scroll intact during asynchronous weather / guide refreshes.
  const selected=di+':'+si;
  if(questLastSelected!==selected){
@@ -1030,7 +1112,7 @@ function questDisplayName(p,i){return p.virtualAirport?'Airport T2 · Arrival':p
 function refreshQuestLoop(){
  const x=questLoopModel(di,si),btn=$('questPrimary'),nextCard=$('questNextCard');
  $('questHereIcon').textContent=x.visited&&furPresentation==='adventure'?'★':placeClass(x.p)[0];$('questHereName').textContent=questDisplayName(x.p,si);
- $('questHereState').textContent=x.visited?(furPresentation==='navigator'?'✓ Visited':'★ Star earned'):x.eligible?(isBypassed(di,si)?'Extra stop':'Ready to explore'):'Transfer';
+ $('questHereState').textContent=x.visited?(furPresentation==='navigator'?'✓ Visited':'★ Visited'):x.eligible?(isBypassed(di,si)?'Extra stop':'Ready to explore'):'Transfer';
  if(x.target){
   $('questNextIcon').textContent=placeClass(x.target)[0];$('questNextName').textContent=questDisplayName(x.target,x.advance.i);
   $('questNextState').textContent=x.advance.d===di?'Tap to select':'Next day';
@@ -1038,9 +1120,9 @@ function refreshQuestLoop(){
  }else{$('questNextIcon').textContent='🏁';$('questNextName').textContent='End of journey';$('questNextState').textContent='No next stop';nextCard.disabled=true;nextCard.setAttribute('aria-label','End of journey')}
  $('questNextLabel').textContent=x.target?(x.advance.d===di?'NEXT →':'NEXT DAY →'):'FINISH';
  $('questUndo').hidden=!(x.eligible&&x.visited);btn.dataset.action=x.action;btn.disabled=x.action==='finish';
- btn.textContent=x.action==='collect'?(furPresentation==='navigator'?'✓ Mark visited':'★ Visited! Collect star'):x.action==='next'?(x.advance.d===di?'Next stop →':'Next day →'):'🏁 End of route';
+ btn.textContent=x.action==='collect'?(furPresentation==='navigator'?'✓ Mark visited':'★ Mark visited'):x.action==='next'?(x.advance.d===di?'Next stop →':'Next day →'):'🏁 End of route';
  btn.classList.toggle('quest-go',x.action==='next');
- $('questReadyHint').textContent=x.action==='collect'?'Tap when you have visited.':x.action==='next'?'Next when you are ready.':'Last stop reached.';
+ $('questReadyHint').textContent=x.action==='collect'?'Mark this stop to save your visit.':x.action==='next'?'Next when you are ready.':'Last stop reached.';
  $('questHint').hidden=!x.badge||furPresentation!=='adventure';
  $('questHint').textContent=x.badge?'🏅 Day badge earned!':'';
  if(x.advance&&x.advance.d!==di)$('questNextState').textContent=days[x.advance.d].date;
@@ -1052,7 +1134,7 @@ function refreshQuestLoop(){
  const original=$('nowWarning'),warning=!original.hidden?original.textContent:unresolved(x.p)||x.p.approx?'Ask an adult to confirm this location.':'';
  $('questRouteCaution').hidden=!warning;$('questRouteCaution').textContent=warning?'⚠ '+warning:'';
  refreshFurNav();
- $('furTitle').textContent=furPresentation==='navigator'?'Your itinerary':'Your adventure';$('questUndo').textContent=furPresentation==='navigator'?'↶ Undo visit':'↶ Undo star';const selected=di+':'+si;if(questLoopLastStop!==selected){questLoopLastStop=selected;clearTimeout(questRewardTimer);$('questCelebration').hidden=true;$('questParentReward').hidden=true;$('questReadyHint').hidden=false;$('questMascot').classList.remove('reward')}
+ $('furTitle').textContent=furPresentation==='navigator'?'Your itinerary':'Your adventure';$('questUndo').textContent='↶ Unmark visited';const selected=di+':'+si;if(questLoopLastStop!==selected){questLoopLastStop=selected;clearTimeout(questRewardTimer);$('questCelebration').hidden=true;$('questParentReward').hidden=true;$('questReadyHint').hidden=false;$('questMascot').classList.remove('reward')}
 }
 function runQuestPrimary(){
  const x=questLoopModel(di,si),now=Date.now();
@@ -1064,7 +1146,7 @@ function showQuestParentDetails(){
 }
 function initQuestLoop(){
  $('questPrimary').addEventListener('click',runQuestPrimary);
- $('questUndo').addEventListener('click',()=>{const x=questLoopModel(di,si);if(x.eligible&&x.visited)visit()});
+ $('questUndo').addEventListener('click',()=>{const x=questLoopModel(di,si);if(x.eligible&&x.visited){visit();$('questPrimary').focus({preventScroll:true})}});
  $('questNextCard').addEventListener('click',()=>{
   const now=Date.now();if(now-questLastTap<300)return;
   if(questLoopModel(di,si).advance){questLastTap=now;next()}
@@ -1075,6 +1157,66 @@ function initQuestLoop(){
  $('questBack').addEventListener('click',()=>{$('questParentDetails').open=false;$('questHero').scrollIntoView({block:'start',behavior:'auto'});$('questDetails').focus({preventScroll:true})});
  $('discoveryJump').addEventListener('click',()=>$('questParentDetails').open=true);
  // The core controls remain intact. Parent details open without changing route state.
+}
+
+// A read-only view of the active leg. Shared cache and directions carry the
+// exact same endpoints and transport as the full Travel tools panel.
+function pinEstimate(c,id){
+ if(!c?.a||!c.b||c.blocked||c.live||['4:0','4:1'].includes(c.b.origin)||['4:0','4:1'].includes(c.a.origin))return null;
+ const direct=distanceBetween(c.a,c.b);
+ if(!Number.isFinite(direct)||direct<35||direct>10000)return null;
+ // Approximate urban detours and speed bands solely for rough planning.
+ // Never put these figures into the route cache, map or Google route fields.
+ const walk=id==='walk',step=direct<700?50:100;
+ const meters=Math.max(step,Math.round(direct*(walk?1.25:1.5)/step)*step);
+ const low=Math.max(walk?1:3,Math.round(meters*0.06/(walk?5:22)));
+ const high=Math.max(low+2,Math.ceil(meters*0.06/(walk?3.5:10)));
+ return {distance:'≈ '+routeText(meters),duration:low+'–'+high+' min'};
+}
+function renderLegCompare(x){
+ const c=x.c,board=$('legCompare'),hint=$('furRouteEstimate');
+ const visible=x.kind==='route'&&!!c?.a&&!c.blocked;
+ board.hidden=!visible;
+ const rideOnly=!!c&&(c.airport||needsRide(c));
+ const sources=new Set();
+ for(const id of ['walk','car']){
+  const button=$('quick'+id),name=id==='walk'?'Walk':'Car',amount=$(id+'Distance'),time=$(id+'Time');
+  const enable=visible&&(!rideOnly||id==='car');
+  button.hidden=!enable;button.disabled=!enable;
+  button.setAttribute('aria-pressed',String(enable&&id===routeTransport));
+  amount.textContent='';time.textContent='';button.removeAttribute('aria-label');
+  if(!enable)continue;
+  const r=validRouteEstimate(c,id);
+  if(r&&Number.isFinite(r.meters)&&Number.isFinite(r.ms)){
+   amount.textContent=routeText(r.meters);time.textContent=routeDuration(r.ms);sources.add('google');
+  }else{
+   const rough=pinEstimate(c,id);
+   if(rough){
+    amount.textContent=rough.distance;time.textContent=rough.duration;sources.add('pins');
+   }else{
+    const pending=/Calculating|Waiting for map/i.test($(id+'status').textContent);
+    amount.textContent=pending?'Calculating…':'See Maps';
+   }
+  }
+  button.setAttribute('aria-label',[name,amount.textContent,time.textContent,'to '+c.b.name].filter(Boolean).join(', '));
+ }
+ if(!visible)return;
+ board.classList.toggle('car-only',rideOnly);
+ let legend=sources.has('google')?'Google route estimates':'';
+ if(sources.has('pins'))legend+=(legend?' · ':'')+'≈ Rough estimate from pins';
+ if(legend)legend+=' · Excludes traffic and pickup';
+ else legend='Choose a mode and open Directions for the route.';
+ hint.textContent=(c.live?'GPS route · ':'')+legend;
+}
+function initLegCompare(){
+ for(const id of ['walk','car']){
+  $('quick'+id).addEventListener('click',()=>{
+   const c=currentRoute();
+   if(!c?.a||c.blocked||!activeModes(c).includes(id))return;
+   selectTransport(id);
+   refreshFurNav();
+  });
+ }
 }
 
 /* R4: exact Maps target, active-plan progress, shared presentation, complete recovery. */
@@ -1103,6 +1245,7 @@ function refreshFurNav(){
  if(x.c?.live&&!x.c.a&&!x.c.blocked)$('furRouteEstimate').textContent='GPS · '+(x.c.airport||routeTransport==='car'?'Car':'Walk')+' · No recent fix';
  if(!q&&di<days.length-1)$('furLeg').textContent='Last stop today';
  if(!q&&x.kind==='find'&&!allTrip)$('furRouteEstimate').textContent='';
+ renderLegCompare(x);
  const gps=$('furGps');gps.hidden=mode!=='live';gps.textContent=mode==='live'?$('gpsStatus').textContent||'GPS awaiting fix':'';
  if(x.c?.provisional&&!x.c.blocked&&$('questRouteCaution').hidden){$('questRouteCaution').hidden=false;$('questRouteCaution').textContent='⚠ Provisional pin or entrance — verify before routing.'}
  $('furStorageStatus').hidden=!furStorageWarning&&!furLegacyPlan;
@@ -1165,6 +1308,7 @@ function furSanitizeVisited(record){
  for(const d of [...ORIGINAL_DAYS,...days])for(const p of d.points){if(Object.prototype.hasOwnProperty.call(record,p.id)){if(record[p.id]===true)safe[p.id]=true}else if(p.origin&&Object.prototype.hasOwnProperty.call(record,p.origin)&&record[p.origin]===true)safe[p.id]=true}return safe;
 }
 function initFur(){
+ initLegCompare();
  setFurPresentation(furPresentation,false);
  try{const saved=localStorage.getItem('saigon_map_view_v840');setQuestMapLive(!!window.SAIGON_MAPS_API_KEY&&(saved==='real'||(!saved&&furPresentation==='navigator')),false)}catch(e){}
  $('furMode').addEventListener('click',()=>{setFurPresentation(furPresentation==='adventure'?'navigator':'adventure');render()});
@@ -1177,6 +1321,101 @@ function initFur(){
 
 initQuestMap();
 initQuestLoop();
+// Opening windows are local to Saigon. Crowd bands are editorial estimates
+// for the intended visit, never telemetry. Keys follow original stops across edits.
+const visitWindows={
+ arrival:['T2 arrivals','Landing 17:20',0,'Allow time for bags and immigration. Agree on the pickup point before leaving arrivals.'],
+ '0:0':['KiN Hotel','Check your booking',0,'Ask reception about check-in and breakfast. Keep dinner close if traffic is heavy.'],
+ '1:0':['Independence Palace','07:00–18:00',2,'Use the main gate at 09:00, before more groups arrive. Check for special closures.'],
+ '1:2':['Notre-Dame Cathedral','Exterior only',2,'Look from the square as you pass. Allow space for worshippers and construction barriers.'],
+ '1:1':['Central Post Office','07:00–18:00 Sat',3,'Tour groups gather at the entrance. Try a side aisle or browse Book Street while they pass.'],
+ '1:3':['Book Street','Around 08:00–21:00',2,'Browse before lunch. Individual bookshops and cafés set their own hours.'],
+ '3:4':['Đồng Khởi','Public street',2,'Keep to the quieter end if the festival spills into the street. Shop hours vary.'],
+ 'new:opera':['Opera House','Exterior only',2,'See the façade in passing. Check showtimes for indoor access.'],
+ '3:3':['City Hall','Exterior only',2,'View from the square. Event barriers may limit access.'],
+ '1:4':['Nguyễn Huệ','Public promenade',3,'Earlier in the afternoon is easier. Leave room to walk back via a side street.'],
+ '1:5':['Café Apartment','08:00–23:30 · Good Days',3,'Try hot egg coffee (cà phê trứng nóng) at Good Days on floor 8, 42 Nguyễn Huệ. Aim for around 16:00. Skip the balcony queue for an indoor table.'],
+ '2:4':['Japan Town','Hours vary by shop',3,'Small lanes fill at dinner. Take a short look before the evening rush.'],
+ '3:2':['City Museum','08:00–17:00',2,'If you have time, check the galleries first. The stairs are a popular photo spot.'],
+ 'new:fine':['Fine Arts Museum','08:00–17:00',2,'10:00–12:00 suits a slow visit. If the stairs are busy with photos, start in a side gallery.'],
+ '2:1':['Phở Museum','09:00–21:00',0,'Check the next tour slot. If there is a wait, enjoy a bowl nearby instead.'],
+ '2:0':['Phạm Ngũ Lão','Public streets',2,'Cafés set their own hours. Try a daytime stroll before the evening rush.'],
+ '3:5':['Bùi Viện','Public street',3,'Expect noise and crowds after dark. Easy to leave out for a quiet evening.'],
+ '3:0':['War Remnants Museum','07:30–17:30',2,'Last admission at 17:00. Start at 09:00 and switch galleries if a group arrives.'],
+ '3:1':['Tân Định Church','Exterior only',2,'Look from the pavement. Avoid the church entrance during services.'],
+ 'new:roast':['96B Café & Roastery','08:00–18:00',0,'Request 13:00 for four. The 45-minute class covers phin, egg and coconut coffee. Workshops start by arrangement between 10:00 and 15:00.'],
+ 'new:jade':['Jade Emperor Pagoda','Around 07:00–18:00',2,'Try mid-afternoon. Wait for a quiet moment to enter and leave the altar area clear.'],
+ '4:0':['Củ Chi Tunnels','07:00–17:00',2,'Choose an early pickup to get ahead of tour buses. Confirm Bến Đình or Bến Dược with the guide.'],
+ '4:1':['Mekong Delta','Tour schedule',0,'Confirm the pier, boat and return time before choosing a full day.'],
+ '5:0':['Chợ Lớn','Hours vary by shop',2,'Morning trading brings deliveries and scooters. Pause in a side street when you need a break.'],
+ '5:1':['Bình Tây Market','Around 06:00–18:00',3,'At 09:00, expect wholesale traffic. Explore the outer stalls first if the aisles are tight.'],
+ '5:2':['Cha Tam Church','Check parish access',0,'Services take priority. If the church is in use, enjoy the courtyard if open.'],
+ '5:3':['Tuệ Thành Assembly Hall','Daytime · hours vary',1,'Aim for 10:30, before a possible 11:30–13:00 pause. Give worshippers space.'],
+ 'new:tea':['Hatvala Tea Studio','08:00–18:00 · shop',1,'Request a guided tasting for four at 15:30 in advance. The upstairs studio has a separate schedule.'],
+ '6:0':['Bến Thành Market','Most stalls 07:00–18:00',2,'Try 08:30–09:30. More shops open as the morning goes on. Food stalls start earlier.'],
+ '6:1':['Saigon Square','Around 09:00–21:00',2,'Late morning is easier than the evening rush. Holiday hours may change.'],
+ '6:2':['Takashimaya','09:30–21:30 Thu',2,'Try before lunch. Check holiday hours if shopping later.'],
+ '6:3':['Landmark 81 SkyView','Check timed entry',3,'Choose daylight over the sunset queue. Confirm the holiday ticket slot before taking a car.'],
+ '6:4':['Waterbus · Bạch Đằng','Check sailings',3,'Confirm both trips before leaving. Travel by daylight and allow time to board.'],
+ '7:0':['KiN Hotel','Breakfast 06:30–10:30',0,'Confirm holiday breakfast at reception. Eat at 07:00, check out at 08:00 and aim to leave by 08:15.'],
+ '7:1':['T2 departures','Flight 12:10',0,'Aim to arrive by 09:00–09:15. Allow for holiday queues and verify the terminal with your airline.']
+};
+const mealWindows={
+ pho:'06:00–03:00 next day · Try before the breakfast rush or after dinner.',
+ rice:'About 09:00–21:30 · Expect a lunch queue.',
+ bep:'10:30–22:30 · Try before noon or after 13:30.',
+ pancake:'10:00–13:50 and 16:00–20:50 · Aim for 11:15 before the lunch rush.',
+ dimsum:'06:30–22:30 · Allow for a wait at lunch.'
+};
+const dayEvents={
+ 0:'HOZO festival this evening. Allow extra time into the centre and eat near KiN.',
+ 1:'HOZO festival on Lê Lợi and Nguyễn Huệ. Try egg coffee before the evening crowds.',
+ 6:'New Year’s Eve on Nguyễn Huệ. Browse the market early and keep the evening free.'
+};
+function guideInfo(p){
+ if(p.rest)return ['KiN · Hotel break','Time to rest',1,'Take a break before the next outing.'];
+ if(p.virtualHotel)return ['KiN Hotel','Hotel transfer',0,'Allow extra time in city traffic.'];
+ return visitWindows[p.virtualAirport?'arrival':p.origin]||[p.name,'Check local hours',0,'Check with the venue before leaving.'];
+}
+function crowdMark(level){
+ const tag=slowEl('span',['Varies','Quieter','Moderate','Often busy'][level],'timing-tag band-'+level);
+ if(level){
+  const bars=slowEl('i','','timing-bars');bars.setAttribute('aria-hidden','true');
+  for(let i=1;i<=3;i++)bars.append(slowEl('i','',i<=level?'on':''));
+  tag.prepend(bars);
+ }
+ return tag;
+}
+function renderTiming(){
+ const p=here(),group=days[di].points;
+ const entries=group.map((x,i)=>({p:x,off:isBypassed(di,i)}));
+ if(di===0&&startIndex(di)===-1)entries.unshift({p:arrivalPoint(),off:false});
+ // At a virtual hotel, preview the next actual visit, not a duplicate hotel record.
+ const focus=(p.virtualHotel&&!p.rest&&si<0?entries.find(x=>!x.off)?.p:null)||p;
+ const [name,hours,level]=guideInfo(focus);
+ $('timeContext').textContent=focus!==p?'Next · ':entries.some(x=>x.off&&x.p.id===focus.id)?'Off route · ':'';
+ $('timeSpot').textContent=name;
+ $('timeWindow').textContent=hours;
+ $('timePulse').replaceChildren(crowdMark(level));
+ $('timeEvent').hidden=!dayEvents[di];$('timeEvent').textContent=dayEvents[di]||'';
+ $('timeList').replaceChildren();$('timeExtras').replaceChildren();
+ let other=0;
+ for(const {p:point,off} of entries){
+  const [title,window,band,hint]=guideInfo(point);
+  const card=slowEl('article','','time-stop');
+  const head=slowEl('div','','time-row');
+  head.append(slowEl('h3',title),crowdMark(band));
+  card.append(head,slowEl('div',window,'time-hour'),slowEl('p',hint));
+  if(point.id===focus.id)card.setAttribute('aria-current','true');
+  if(off)other++;
+  $(off?'timeExtras':'timeList').append(card);
+ }
+ $('timeOther').hidden=!other;$('timeCount').textContent='Off route · '+other;
+ if(!other||renderTiming.day!==di)$('timeOther').open=false;
+ if(entries.some(x=>x.off&&x.p.id===focus.id))$('timeOther').open=true;
+ renderTiming.day=di;
+}
+
 // Suggested timing is independent of live travel times and booking status.
 const meals={
  pho:['Phở Việt Nam','14 Phạm Hồng Thái','Southern-style phở'],
@@ -1187,12 +1426,12 @@ const meals={
 };
 const slowDays=[
  ['Welcome to Saigon','17:20 landing · Confirm pickup at international arrivals. Ride to KiN, check in and have dinner nearby.','First bowl of phở','If you arrive late, pick the closest open kitchen.',['pho'],'Which sound, smell or street scene tells you we’re somewhere new?','A short neighbourhood stroll is plenty. Get some sleep.'],
- ['Palace to Book Street','09:00 Palace · Post Office and books before lunch. Enjoy Nguyễn Huệ and a café late in the afternoon.','Broken rice on Lý Tự Trọng','Pause for lunch on the way back from Book Street.',['rice'],'Which part of Saigon would you put on a postcard?','Give yourselves 14:00–16:00 off. Spend longer at Book Street if you like.'],
+ ['Palace to Book Street','09:00 Palace · Post Office and books before lunch. Try egg coffee at Good Days, floor 8 of Café Apartment, before the HOZO evening crowds.','Broken rice on Lý Tự Trọng','Pause for lunch on the way back from Book Street.',['rice'],'Which part of Saigon would you put on a postcard?','Give yourselves 14:00–16:00 off. Spend longer at Book Street if you like.'],
  ['Art & neighbourhood food','A late breakfast, then 10:00–12:00 at Fine Arts. Make lunch the last plan of the day.','A meal to share','Try phở for breakfast. After the museum, head towards Bến Thành for lunch.',['pho','bep'],'Pick a painting each. What would you show someone who has never been to Vietnam?','Free afternoon for a café, a nap or separate outings. No photo detour needed.'],
- ['History & coffee craft','09:00 War Remnants Museum · 11:15 lunch · Ask for 13:00 at 96B. The pagoda can wait until you feel like it.','A Tân Định lunch','Go before the lunch break. If the queue is long, protect your workshop time.',['pancake'],'How can a smell bring back a memory of a place?','After the museum, take a quiet break together. A café visit is fine without a class.'],
+ ['History & coffee craft','09:00 War Remnants Museum · 11:15 lunch · Ask for 13:00 at 96B. The pagoda can wait until you feel like it.','A Tân Định lunch','Try Bánh Xèo 46A before the lunch break. If the queue is long, protect your workshop time.',['pancake'],'How can a smell bring back a memory of a place?','After the museum, take a quiet break together. A café visit is fine without a class.'],
  ['Củ Chi with a guide','Morning excursion · Confirm pickup and the exact site. Leave the afternoon free after returning.','An easy meal after the tour','Try a local dish with your guide. If you prefer a late meal near KiN, try broken rice.',['rice'],'What detail about everyday life stayed with you after hearing the guide?','Choose your own level of participation. Skip the shooting range. No evening commitments.'],
  ['Chợ Lớn & Vietnamese tea','09:00 Bình Tây Market · Explore the assembly hall, then lunch. Head back to KiN before an afternoon tea visit.','Chinese-Vietnamese flavours','Try roast meats, pulled noodles or chè Hoa in Chợ Lớn. For a seated meal, consider a short ride to dim sum.',['dimsum'],'What feels familiar from Singapore’s Chinese communities? What has taken a different path?','Enjoy quiet time at KiN. Take a Grab to Hatvala only if it suits everyone.'],
- ['A favourite last day','Bến Thành in the morning. Pick a favourite lunch, have a free afternoon and pack before an early dinner.','One more taste','Let each person nominate one dish from the week. Choose one place, then linger.',['bep','pho'],'If we could bring just one family tradition home from this trip, what would it be?','Keep the evening flexible. Avoid relying on a late ride through the New Year crowds.'],
+ ['A favourite last day','Bến Thành in the morning. Pick a favourite lunch, have a free afternoon and pack before an early dinner.','One more taste','Let each person nominate one dish from the week. Choose one place, then linger.',['bep','pho'],'If we could bring just one family tradition home from this trip, what would it be?','The Nguyễn Huệ countdown draws crowds. Avoid relying on a late ride.'],
  ['Homeward bound','07:00 breakfast · 08:00 checkout · Aim to leave KiN by 08:15 for VJ815 at 12:10. Check the flight and terminal again.','Breakfast at the hotel','Keep breakfast simple. Check passports, luggage and chargers before leaving.',[],'Which moment from this week would you happily repeat?','Aim to reach international departures around 09:00–09:15. These are planning targets in Vietnam time.']
 ];
 const questions={
@@ -1284,13 +1523,15 @@ function renderSlow(){
  let text=rhythm;
  if(di===4&&slow.combo)text=slowDayNote(di);
  if(di===6&&slow.outing!=='free')text='Morning market · '+slowDayNote(di);
+ if(di===6)text+=' Expect countdown crowds near Nguyễn Huệ.';
  if(di===5&&!breakOn)text='Bình Tây Market and the assembly hall. Enjoy lunch and keep the afternoon flexible.';
  if(di===5&&breakOn)text='09:00 Bình Tây Market · Assembly hall and lunch. Allow 60–120 min at KiN before a Grab to Hatvala.';
- if(di===1&&breakOn)text+=' Hotel break before the afternoon walk.';
+ if(di===1&&breakOn)text=text.replace('Try egg coffee','Rest at KiN, then try egg coffee');
  if((workingPlanLoaded&&JSON.stringify(days[di].points.map(x=>x.id))!==JSON.stringify(ORIGINAL_DAYS[di].points.map(x=>x.id)))||days[di].points.some(x=>skippedStops.has(x.id)))text='Day idea · '+text;
  const booked=bookingKeys();
  if(di===4&&slow.combo&&booked.includes('tour'))text='Combined full day · Check tour pickup, both sites and pier. Leave the evening free.';
  $('slowRhythm').textContent=text;
+ renderTiming();
  panel.replaceChildren();
  const has=k=>days[di].points.some(p=>p.origin===k);
  if(has('4:1'))for(const [v,t] of [[false,'Củ Chi only'],[true,'+ Mekong']])panel.append(slowButton(t,slow.combo===v,()=>chooseSlow('combo',v)));
@@ -1309,7 +1550,7 @@ function renderSlow(){
  $('mealLinks').replaceChildren();
  for(const k of links){
   const [name,address,dish]=meals[k],item=slowEl('div','','meal-item');
-  item.append(slowEl('strong',name),slowEl('p',dish+' · '+address),slowLink('📍 Open in Maps','https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(name+', '+address+', Ho Chi Minh City, Vietnam')));
+  item.append(slowEl('strong',name),slowEl('p',dish+' · '+address),slowEl('p',mealWindows[k],'meal-hours'),slowLink('📍 Open in Maps','https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(name+', '+address+', Ho Chi Minh City, Vietnam')));
   $('mealLinks').append(item);
  }
  $('slowQuestion').textContent=questions[p.origin]||question;
@@ -1317,7 +1558,7 @@ function renderSlow(){
  $('slowPause').textContent=di===4&&slow.combo?'Confirm the return time. Keep the evening completely free.':pause;
  $('slowBookings').replaceChildren();syncGuideLabel();
  for(const k of bookingKeys()){
-  if(k==='coffee')slowBooking(k,'96B · 96B Phan Ngữ','Ask for an English session for four between 10:00 and 15:00. Roast your own beans · 90 min · ₫660,000 each. Or make phin, egg and coconut coffee · 45 min · ₫380,000 each. Check current price and availability. A café visit works too.','https://www.96b.co/workshops','96B workshops');
+  if(k==='coffee')slowBooking(k,'96B · 96B Phan Ngữ','Ask for the English workshop for four. Make phin, egg and coconut coffee · 45 min · ₫380,000 each. Or roast your own beans · 90 min · ₫660,000 each. Check current price and availability. A café visit works too.','https://www.96b.co/workshops','96B workshops');
   if(k==='tea')slowBooking(k,'Hatvala · 2A Lê Văn Duyệt','Request a guided tasting for four in advance. Confirm the time, length and price. Ask to compare Vietnamese green tea, oolong and ancient-tree tea.','https://hatvala.com/our-hcmc-store/','Tea studio',true);
   if(k==='tour')slowBooking(k,slow.combo?'Củ Chi + Mekong':'Củ Chi · Half day','Confirm the guide, pickup time, return and Bến Đình or Bến Dược.'+(slow.combo?' Check the actual pier as well.':' Allow roughly six hours including transfers.')+' Verify the pins separately before routing.');
   if(k==='boat')slowBooking(k,'Waterbus · Bạch Đằng','Check outward and return sailings before leaving. Prefer daylight and allow time to board. If plans change, choose Free time.','https://saigonwaterbus.com/','Check sailings');
@@ -1345,7 +1586,7 @@ restoreContext();
 document.querySelectorAll('[data-photo-filter]').forEach(b=>b.classList.toggle('active',b.dataset.photoFilter===photoFilter));
 $('photoSingle').classList.toggle('active',photoMode==='single');$('photoTiles').classList.toggle('active',photoMode==='tiles');
 $('copyAddress').onclick=copyCurrentAddress;$('hotelReturn').onclick=returnHotel;
-days.forEach((d,i)=>{let o=document.createElement('option');o.value=i;o.textContent=`${d.date} · ${d.points.length} ${d.points.length===1?'stop':'stops'}`;$('day').appendChild(o)});$('day').addEventListener('change',e=>{leaveLive();di=+e.target.value;si=startIndex(di);allTrip=false;mode='overview';render();paint()});$('all').onclick=()=>{leaveLive();if(streetShowing)setStreet(false);allTrip=true;cityOnly=false;mode='overview';render();paint()};$('cityAll').onclick=()=>{leaveLive();if(streetShowing)setStreet(false);allTrip=true;cityOnly=true;mode='overview';render();paint()};['overview','focus','leg'].forEach(m=>$(m).onclick=()=>changeMode(m));$('paceMode').onclick=()=>{relaxedPace=!relaxedPace;applySlow()};$('skipNext').onclick=()=>{const q=nextPoint(di,si);if(!q||isHotel(q)||airport(q)||q.virtualHotel||q.virtualAirport)return;if(['6:3','6:4'].includes(q.origin))return chooseSlow('outing','free');if(q.origin==='4:1')return chooseSlow('combo',false);skippedStops.add(q.id);applySlow()};$('clearSkips').onclick=()=>{skippedStops.clear();applySlow()};$('visited').onclick=visit;$('place').onclick=place;$('prev').onclick=prev;$('next').onclick=next;$('directions').onclick=direction;$('fromHere').onclick=()=>enterLive(!!nextPoint(di,si)&&(here().virtualAirport||here().virtualHotel||nextPoint(di,si).virtualHotel||airport(nextPoint(di,si))));$('legconfirm').onclick=()=>mode==='live'?requestGPS(true):enterLive(nextIndex(di,si)!==null);$('gpsCurrent').onclick=()=>{gpsToNext=false;render();paint()};$('gpsTarget').onclick=()=>{gpsToNext=true;render();paint()};$('gpsStop').onclick=()=>changeMode('focus');$('walkChoice').onclick=()=>selectTransport('walk');$('carChoice').onclick=()=>selectTransport('car');$('dayroute').onclick=dayroute;$('retryRoute').onclick=()=>{manualRoute=true;const c=currentRoute();if(c?.a)for(const id of activeModes(c))routeFailures.delete(routeKey(c,id));if(!loaded&&navigator.onLine){location.reload();return}updateLegPanel()};$('expandMap').onclick=()=>{const on=$('map').classList.toggle('expanded-map');$('expandMap').textContent=on?'⊡':'⛶';$('expandMap').title=on?'Reduce map':'Expand map';$('expandMap').setAttribute('aria-label',$('expandMap').title);$('expandMap').setAttribute('aria-pressed',String(on));if(map){google.maps.event.trigger(map,'resize');zoom();showRoutePath(true)}};function networkStatus(){$('offlineStatus').textContent=navigator.onLine?'':'Offline · saved itinerary and guide text; maps, photos, new routes and voice may be unavailable.'}window.addEventListener('offline',()=>{networkStatus();updateLegPanel()});window.addEventListener('online',()=>{networkStatus();updateLegPanel()});networkStatus();const themeMedia=matchMedia('(prefers-color-scheme: dark)');let themeChoice='light';try{const v=localStorage.getItem('saigon_theme_v1');if(v==='light'||v==='dark'||v==='auto')themeChoice=v}catch(e){}function applyTheme(choice,reloadMap=false){const effective=choice==='auto'?(themeMedia.matches?'dark':'light'):choice;const previous=document.documentElement.dataset.theme;themeChoice=choice;document.documentElement.dataset.theme=effective;$('themeColor').content=effective==='dark'?'#14282e':'#135561';$('themeToggle').setAttribute('aria-label',effective==='dark'?'Switch to light appearance':'Switch to dark appearance');$('themeToggle').title=$('themeToggle').getAttribute('aria-label');$('themeAuto').disabled=choice==='auto';$('themeAuto').setAttribute('aria-pressed',String(choice==='auto'));try{localStorage.setItem('saigon_theme_v1',choice)}catch(e){}if(reloadMap&&previous!==effective&&map)rebuildMapTheme();}applyTheme(themeChoice);$('themeToggle').onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark',true);$('themeAuto').onclick=()=>applyTheme('auto',true);if(themeMedia.addEventListener)themeMedia.addEventListener('change',()=>{if(themeChoice==='auto')applyTheme('auto',true)});else if(themeMedia.addListener)themeMedia.addListener(()=>{if(themeChoice==='auto')applyTheme('auto',true)});render();connect();const ownFiles=['./','./index.html','./photos.json','./insights.json','./discoveries.json','./favicon.svg','./Nunito_400Regular.ttf','./Nunito_700Bold.ttf','./Fredoka.ttf','./maps-config.js','./media.json'];let offlineCheckSeq=0;async function checkOffline(){const seq=++offlineCheckSeq,e=$('offlineReady');try{if(!('caches'in window)||!navigator.serviceWorker.controller){e.textContent='Offline preparation pending';return}const keys=await caches.keys();if(!keys.includes('saigon-own-v840r6')){e.textContent='Offline preparation pending';return}const c=await caches.open('saigon-own-v840r6'),all=await Promise.all(ownFiles.map(p=>c.match(new URL(p,location.href))));if(seq===offlineCheckSeq)e.textContent=all.every(r=>r&&r.ok)?'Saved offline · itinerary, discovery text & essentials':'Offline preparation incomplete'}catch(e2){if(seq===offlineCheckSeq)e.textContent='Offline preparation unavailable'}}if('serviceWorker'in navigator){navigator.serviceWorker.addEventListener('controllerchange',checkOffline);navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(checkOffline).catch(()=>{$('offlineReady').textContent='Offline preparation unavailable'});window.addEventListener('online',checkOffline)}else $('offlineReady').textContent='Offline preparation unsupported';setInterval(refreshToday,60000);setInterval(()=>{if(mode==='live'&&routeContext?.a&&(!lastGoodGPS||Date.now()-lastGoodGPS.timestamp>120000)){gpsError='GPS position stale · refresh location';updateLegPanel()}},15000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)refreshToday()});
+days.forEach((d,i)=>{let o=document.createElement('option');o.value=i;o.textContent=`${d.date} · ${d.points.length} ${d.points.length===1?'stop':'stops'}`;$('day').appendChild(o)});$('day').addEventListener('change',e=>{leaveLive();di=+e.target.value;si=startIndex(di);allTrip=false;mode='overview';render();paint()});$('all').onclick=()=>{leaveLive();if(streetShowing)setStreet(false);allTrip=true;cityOnly=false;mode='overview';render();paint()};$('cityAll').onclick=()=>{leaveLive();if(streetShowing)setStreet(false);allTrip=true;cityOnly=true;mode='overview';render();paint()};['overview','focus','leg'].forEach(m=>$(m).onclick=()=>changeMode(m));$('paceMode').onclick=()=>{relaxedPace=!relaxedPace;applySlow()};$('skipNext').onclick=()=>{const q=nextPoint(di,si);if(!q||isHotel(q)||airport(q)||q.virtualHotel||q.virtualAirport)return;if(['6:3','6:4'].includes(q.origin))return chooseSlow('outing','free');if(q.origin==='4:1')return chooseSlow('combo',false);skippedStops.add(q.id);applySlow()};$('clearSkips').onclick=()=>{skippedStops.clear();applySlow()};$('visited').onclick=visit;$('place').onclick=place;$('prev').onclick=prev;$('next').onclick=next;$('directions').onclick=direction;$('fromHere').onclick=()=>enterLive(!!nextPoint(di,si)&&(here().virtualAirport||here().virtualHotel||nextPoint(di,si).virtualHotel||airport(nextPoint(di,si))));$('legconfirm').onclick=()=>mode==='live'?requestGPS(true):enterLive(nextIndex(di,si)!==null);$('gpsCurrent').onclick=()=>{gpsToNext=false;render();paint()};$('gpsTarget').onclick=()=>{gpsToNext=true;render();paint()};$('gpsStop').onclick=()=>changeMode('focus');$('walkChoice').onclick=()=>selectTransport('walk');$('carChoice').onclick=()=>selectTransport('car');$('dayroute').onclick=dayroute;$('retryRoute').onclick=()=>{manualRoute=true;const c=currentRoute();if(c?.a)for(const id of activeModes(c))routeFailures.delete(routeKey(c,id));if(!loaded&&navigator.onLine){location.reload();return}updateLegPanel()};$('expandMap').onclick=()=>{const on=$('map').classList.toggle('expanded-map');$('expandMap').textContent=on?'⊡':'⛶';$('expandMap').title=on?'Reduce map':'Expand map';$('expandMap').setAttribute('aria-label',$('expandMap').title);$('expandMap').setAttribute('aria-pressed',String(on));if(map){google.maps.event.trigger(map,'resize');zoom();showRoutePath(true)}};function networkStatus(){$('offlineStatus').textContent=navigator.onLine?'':'Offline · saved itinerary and guide text; maps, photos, new routes and voice may be unavailable.'}window.addEventListener('offline',()=>{networkStatus();updateLegPanel()});window.addEventListener('online',()=>{networkStatus();updateLegPanel()});networkStatus();const themeMedia=matchMedia('(prefers-color-scheme: dark)');let themeChoice='light';try{const v=localStorage.getItem('saigon_theme_v1');if(v==='light'||v==='dark'||v==='auto')themeChoice=v}catch(e){}function applyTheme(choice,reloadMap=false){const effective=choice==='auto'?(themeMedia.matches?'dark':'light'):choice;const previous=document.documentElement.dataset.theme;themeChoice=choice;document.documentElement.dataset.theme=effective;$('themeColor').content=effective==='dark'?'#14282e':'#135561';$('themeToggle').setAttribute('aria-label',effective==='dark'?'Switch to light appearance':'Switch to dark appearance');$('themeToggle').title=$('themeToggle').getAttribute('aria-label');$('themeAuto').disabled=choice==='auto';$('themeAuto').setAttribute('aria-pressed',String(choice==='auto'));try{localStorage.setItem('saigon_theme_v1',choice)}catch(e){}if(reloadMap&&previous!==effective&&map)rebuildMapTheme();}applyTheme(themeChoice);$('themeToggle').onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark',true);$('themeAuto').onclick=()=>applyTheme('auto',true);if(themeMedia.addEventListener)themeMedia.addEventListener('change',()=>{if(themeChoice==='auto')applyTheme('auto',true)});else if(themeMedia.addListener)themeMedia.addListener(()=>{if(themeChoice==='auto')applyTheme('auto',true)});render();connect();const ownFiles=['./','./index.html','./photos.json','./insights.json','./discoveries.json','./favicon.svg','./Nunito_400Regular.ttf','./Nunito_700Bold.ttf','./Fredoka.ttf','./maps-config.js','./media.json'];let offlineCheckSeq=0;async function checkOffline(){const seq=++offlineCheckSeq,e=$('offlineReady');try{if(!('caches'in window)||!navigator.serviceWorker.controller){e.textContent='Offline preparation pending';return}const keys=await caches.keys();if(!keys.includes('saigon-own-v840r62')){e.textContent='Offline preparation pending';return}const c=await caches.open('saigon-own-v840r62'),all=await Promise.all(ownFiles.map(p=>c.match(new URL(p,location.href))));if(seq===offlineCheckSeq)e.textContent=all.every(r=>r&&r.ok)?'Saved offline · itinerary, discovery text & essentials':'Offline preparation incomplete'}catch(e2){if(seq===offlineCheckSeq)e.textContent='Offline preparation unavailable'}}if('serviceWorker'in navigator){navigator.serviceWorker.addEventListener('controllerchange',checkOffline);navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(checkOffline).catch(()=>{$('offlineReady').textContent='Offline preparation unavailable'});window.addEventListener('online',checkOffline)}else $('offlineReady').textContent='Offline preparation unsupported';setInterval(refreshToday,60000);setInterval(()=>{if(mode==='live'&&routeContext?.a&&(!lastGoodGPS||Date.now()-lastGoodGPS.timestamp>120000)){gpsError='GPS position stale · refresh location';updateLegPanel()}},15000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)refreshToday()});
 
 /* Presence is optional: independent from trip rendering and navigation. */
 (function initPresence(){
