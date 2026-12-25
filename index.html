@@ -724,7 +724,7 @@ header .version-label{background:#ffffff25;border-radius:6px;padding:3px 8px;fon
 .device-ip{font-variant-numeric:tabular-nums}
 @media(max-width:370px){.app header #livePresence{padding:4px;min-width:44px;gap:4px;font-size:15px}#devicePanel{padding:13px}}
 
-/* R6.8: One view at a time on mobile; desktop remains a dashboard. */
+/* R6.8.1: One view at a time on mobile; desktop remains a dashboard. */
 #dayDock{display:none}
 .r68-card,.r68-alert,.r68-more{border:1px solid var(--nav-border);border-radius:10px;background:var(--nav-surface);color:var(--nav-text);padding:12px;margin:10px 0;display:grid;gap:8px;min-width:0}
 .r68-card h3,.r68-more h2{margin:0;font-size:19px}
@@ -778,13 +778,31 @@ header .version-label{background:#ffffff25;border-radius:6px;padding:3px 8px;fon
  /* Keep existing desktop tools and avoid redundant navigation in print. */
 }
 @media print{#dayDock,#phoneNav{display:none!important}}
+
+/* R6.8.1: shared map navigator, no extra route requests. */
+#mapNavigator{margin:8px 10px;padding:8px;border:1px solid var(--nav-border);border-radius:10px;background:var(--nav-surface);color:var(--nav-text);display:grid;gap:6px;min-width:0}
+#mapNavigator .map-nav-current{font-size:13px;line-height:1.2;color:var(--nav-muted);overflow-wrap:anywhere}
+#mapNextSummary{font:600 15px/1.25 var(--quest-heading);overflow-wrap:anywhere}
+#mapNavigator .map-nav-actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+#mapNavigator button{min-height:44px;padding:5px 3px;min-width:0;white-space:normal;font:600 14px/1.15 var(--quest-heading);background:var(--nav-surface);color:var(--nav-text);border:1px solid var(--nav-border);border-radius:9px;box-shadow:none}
+#mapNavigator button[aria-pressed=true]{background:#d9f4df;border-color:#6aab77;color:#245f3a}
+#mapNavigator button:disabled{opacity:.5}
+#mapNavigator #mapDirections{background:#096caa;color:white;border-color:#0d5b88}
+#mapModeChoices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+#mapModeChoices.car-only{grid-template-columns:minmax(0,1fr)}
+#mapModeChoices button{display:flex;flex-wrap:wrap;gap:3px 6px;align-items:center;justify-content:center;min-height:48px;font:700 14px/1.2 var(--quest-body)}
+#mapNavigator [hidden]{display:none!important}
+#mapLegSource,#mapRouteCaution,#mapTargetSummary{font:600 12px/1.3 var(--quest-body);color:var(--nav-muted);overflow-wrap:anywhere}
+#mapRouteCaution{color:#805516}
+:root[data-theme="dark"] #mapRouteCaution{color:#ffd982}
+@media(max-width:370px){#mapNavigator{padding:6px;margin:6px 7px}#mapNavigator button{font-size:13px}#mapModeChoices button{font-size:13px}}
 </style></head><body><dialog id="devicePanel" aria-labelledby="deviceTitle">
  <form method="dialog"><h2 id="deviceTitle">Devices online</h2><button id="deviceClose" type="submit" aria-label="Close device list" autofocus>×</button></form>
  <p id="deviceStatus" role="status">Checking…</p>
  <ul id="deviceList"></ul>
  <button type="button" id="deviceRefresh">Refresh</button>
 </dialog>
-<div class="app"><header><div class="header-title"><h1><img class="family-brand" src="./favicon.svg" alt="">Our Saigon</h1><div class="header-status"><div class="presence-version"><button type="button" id="livePresence" class="live-presence" aria-label="Show devices online" aria-haspopup="dialog" aria-controls="devicePanel" title="Show devices online"><span class="presence-dot" aria-hidden="true"></span><span id="presenceCount">–</span></button><span class="version-label" aria-label="Our Saigon version V8.40 R6.8">V8.40 R6.8</span></div><span id="todayLabel" class="today-label"></span></div></div><div class="header-bottom" id="displayOptions"><small id="tripDates">25 Dec – 1 Jan · 2026/27</small><button id="themeToggle" class="theme-toggle" type="button" aria-label="Change appearance" title="Change appearance"><svg id="themeSun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg><svg id="themeMoon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 15.4A9 9 0 0 1 8.6 3.5a9 9 0 1 0 11.9 11.9Z"/></svg></button><button id="themeAuto" type="button" class="theme-auto" title="Follow device appearance" aria-label="Follow device appearance">Auto</button></div></header><div id="dayDock" class="r68-dock"><span id="dockDayLabel">Choose day</span><div id="dockSelect"></div></div><section class="quest-hero" id="questHero" tabindex="-1" aria-label="Play your adventure">
+<div class="app"><header><div class="header-title"><h1><img class="family-brand" src="./favicon.svg" alt="">Our Saigon</h1><div class="header-status"><div class="presence-version"><button type="button" id="livePresence" class="live-presence" aria-label="Show devices online" aria-haspopup="dialog" aria-controls="devicePanel" title="Show devices online"><span class="presence-dot" aria-hidden="true"></span><span id="presenceCount">–</span></button><span class="version-label" aria-label="Our Saigon version V8.40 R6.8.1">V8.40 R6.8.1</span></div><span id="todayLabel" class="today-label"></span></div></div><div class="header-bottom" id="displayOptions"><small id="tripDates">25 Dec – 1 Jan · 2026/27</small><button id="themeToggle" class="theme-toggle" type="button" aria-label="Change appearance" title="Change appearance"><svg id="themeSun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg><svg id="themeMoon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 15.4A9 9 0 0 1 8.6 3.5a9 9 0 1 0 11.9 11.9Z"/></svg></button><button id="themeAuto" type="button" class="theme-auto" title="Follow device appearance" aria-label="Follow device appearance">Auto</button></div></header><div id="dayDock" class="r68-dock"><span id="dockDayLabel">Choose day</span><div id="dockSelect"></div></div><section class="quest-hero" id="questHero" tabindex="-1" aria-label="Play your adventure">
  <div class="quest-mascot-slot">
   <div class="quest-mascot" id="questMascot" role="img" aria-label="Friendly explorer mascot with a yellow hat, red scarf and backpack">
     <span class="pack"></span><span class="body"></span><span class="arm"></span><span class="scarf"></span><span class="head"><span class="cheek"></span><span class="smile"></span></span><span class="hat"></span><span class="shoe"></span>
@@ -873,7 +891,13 @@ header .version-label{background:#ffffff25;border-radius:6px;padding:3px 8px;fon
    <button type="button" id="realMapTab" aria-pressed="false" aria-controls="geoMapView">📍 Real map</button>
   </div>
  </div>
- <div id="questMapView" class="quest-map-view">
+ <div id="mapNavigator" aria-label="Map route navigator">
+ <div id="mapCurrentSummary" class="map-nav-current">Selected stop</div><strong id="mapNextSummary">Next leg</strong>
+ <span id="mapTargetSummary" hidden></span>
+ <div class="map-nav-actions"><button id="mapPrev" aria-label="Previous stop" type="button">← Prev</button><button id="mapNext" aria-label="Next stop" type="button">Next →</button><button id="mapLeg" aria-label="Show next leg on map" type="button" aria-pressed="false">Leg</button><button id="mapDirections" aria-label="Directions" type="button">Directions</button></div>
+ <div id="mapModeChoices" role="group" aria-label="Walking or driving" hidden><button id="mapWalk" type="button" aria-pressed="false">Walk</button><button id="mapCar" type="button" aria-pressed="false">Car</button></div>
+ <span id="mapLegSource"></span><span id="mapRouteCaution" hidden></span>
+ </div><div id="questMapView" class="quest-map-view">
   <div class="quest-map-guide"><span><i class="map-key current"></i> Selected</span><span><i class="map-key next"></i> Next</span><span><i class="map-key visited"></i> <span id="questLegendDone">Star earned</span></span><span>Not to scale</span></div>
   <div id="questMapRoute" class="quest-map-route" aria-label="Planned stops in route order"></div>
   <div id="questMapDetours" class="quest-map-detours" hidden><h3>Optional &amp; skipped stops</h3><div id="questMapOptional" class="quest-map-optional"></div></div>
@@ -1239,7 +1263,7 @@ function questMapNode(n,d,small=false){
 }
 function bindQuestMapNode(b,d,i){b.addEventListener('click',()=>{
  select(d,i);
- if(typeof showSelected==='function'&&phoneWidth.matches){showSelected();return}
+ if(typeof showSelected==='function'&&phoneWidth.matches){if(travelView!=='map')showSelected();return}
  const hero=$('questHero'),rect=hero.getBoundingClientRect();
  if(rect.bottom<100||rect.top>window.innerHeight)hero.scrollIntoView({block:'start',behavior:'auto'});
 });return b}
@@ -1274,6 +1298,12 @@ function initQuestMap(){
   $('realMapTab').textContent='Live map offline';
   $('realMapTab').title='Use Directions when connected. The live map requires the hosted edition.';
  }
+ $('mapPrev').addEventListener('click',()=>prev());
+ $('mapNext').addEventListener('click',()=>next());
+ $('mapLeg').addEventListener('click',()=>{if(nextIndex(di,si)===null)return;setQuestMapLive(true);changeMode('leg')});
+ $('mapDirections').addEventListener('click',()=>$('questDirections').click());
+ $('mapWalk').addEventListener('click',()=>$('quickwalk').click());
+ $('mapCar').addEventListener('click',()=>$('quickcar').click());
  $('questMapTab').addEventListener('click',()=>setQuestMapLive(false));
  $('realMapTab').addEventListener('click',()=>setQuestMapLive(true));
  // Explicit V8.39 geographic controls still open the actual map. Selecting a quest node
@@ -1462,6 +1492,21 @@ function furNavModel(){
  const detail=(transport==='car'?'🚗 Car':'🚶 Walk')+' · '+time+(estimate?' · no live traffic':'');
  return {kind:'route',target:c.b.name,detail,c};
 }
+function refreshMapNavigator(){
+ const p=here(),q=nextPoint(di,si),x=furNavModel(),hasNext=!!q,canNext=hasNext||di<days.length-1;
+ $('mapCurrentSummary').textContent='Selected: '+(p.virtualAirport?'Airport T2 · Arrival':p.virtualHotel?restName(p,si):p.name);
+ $('mapNextSummary').textContent=$('furLeg').textContent;
+ $('mapTargetSummary').textContent=$('furMapsTarget').textContent;$('mapTargetSummary').hidden=$('furMapsTarget').hidden;
+ $('mapPrev').disabled=di===0&&si===startIndex(di);$('mapNext').disabled=!canNext;
+ $('mapLeg').disabled=!hasNext||!!x.c?.blocked;$('mapLeg').setAttribute('aria-pressed',String(mode==='leg'&&!allTrip));
+ const dirs=$('questDirections');$('mapDirections').textContent=x.kind==='verify'?'Verify':x.kind==='find'?'Find':'Directions';$('mapDirections').setAttribute('aria-label',dirs.getAttribute('aria-label')||'Directions');
+ $('mapModeChoices').hidden=$('legCompare').hidden;$('mapModeChoices').classList.toggle('car-only',$('quickwalk').hidden);
+ for(const [id,src] of [['Walk','walk'],['Car','car']]){
+  const b=$('map'+id),base=$('quick'+src);b.hidden=base.hidden;b.disabled=base.disabled;b.setAttribute('aria-pressed',base.getAttribute('aria-pressed')||'false');b.textContent=[src==='walk'?'🚶 Walk':'🚗 Car',$(src+'Time').textContent,$(src+'Distance').textContent].filter(Boolean).join(' · ');b.setAttribute('aria-label',base.getAttribute('aria-label')||id)
+ }
+ $('mapLegSource').textContent=$('furRouteEstimate').textContent;$('mapLegSource').hidden=!$('mapLegSource').textContent;
+ $('mapRouteCaution').hidden=$('questRouteCaution').hidden;$('mapRouteCaution').textContent=$('questRouteCaution').textContent;
+}
 function refreshFurNav(){
  const x=furNavModel(),b=$('questDirections'),q=nextPoint(di,si),p=here();
  $('furMapsTarget').textContent=(x.kind==='verify'?'Verify: ':x.kind==='find'?'Find: ':'Directions to: ')+x.target;
@@ -1480,7 +1525,7 @@ function refreshFurNav(){
  if(x.c?.provisional&&!x.c.blocked&&$('questRouteCaution').hidden){$('questRouteCaution').hidden=false;$('questRouteCaution').textContent='⚠ Provisional pin or entrance — verify before routing.'}
  $('furStorageStatus').hidden=!furStorageWarning&&!furLegacyPlan;
  $('furStorageStatus').textContent=furStorageWarning||(furLegacyPlan?'Saved itinerary needs review. Original displayed. Export the previous copy before editing.':'');
- $('furRecovery').hidden=!furLegacyPlan;
+ $('furRecovery').hidden=!furLegacyPlan;refreshMapNavigator();
 }
 function furProgress(){
  const all=days.flatMap(d=>d.points),planned=days.flatMap((d,i)=>routeIndices(i).filter(j=>!virtualIndex(i,j)).map(j=>journeyPoint(i,j)));
@@ -1551,7 +1596,7 @@ function initFur(){
 
 initQuestMap();
 initQuestLoop();
-// R6.8 dedicated mobile views: reuse existing nodes, state and handlers.
+// R6.8.1 dedicated mobile views: reuse existing nodes, state and handlers.
 const phoneWidth=matchMedia('(max-width: 849px)');
 let travelView='route',viewScroll={},viewButtons=[];
 const viewIds={route:'questHero',today:'dayPlan',map:'mapPanel',stops:'pathPanel',more:'morePanel'};
@@ -1914,7 +1959,7 @@ restoreContext();
 document.querySelectorAll('[data-photo-filter]').forEach(b=>b.classList.toggle('active',b.dataset.photoFilter===photoFilter));
 $('photoSingle').classList.toggle('active',photoMode==='single');$('photoTiles').classList.toggle('active',photoMode==='tiles');
 $('copyAddress').onclick=copyCurrentAddress;$('hotelReturn').onclick=returnHotel;
-days.forEach((d,i)=>{let o=document.createElement('option');o.value=i;o.textContent=`${d.date} · ${d.points.length} ${d.points.length===1?'stop':'stops'}`;$('day').appendChild(o)});$('day').addEventListener('change',e=>{leaveLive();di=+e.target.value;si=startIndex(di);allTrip=false;mode='overview';render();paint()});$('all').onclick=()=>{leaveLive();if(streetShowing)setStreet(false);allTrip=true;cityOnly=false;mode='overview';render();paint()};$('cityAll').onclick=()=>{leaveLive();if(streetShowing)setStreet(false);allTrip=true;cityOnly=true;mode='overview';render();paint()};['overview','focus','leg'].forEach(m=>$(m).onclick=()=>changeMode(m));$('paceMode').onclick=()=>{relaxedPace=!relaxedPace;applySlow()};$('skipNext').onclick=()=>{const q=nextPoint(di,si);if(!q||isHotel(q)||airport(q)||q.virtualHotel||q.virtualAirport)return;if(['6:3','6:4'].includes(q.origin))return chooseSlow('outing','free');if(q.origin==='4:1')return chooseSlow('combo',false);skippedStops.add(q.id);applySlow()};$('clearSkips').onclick=()=>{skippedStops.clear();applySlow()};$('visited').onclick=visit;$('place').onclick=place;$('prev').onclick=prev;$('next').onclick=next;$('directions').onclick=direction;$('fromHere').onclick=()=>enterLive(!!nextPoint(di,si)&&(here().virtualAirport||here().virtualHotel||nextPoint(di,si).virtualHotel||airport(nextPoint(di,si))));$('legconfirm').onclick=()=>mode==='live'?requestGPS(true):enterLive(nextIndex(di,si)!==null);$('gpsCurrent').onclick=()=>{gpsToNext=false;render();paint()};$('gpsTarget').onclick=()=>{gpsToNext=true;render();paint()};$('gpsStop').onclick=()=>changeMode('focus');$('walkChoice').onclick=()=>selectTransport('walk');$('carChoice').onclick=()=>selectTransport('car');$('dayroute').onclick=dayroute;$('retryRoute').onclick=()=>{manualRoute=true;const c=currentRoute();if(c?.a)for(const id of activeModes(c))routeFailures.delete(routeKey(c,id));if(!loaded&&navigator.onLine){location.reload();return}updateLegPanel()};$('expandMap').onclick=()=>{const on=$('map').classList.toggle('expanded-map');$('expandMap').textContent=on?'⊡':'⛶';$('expandMap').title=on?'Reduce map':'Expand map';$('expandMap').setAttribute('aria-label',$('expandMap').title);$('expandMap').setAttribute('aria-pressed',String(on));if(map){google.maps.event.trigger(map,'resize');zoom();showRoutePath(true)}};function networkStatus(){$('offlineStatus').textContent=navigator.onLine?'':'Offline · saved itinerary and guide text; maps, photos, new routes and voice may be unavailable.'}window.addEventListener('offline',()=>{networkStatus();updateLegPanel()});window.addEventListener('online',()=>{networkStatus();updateLegPanel()});networkStatus();const themeMedia=matchMedia('(prefers-color-scheme: dark)');let themeChoice='light';try{const v=localStorage.getItem('saigon_theme_v1');if(v==='light'||v==='dark'||v==='auto')themeChoice=v}catch(e){}function applyTheme(choice,reloadMap=false){const effective=choice==='auto'?(themeMedia.matches?'dark':'light'):choice;const previous=document.documentElement.dataset.theme;themeChoice=choice;document.documentElement.dataset.theme=effective;$('themeColor').content=effective==='dark'?'#14282e':'#135561';$('themeToggle').setAttribute('aria-label',effective==='dark'?'Switch to light appearance':'Switch to dark appearance');$('themeToggle').title=$('themeToggle').getAttribute('aria-label');$('themeAuto').disabled=choice==='auto';$('themeAuto').setAttribute('aria-pressed',String(choice==='auto'));try{localStorage.setItem('saigon_theme_v1',choice)}catch(e){}if(reloadMap&&previous!==effective&&map)rebuildMapTheme();}applyTheme(themeChoice);$('themeToggle').onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark',true);$('themeAuto').onclick=()=>applyTheme('auto',true);if(themeMedia.addEventListener)themeMedia.addEventListener('change',()=>{if(themeChoice==='auto')applyTheme('auto',true)});else if(themeMedia.addListener)themeMedia.addListener(()=>{if(themeChoice==='auto')applyTheme('auto',true)});render();connect();const ownFiles=['./','./index.html','./photos.json','./insights.json','./discoveries.json','./favicon.svg','./Nunito_400Regular.ttf','./Nunito_700Bold.ttf','./Fredoka.ttf','./maps-config.js','./media.json'];let offlineCheckSeq=0;async function checkOffline(){const seq=++offlineCheckSeq,e=$('offlineReady');try{if(!('caches'in window)||!navigator.serviceWorker.controller){e.textContent='Offline preparation pending';return}const keys=await caches.keys();if(!keys.includes('saigon-own-v840r68')){e.textContent='Offline preparation pending';return}const c=await caches.open('saigon-own-v840r68'),all=await Promise.all(ownFiles.map(p=>c.match(new URL(p,location.href))));if(seq===offlineCheckSeq)e.textContent=all.every(r=>r&&r.ok)?'Saved offline · itinerary, discovery text & essentials':'Offline preparation incomplete'}catch(e2){if(seq===offlineCheckSeq)e.textContent='Offline preparation unavailable'}}if('serviceWorker'in navigator){navigator.serviceWorker.addEventListener('controllerchange',checkOffline);navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(checkOffline).catch(()=>{$('offlineReady').textContent='Offline preparation unavailable'});window.addEventListener('online',checkOffline)}else $('offlineReady').textContent='Offline preparation unsupported';setInterval(refreshToday,60000);setInterval(()=>{if(mode==='live'&&routeContext?.a&&(!lastGoodGPS||Date.now()-lastGoodGPS.timestamp>120000)){gpsError='GPS position stale · refresh location';updateLegPanel()}},15000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)refreshToday()});
+days.forEach((d,i)=>{let o=document.createElement('option');o.value=i;o.textContent=`${d.date} · ${d.points.length} ${d.points.length===1?'stop':'stops'}`;$('day').appendChild(o)});$('day').addEventListener('change',e=>{leaveLive();di=+e.target.value;si=startIndex(di);allTrip=false;mode='overview';render();paint()});$('all').onclick=()=>{leaveLive();if(streetShowing)setStreet(false);allTrip=true;cityOnly=false;mode='overview';render();paint()};$('cityAll').onclick=()=>{leaveLive();if(streetShowing)setStreet(false);allTrip=true;cityOnly=true;mode='overview';render();paint()};['overview','focus','leg'].forEach(m=>$(m).onclick=()=>changeMode(m));$('paceMode').onclick=()=>{relaxedPace=!relaxedPace;applySlow()};$('skipNext').onclick=()=>{const q=nextPoint(di,si);if(!q||isHotel(q)||airport(q)||q.virtualHotel||q.virtualAirport)return;if(['6:3','6:4'].includes(q.origin))return chooseSlow('outing','free');if(q.origin==='4:1')return chooseSlow('combo',false);skippedStops.add(q.id);applySlow()};$('clearSkips').onclick=()=>{skippedStops.clear();applySlow()};$('visited').onclick=visit;$('place').onclick=place;$('prev').onclick=prev;$('next').onclick=next;$('directions').onclick=direction;$('fromHere').onclick=()=>enterLive(!!nextPoint(di,si)&&(here().virtualAirport||here().virtualHotel||nextPoint(di,si).virtualHotel||airport(nextPoint(di,si))));$('legconfirm').onclick=()=>mode==='live'?requestGPS(true):enterLive(nextIndex(di,si)!==null);$('gpsCurrent').onclick=()=>{gpsToNext=false;render();paint()};$('gpsTarget').onclick=()=>{gpsToNext=true;render();paint()};$('gpsStop').onclick=()=>changeMode('focus');$('walkChoice').onclick=()=>selectTransport('walk');$('carChoice').onclick=()=>selectTransport('car');$('dayroute').onclick=dayroute;$('retryRoute').onclick=()=>{manualRoute=true;const c=currentRoute();if(c?.a)for(const id of activeModes(c))routeFailures.delete(routeKey(c,id));if(!loaded&&navigator.onLine){location.reload();return}updateLegPanel()};$('expandMap').onclick=()=>{const on=$('map').classList.toggle('expanded-map');$('expandMap').textContent=on?'⊡':'⛶';$('expandMap').title=on?'Reduce map':'Expand map';$('expandMap').setAttribute('aria-label',$('expandMap').title);$('expandMap').setAttribute('aria-pressed',String(on));if(map){google.maps.event.trigger(map,'resize');zoom();showRoutePath(true)}};function networkStatus(){$('offlineStatus').textContent=navigator.onLine?'':'Offline · saved itinerary and guide text; maps, photos, new routes and voice may be unavailable.'}window.addEventListener('offline',()=>{networkStatus();updateLegPanel()});window.addEventListener('online',()=>{networkStatus();updateLegPanel()});networkStatus();const themeMedia=matchMedia('(prefers-color-scheme: dark)');let themeChoice='light';try{const v=localStorage.getItem('saigon_theme_v1');if(v==='light'||v==='dark'||v==='auto')themeChoice=v}catch(e){}function applyTheme(choice,reloadMap=false){const effective=choice==='auto'?(themeMedia.matches?'dark':'light'):choice;const previous=document.documentElement.dataset.theme;themeChoice=choice;document.documentElement.dataset.theme=effective;$('themeColor').content=effective==='dark'?'#14282e':'#135561';$('themeToggle').setAttribute('aria-label',effective==='dark'?'Switch to light appearance':'Switch to dark appearance');$('themeToggle').title=$('themeToggle').getAttribute('aria-label');$('themeAuto').disabled=choice==='auto';$('themeAuto').setAttribute('aria-pressed',String(choice==='auto'));try{localStorage.setItem('saigon_theme_v1',choice)}catch(e){}if(reloadMap&&previous!==effective&&map)rebuildMapTheme();}applyTheme(themeChoice);$('themeToggle').onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark',true);$('themeAuto').onclick=()=>applyTheme('auto',true);if(themeMedia.addEventListener)themeMedia.addEventListener('change',()=>{if(themeChoice==='auto')applyTheme('auto',true)});else if(themeMedia.addListener)themeMedia.addListener(()=>{if(themeChoice==='auto')applyTheme('auto',true)});render();connect();const ownFiles=['./','./index.html','./photos.json','./insights.json','./discoveries.json','./favicon.svg','./Nunito_400Regular.ttf','./Nunito_700Bold.ttf','./Fredoka.ttf','./maps-config.js','./media.json'];let offlineCheckSeq=0;async function checkOffline(){const seq=++offlineCheckSeq,e=$('offlineReady');try{if(!('caches'in window)||!navigator.serviceWorker.controller){e.textContent='Offline preparation pending';return}const keys=await caches.keys();if(!keys.includes('saigon-own-v840r681')){e.textContent='Offline preparation pending';return}const c=await caches.open('saigon-own-v840r681'),all=await Promise.all(ownFiles.map(p=>c.match(new URL(p,location.href))));if(seq===offlineCheckSeq)e.textContent=all.every(r=>r&&r.ok)?'Saved offline · itinerary, discovery text & essentials':'Offline preparation incomplete'}catch(e2){if(seq===offlineCheckSeq)e.textContent='Offline preparation unavailable'}}if('serviceWorker'in navigator){navigator.serviceWorker.addEventListener('controllerchange',checkOffline);navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(checkOffline).catch(()=>{$('offlineReady').textContent='Offline preparation unavailable'});window.addEventListener('online',checkOffline)}else $('offlineReady').textContent='Offline preparation unsupported';setInterval(refreshToday,60000);setInterval(()=>{if(mode==='live'&&routeContext?.a&&(!lastGoodGPS||Date.now()-lastGoodGPS.timestamp>120000)){gpsError='GPS position stale · refresh location';updateLegPanel()}},15000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)refreshToday()});
 
 /* Presence is optional: independent from trip rendering and navigation. */
 (function initPresence(){
